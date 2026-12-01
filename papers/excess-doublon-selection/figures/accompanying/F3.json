@@ -1,0 +1,157 @@
+{
+  "figure": "F3",
+  "sources": {
+    "structure-to-hamiltonian-validation/ambient_cooling/pair_doublon_group_20261128.sha256": "ebf29cba711873c76cdcc47c211c7cafd1e8e6e6067551fffa3ee8beec5f3929",
+    "structure-to-hamiltonian-validation/ambient_cooling/pair_doublon_group_20261128.json": "587efec06ee7464254aefae28fa937542a724b3bf0cd94215430b3ebffdc86c8"
+  },
+  "scope": "Atomic-connected rank group, no window or exponent fit. No inferred U* values.",
+  "rows": [
+    {
+      "filling": "quarter",
+      "U_over_Ustar": 1.0,
+      "channel": "plus",
+      "total_per_site": 0.5020927754483533,
+      "group_per_site": null,
+      "group_fraction": null,
+      "log_status": "unqualified",
+      "qualified_q": []
+    },
+    {
+      "filling": "quarter",
+      "U_over_Ustar": 1.0,
+      "channel": "minus",
+      "total_per_site": 0.002092775448353419,
+      "group_per_site": 1.0772734918554616e-32,
+      "group_fraction": 5.147582807811764e-30,
+      "log_status": "numerical zero",
+      "qualified_q": [
+        0,
+        1
+      ]
+    },
+    {
+      "filling": "quarter",
+      "U_over_Ustar": 1.5,
+      "channel": "plus",
+      "total_per_site": 0.5005163637376682,
+      "group_per_site": 0.49720238900797753,
+      "group_fraction": 0.9933788883445426,
+      "log_status": "plotted",
+      "qualified_q": [
+        0,
+        1
+      ]
+    },
+    {
+      "filling": "quarter",
+      "U_over_Ustar": 1.5,
+      "channel": "minus",
+      "total_per_site": 0.0005163637376685772,
+      "group_per_site": 4.905337654118576e-12,
+      "group_fraction": 9.499771762181753e-09,
+      "log_status": "plotted",
+      "qualified_q": [
+        0,
+        1
+      ]
+    },
+    {
+      "filling": "quarter",
+      "U_over_Ustar": 2.0,
+      "channel": "plus",
+      "total_per_site": 0.5002963841991481,
+      "group_per_site": 0.4985263919758232,
+      "group_fraction": 0.9964621127011377,
+      "log_status": "plotted",
+      "qualified_q": [
+        0,
+        1
+      ]
+    },
+    {
+      "filling": "quarter",
+      "U_over_Ustar": 2.0,
+      "channel": "minus",
+      "total_per_site": 0.0002963841991485551,
+      "group_per_site": 1.1586045292754855e-12,
+      "group_fraction": 3.9091305562303755e-09,
+      "log_status": "plotted",
+      "qualified_q": [
+        0,
+        1
+      ]
+    },
+    {
+      "filling": "half",
+      "U_over_Ustar": 1.0,
+      "channel": "plus",
+      "total_per_site": 0.043997133060081434,
+      "group_per_site": null,
+      "group_fraction": null,
+      "log_status": "unqualified",
+      "qualified_q": []
+    },
+    {
+      "filling": "half",
+      "U_over_Ustar": 1.0,
+      "channel": "minus",
+      "total_per_site": 0.043997133060081434,
+      "group_per_site": null,
+      "group_fraction": null,
+      "log_status": "unqualified",
+      "qualified_q": []
+    },
+    {
+      "filling": "half",
+      "U_over_Ustar": 1.5,
+      "channel": "plus",
+      "total_per_site": 0.02231188552676854,
+      "group_per_site": 5.248874468571933e-08,
+      "group_fraction": 2.3525015231342196e-06,
+      "log_status": "plotted",
+      "qualified_q": [
+        0,
+        1
+      ]
+    },
+    {
+      "filling": "half",
+      "U_over_Ustar": 1.5,
+      "channel": "minus",
+      "total_per_site": 0.02231188552676854,
+      "group_per_site": 4.7174022154487973e-08,
+      "group_fraction": 2.114300115868345e-06,
+      "log_status": "plotted",
+      "qualified_q": [
+        0,
+        1
+      ]
+    },
+    {
+      "filling": "half",
+      "U_over_Ustar": 2.0,
+      "channel": "plus",
+      "total_per_site": 0.013205150055669867,
+      "group_per_site": 7.876836260290666e-09,
+      "group_fraction": 5.964972928807125e-07,
+      "log_status": "plotted",
+      "qualified_q": [
+        0,
+        1
+      ]
+    },
+    {
+      "filling": "half",
+      "U_over_Ustar": 2.0,
+      "channel": "minus",
+      "total_per_site": 0.013205150055669867,
+      "group_per_site": 6.996235251982194e-09,
+      "group_fraction": 5.298111132768412e-07,
+      "log_status": "plotted",
+      "qualified_q": [
+        0,
+        1
+      ]
+    }
+  ]
+}

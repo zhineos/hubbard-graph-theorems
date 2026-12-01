@@ -1,0 +1,119 @@
+% Body of Excess-Doublon Spectral Selection, shared by spectral_selection_cubic.tex (preprint) and spectral_selection_cubic_prb.tex (REVTeX).
+\title{Fourth-Power Suppression of Excess-Doublon Weight in Half-Filled Hubbard Pair Spectra}
+\author{D.~Souza}
+\noaffiliation
+\date{29 November 2026}
+\begin{abstract}
+At half filling an onsite pair probe annihilates every configuration with one electron per site, so it acts only through the virtual doublon--hole pairs of the dressed ground state. We ask how much of its weight reaches the isolated group with one additional doublon. On a fixed finite graph with the same ordinary spin-preserving hopping in the source and final charge sectors and \(2\|T_c\|<U\) in both, the constant and linear onsite-pair amplitudes into the isolated final excess-one group vanish by occupancy selection. The quadratic amplitude vanishes too: the two disjoint doublon-raising hops can occur in either order, which cancels the mixed source and final dressing term. We prove a cubic operator-norm bound. For the complete onsite-probe average from a half-filled fixed-spin ground ensemble with both spins present and at least one nonzero hopping edge, the total weight is \(\Theta(U^{-2})\), the absolute group residue is \(O(U^{-6})\), and its fraction of the total is \(O(U^{-4})\). Grade support extends the \(O(U^{-6})\) bound to all excited final groups combined, so the minimum-doublon group carries a fraction \(1-O(U^{-4})\) of the total. An exact four-site ground state attains both group-weight orders, for addition and for removal. Separate eight-donor calculations illustrate the filling hierarchy without testing these asymptotic powers.
+\end{abstract}
+
+\maketitle
+
+
+\section{Excess doublons and what the probe reaches}
+
+Pair addition and removal spectra at finite density have long been known to depend on site availability \cite{seibold}. In a one-dimensional two-hole calculation, Rausch and Potthoff found that the usual satellite is lost at half filling, and identified a distinct feature reached by removing a virtual doublon \cite{rausch}. This raises a sharper question: of the weight that a local pair probe does carry at half filling, what fraction enters the isolated group with one additional doublon? We therefore separate the overall strength of the probe from that fraction. An isolated group here is a spectral projector continued from a definite atomic occupation, not a shifted window, a single pair branch, or a measure of transport. The answer is a selection law in three steps. Occupancy forbids the constant and linear amplitudes; a two-path cancellation removes the quadratic one (Sec.~II, Fig.~\ref{fig:cubic}a); and a cubic bound then gives the fourth-power suppression of the normalized weight, with all but a fraction \(O(U^{-4})\) of the weight in the minimum-doublon group (Sec.~III).
+
+Write \(H=T+U\Dop\), \(\Dop=\sum_i n_{i\uparrow}n_{i\downarrow}\), on \(L\) sites, and set \(X_N=\Dop-d(N)I\) with \(d(N)=(N-L)_+\). The source and final spin sectors use restrictions of the same spin-preserving one-body hopping \(T\), with complex Hermitian amplitudes allowed. For \(B_i^+=c^\dagger_{i\uparrow}c^\dagger_{i\downarrow}\) or \(B_i^-=(B_i^+)^\dagger\), a supported process changes \(N\) by \(\pm2\) and \(\Dop\) by \(\pm1\). Thus
+\begin{equation}
+ X_{N\pm2}B_i^\pm-B_i^\pm X_N
+ =[\pm1+d(N)-d(N\pm2)]B_i^\pm .
+\end{equation}
+The same identity holds for a coherent sum \(B\) in either channel. When the local probe is allowed and the charge change does not cross half filling (\(N+2\le L\) for addition, \(N-2\ge L\) for removal), Eq.~(1) takes \(X_s=0\) directly to \(X_f=1\), as for addition at quarter filling and removal at three-quarter filling in the eight-donor examples. At half filling \(B P_0^s=0\), since the undressed \(X_s=0\) manifold has one electron per site, and both channels have \(\Delta X=-1\). Removing the virtual doublon leaves a second hole alongside the first. This two-hole configuration has \(X_f=0\) in the electron convention, not \(X_f=1\).
+
+\begin{figure*}[t]
+\centering
+\begin{minipage}[t]{.5\textwidth}\vspace{0pt}\centering\input{figures/fig_cubic_levels.tex}\end{minipage}\hfill
+\begin{minipage}[t]{.485\textwidth}\vspace{0pt}\centering\includegraphics[width=\linewidth]{fig_cubic_control.pdf}\end{minipage}
+\caption{Why the quadratic amplitude cancels, and a norm-qualified check. (a)~Atomic grades \(X\) of the half-filled source and the final sectors. Hops change \(X\) by at most one and the probe lowers it by one, so the probe annihilates \(X_s=0\) and first order reaches only \(X_f=0\). At second order two kinds of route reach the isolated group \(E_1^f\) (green), with Riesz coefficients \(c=+\tfrac12\) (source \(0\to1\to2\), then the probe) and \(c=-1\) (source \(0\to1\), probe, final \(0\to1\)); these are expansion coefficients, not transition amplitudes. Each route of the second kind has two orderings of the first, so the quadratic amplitude vanishes [Eq.~\eqref{eq:cancel}]; cubic order need not. Inset: the four-site witness of Sec.~III, hopping in units \(t=1\). (b)~Registered values on that graph after rescaling, in units of \(t\). Dashed lines are exact limits, not extrapolations; addition and removal are offset horizontally where plotted separately. Every point meets the separate source and final norm gates; no exponent is fitted.}
+\label{fig:cubic}
+\end{figure*}
+
+\section{Why the quadratic amplitude vanishes}
+
+Let \(P_j^c\) be the atomic \(X_c=j\) projector and \(E_j^c\) its dressed projector in \(c=s,f\). After subtracting \(Ud(N_c)\) and dividing by \(U\), the Hamiltonian is \(X_c+T_c/U\). For \(\alpha_c=2\|T_c\|/U<1\), Weyl's bound keeps the dressed group isolated inside the radius-\(1/2\) circle about \(j\). Integrating the resolvent series on this circle gives \(\|U^{-n}C_n^{c,j}\|\le\alpha_c^n\) for the order-\(n\) projector coefficient in \(1/U\). Define \(M=E_1^fBE_0^s\). Its constant coefficient vanishes. The only first-order source path surviving \(B\) is \(0\to1\), which reaches \(X_f=0\); the first-order final term has \(BP_0^s=0\) and also vanishes.
+
+Since \(M=E_1^f M E_0^s\), the quadratic coefficient satisfies \(M_2=P_1^f M_2 P_0^s\). The source-only residue along \(0\to1\to2\) is \(1/2\); the mixed coefficient from source \(0\to1\) and final \(0\to1\) is \((-1)(+1)\). Hence
+\begin{equation}
+\begin{split}
+ M_2={}&\tfrac12 P_1^f B P_2^s T_s P_1^s T_s P_0^s\\
+        &{}-P_1^f T_f P_0^f B P_1^s T_s P_0^s.
+\end{split}
+\label{eq:cancel}
+\end{equation}
+A raising hop converts two singly occupied sites into a hole and a doublon. In the first term the next raising hop must be disjoint. The probe marks the unique hop that produced the hole for addition or the doublon for removal. In the second term the probe flips that marked endpoint without restoring a singly occupied site at either endpoint. The next raising hop is again disjoint, now in the final charge sector. Each route of the second term has two preimages in the first term, obtained by ordering the two hops with the probe last. The disjoint fermion bilinears commute, and the hopping coefficients agree across sectors. Thus the first product is twice the second and \(M_2=0\) (Fig.~\ref{fig:cubic}a).
+
+Terms with source order zero vanish individually. For source and final orders \(m,k\), sum the three ranges \(m=1,k\ge2\), \(m=2,k\ge1\), and \(m\ge3,k\ge0\). This gives
+\begin{equation}
+ \|M\|\le
+ \frac{\|B\|}{1-\alpha_f}
+ \left(\alpha_s\alpha_f^2+\alpha_s^2\alpha_f+
+       \frac{\alpha_s^3}{1-\alpha_s}\right).
+\label{eq:amp}
+\end{equation}
+This is an operator bound on any coherent onsite probe, for any preparation supported in \(E_0^s\). Squaring it gives the absolute \(O(U^{-6})\) bound at fixed hopping and volume. The projected Fock-space identity and the geometric series norm estimate are checked in Lean. The Riesz representation, the identification of its coefficients, and the grade-support step of Sec.~III are analytical.
+
+\section{Normalization and sharpness}
+
+For a trace-one ground ensemble \(\rho_g\) and either channel, define
+\[
+ R_1=L^{-1}\sum_i\Tr(\rho_g B_i^\dagger E_1^f B_i),
+\]
+with \(E_1^f\) replaced by the identity for \(R_{\rm tot}\). At half filling the numbers of doublons and holes agree configuration by configuration. The local sum rules therefore give \(R_{\rm tot}=\Tr(\rho_g\Dop)/L\) in either channel \cite{seibold}. With both spins present and a nonzero edge, choose an undoubled trial state \(\phi\) with \(a=\|T_s\phi\|>0\). The compression to \(\phi,T_s\phi/a\) gives \(E_{\rm g}\le-\epsilon\), where \(\epsilon(U+J+\epsilon)=a^2\) and \(J=\|T_s\|\) for ordinary off-diagonal hopping. For a ground vector, splitting into undoubled and complementary components gives \(E_{\rm g}\ge-2J\sqrt{\langle\Dop\rangle}\) when \(U\ge J\). This holds across the ground multiplet, so \(R_{\rm tot}\ge\epsilon^2/(4LJ^2)\). The upper bound follows from \(\|E_0^s-P_0^s\|\le\alpha_s/(1-\alpha_s)\). Accordingly,
+\begin{equation}
+\begin{gathered}
+ R_{\rm tot}=\Theta(U^{-2}),\qquad R_1=O(U^{-6}),\\
+ \boxed{R_1/R_{\rm tot}=O(U^{-4})}.
+\end{gathered}
+\end{equation}
+The denominator is for the complete local-probe average, not an individual coherent probe.
+
+The same expansion controls every final group. A resolvent word in \(C_n^{c,j}\) contributes only if it visits grade \(j\), the only pole inside the circle. Each hop changes the grade by at most one, so a word of \(C_m^{s,0}\) ends at grade at most \(m\), and \(B\) lowers that to at most \(m-1\). A word of \(C_k^{f,j}\) starting there reaches \(j\) only if \(k\ge j+1-m\). Hence \(C_k^{f,j}BC_m^{s,0}=0\) whenever \(m+k\le j\), and with \(\alpha=\max(\alpha_s,\alpha_f)\),
+\begin{equation}
+\begin{split}
+ \|E_j^fBE_0^s\|&\le\|B\|\sum_{n\ge j+1}(n+1)\alpha^n\\
+ &=\|B\|\,\frac{\alpha^{j+1}[(j+2)-(j+1)\alpha]}{(1-\alpha)^2}.
+\end{split}
+\end{equation}
+For \(j\ge2\) this is \(O(U^{-3})\) by grade support alone; for \(j=1\), Eq.~\eqref{eq:amp} supplies the cancellation. At fixed volume there are finitely many groups, so with \(R_j\) defined like \(R_1\) using \(E_j^f\), the excess weight \(R_{\rm exc}=\sum_{j\ge1}R_j=R_{\rm tot}-R_0\) is \(O(U^{-6})\), and
+\begin{equation}
+ \boxed{R_0/R_{\rm tot}=1-O(U^{-4})}.
+\end{equation}
+\begin{theorem}[Excess-doublon allocation]\label{thm:main}
+Fix a finite graph on \(L\) sites with a Hermitian, spin-preserving hopping matrix of zero diagonal (a common uniform onsite term may be subtracted) and at least one nonzero edge. Let the half-filled source sector, with both spin populations present, and the final sectors \(N=L\pm2\) use this same hopping, and let \(2\|T_s\|<U\) and \(2\|T_f\|<U\). Then (i)~for every coherent onsite probe \(B\) in either channel, \(\|E_1^fBE_0^s\|\) obeys Eq.~\eqref{eq:amp}; (ii)~for the complete local-probe average from any half-filled fixed-spin ground ensemble, \(R_{\rm tot}=\Theta(U^{-2})\), \(R_1=O(U^{-6})\) and \(R_1/R_{\rm tot}=O(U^{-4})\); and (iii)~\(R_{\rm exc}=O(U^{-6})\) and \(R_0/R_{\rm tot}=1-O(U^{-4})\). The constants depend on the graph and the hopping; no volume-uniform bound is asserted.
+\end{theorem}
+
+For a sharp example, use four sites and fixed spin populations \((2,2)\) with \(h_{01}=h_{12}=h_{23}=2\), \(h_{30}=2i\), and \(h_{02}=1\), the reverse entries fixed by Hermiticity. Other entries are zero. The second-order spin operator \(-P_0^sT_sP_1^sT_sP_0^s\) has a simple lowest coefficient \(-48\), separated from the next \(-32\); the ground vector converges to the singlet of the two sublattice triplets. The Riesz coefficients evaluated with rational residues and Gaussian-integer matrix products give a nonzero \(M_3\) on this spin singlet for both pair channels. For the complete four-site probe average,
+\begin{equation}
+ \lim_{U\to\infty}
+ (U^2 R_{\rm tot},\,U^6 R_1,\,U^4 R_1/R_{\rm tot})
+ =(12,48,4)
+\end{equation}
+in both channels, in units of the hopping scale \(t=1\) of the entries above. The Supplemental Material, Sec.~S5, gives the limiting eigenvector and the cubic coefficient calculation. This proves sharpness for a ground-state preparation on this graph, without asserting a lower bound on every graph. Here the final grades are only \(0\) and \(1\), so \(R_{\rm exc}=R_1\) and the fourth-power deficit of \(R_0/R_{\rm tot}\) is attained. Registered floating-point checks at \(U/t=64,128,256,512\) meet the source and final norm inequalities separately via kinetic row bounds \(J_s=16\), \(J_f=10\) (Fig.~\ref{fig:cubic}b). No exponent is fitted.
+
+\section{Filling changes which group is accessible}
+
+The separately registered eight-donor calculation keeps two tori, both momenta and both channels. The nominal \(2\times1\) atomic continuation uses the ordered \(X=1\) ranks under a fixed gap screen at \(U/U_*=1,1.5,2\), with \(U_*=2.36119564\) eV. At the two larger values, the qualified quarter-addition group carries \(0.497\)--\(0.499\) per site, over \(99\%\) of the total. Half-filled addition and removal carry \(7.0\times10^{-9}\)--\(5.25\times10^{-8}\) per site, at most \(2.36\times10^{-6}\) of the respective totals. At \(U_*\), unqualified groups are undefined. None of the half-filled eight-donor points meets the sufficient norm conditions, so those data illustrate the hierarchy but do not test Eq.~\eqref{eq:amp} or its asymptotic powers.
+
+Window and pair-Gram diagnostics are in the Supplemental Material, Secs.~S8--S10.
+
+\section{Relation to prior selection rules}
+
+The grading by doublon change is standard in the canonical strong-coupling expansion \cite{mgy}. The generator's second-order term has only grades \(\pm1\), so it cannot raise the grade of \(B\) by two \cite{cp,delannoy}. Equation~\eqref{eq:cancel} is the atomic block of \(\tfrac12[T_{+1},[T_{+1},B]]\), where \(T_{+1}\) is the doublon-raising part of \(T\). Carmelo and Penc's fourth power for the absolute forbidden single-electron weight concerns a different probe. Carmelo, Martelo and Sacramento use the Fourier-transformed onsite pair operator and set aside the weak third and higher upper groups \cite{cms}. At half filling their second upper band corresponds to \(X_f=0\) for addition. Their frequency-edge analysis does not give the integrated local-probe bound for \(X_f=1\). Their remark that higher groups are weak is the qualitative one-dimensional precedent for the allocation statement; we add the integrated bound on general finite graphs. This comparison credits the prior qualitative suppression and does not establish priority for the quantitative bound.
+
+In sum, the complete half-filled onsite probe puts all but a fraction \(O(U^{-4})\) of its weight in the minimum-doublon group: occupancy selection removes the constant and linear amplitudes, a two-path cancellation removes the quadratic one, and grade support bounds every excited group. The proposed test is a charge-changing onsite probe with separately established isolation, measuring both the absolute and the normalized group weights. A number-conserving hopping drive can create a doublon and a hole directly and does not test this selection law. Neither an isolated group nor its accessibility establishes a dispersive bound branch, a persistent excitation, or collective coherence.
+
+\emph{Data and code availability.} The Lean sources, exact and numerical checks, registered records and review archives are in the \texttt{hubbard-graph-theorems} repository, \url{https://github.com/zhineos/hubbard-graph-theorems}, archived as \releasedoi.
+
+\begin{acknowledgments}
+The proofs build on Mathlib; we thank its contributors. No external funding was received. Generative AI tools were used under the author's direction: Claude (Anthropic) for text, code, Lean proofs and review; GPT models (OpenAI) for code and for an independent AI-assisted review and computational replay, not human peer review; DeepSeek models for the numerical solvers. The author checked the results and takes full responsibility for the content.
+\end{acknowledgments}
+
+\begin{thebibliography}{9}
+\bibitem{seibold} G. Seibold, F. Becca, and J. Lorenzana, Theory of antibound states in partially filled narrow band systems, \href{https://doi.org/10.1103/PhysRevLett.100.016405}{\emph{Phys. Rev. Lett.} \textbf{100}, 016405 (2008)}.
+\bibitem{rausch} R. Rausch and M. Potthoff, Multiplons in the two-hole excitation spectra of the one-dimensional Hubbard model, \href{https://doi.org/10.1088/1367-2630/18/2/023033}{\emph{New J. Phys.} \textbf{18}, 023033 (2016)}.
+\bibitem{mgy} A. H. MacDonald, S. M. Girvin, and D. Yoshioka, \(t/U\) expansion for the Hubbard model, \href{https://doi.org/10.1103/PhysRevB.37.9753}{\emph{Phys. Rev. B} \textbf{37}, 9753 (1988)}.
+\bibitem{cp} J. M. P. Carmelo and K. Penc, Finite-energy pseudoparticle theory for the 1D Hubbard model II: holon and spinon dominant processes for the few-electron spectral weight properties, \href{https://arxiv.org/abs/cond-mat/0303279v2}{arXiv:cond-mat/0303279v2}, Eqs.~(23), (26), (31)--(32), (54)--(55).
+\bibitem{delannoy} J.-Y. P. Delannoy, M. J. P. Gingras, P. C. W. Holdsworth, and A.-M. S. Tremblay, N\'eel order, ring exchange, and charge fluctuations in the half-filled Hubbard model, \href{https://doi.org/10.1103/PhysRevB.72.115114}{\emph{Phys. Rev. B} \textbf{72}, 115114 (2005)}; Eq.~(7) of \href{https://arxiv.org/abs/cond-mat/0412033v3}{arXiv:cond-mat/0412033v3}.
+\bibitem{cms} J. M. P. Carmelo, L. M. Martelo, and P. D. Sacramento, One- and two-electron spectral function expressions in the vicinity of the upper-Hubbard bands lower limit, \href{https://doi.org/10.1088/0953-8984/16/8/020}{\emph{J. Phys.: Condens. Matter} \textbf{16}, 1375--1399 (2004)}; Eq.~(22) and Secs.~4.2, 4.5 of \href{https://arxiv.org/abs/cond-mat/0307729v3}{arXiv:cond-mat/0307729v3}.
+\end{thebibliography}

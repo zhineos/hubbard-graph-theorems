@@ -1,0 +1,3 @@
+import HubbardGraphTheorems.PairCubicRemainder
+
+#print axioms HubbardMoments.pair_cubic_remainder

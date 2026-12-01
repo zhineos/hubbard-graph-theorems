@@ -1,0 +1,175 @@
+% Body of Weighted Triangle Identities, shared by weighted_triangles.tex (preprint) and weighted_triangles_prb.tex (REVTeX).
+\title{Weighted Triangle Identities for Projected Hubbard Hamiltonians\\ and Virtual Doublon Paths}
+
+\author{D.~Souza}
+\noaffiliation
+\date{29 November 2026}
+
+\begin{abstract}
+Triangles are the shortest closed paths on which the sign of electron hopping matters. In the low, doublon-free sector of the Hubbard model, their leading imprint sits in two fixed-spin traces: the third moment of the projected hopping \(T_0\), and the trace of \(T_0\) times the virtual-doublon operator \(V=T_1^\dagger T_1\). We evaluate both exactly on an arbitrary finite graph of \(N\ge3\) sites with complex Hermitian hopping \(h\) of zero diagonal, for \(a\) up and \(b\) down electrons with \(a+b\le N\). With \(n=a+b\), \(r=N-n\) and \(C_3=\Tr h^3\), the normalized traces are \(r[n(r-1)-a(a-1)-b(b-1)]\,C_3/[N(N-1)(N-2)]\) and \(2abr\,C_3/[N(N-1)(N-2)]\). The hopping thus enters only through one gauge-invariant triangle sum, weighted by two different combinatorial laws. In the projected moment, a particle relayed around a triangle and two exchanged same-spin particles contribute with opposite signs; the virtual path always carries one particle past an opposite-spin spectator and has a single sign. At balanced projected density \(2/3\) the projected moment therefore vanishes for every hopping matrix, whereas the cross trace survives whenever \(C_3\neq0\). The cross trace fixes the exact \(1/U\) correction to the variance of the low Hubbard block on any finite graph, a correction absent on triangle-free graphs. On a three-site ring it predicts the leading-order flux contrast \(-8t^3/U\), which the exact spectrum confirms. For uniform hopping, the grand-canonical forms reproduce the third-order coefficients of earlier high-temperature series. Both identities are machine-checked in Lean~4, and the kernel check has been independently replayed.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Spectral moments turn the strongly interacting Hubbard model~\cite{Hubbard1963,HarrisLange1967} into a counting problem: each trace of the Hamiltonian is a sum over closed paths on the configuration graph. In the doublon-free sector, the second and fourth moments of the projected hopping resolve connectivity and four-hop loop geometry, and on triangle-free graphs the third moment and the \(1/U\) term of the low-band variance vanish identically~\cite{Souza2026}. Triangles are therefore where the sign of the hopping first matters. They produce kinetic frustration and particle--hole asymmetry on nonbipartite lattices~\cite{KoretsuneOgata2002,HaerterShastry2005,HaerterPetersonShastry2006,Morera2023}, effects now imaged in triangular-lattice quantum simulators~\cite{Xu2023,Lebrat2024,Prichard2024}, and they are the only three-hop graph in high-temperature linked-cluster expansions of the Hubbard model~\cite{SinghOitmaa2022,Bradley2023}.
+
+Much of this is known in special settings. Henderson, Oitmaa and Ashley tabulated the grand-canonical third-order coefficients on the fcc lattice explicitly~\cite{HendersonOitmaaAshley1992}, extending earlier series~\cite{HonePincus1973,BeniPincusHone1973,Plischke1974,Brauneck1977,Kubo1980,KuboTada1983,KuboTada1984}; triangular-lattice series are in Refs.~\cite{KoretsuneOgata2002,Bradley2023}. Fixed-particle-number traces are the basic objects of statistical spectroscopy~\cite{FrenchRatcliff1971,ChangFrenchThio1971}, and occupation-weighted polygon factors are standard in high-temperature series for hard-core bosons, the spin-\(\tfrac12\) \(XY\) model~\cite{BettsElliottLee1970,Lee1971,RogiersDekeyser1973,DekeyserRogiers1975,DekeyserReynaert1976}. Triangular three-hop processes are themselves standard in strong-coupling and series expansions~\cite{ChaoSpalekOles1977,MacDonaldGirvinYoshioka1988,SinghOitmaa2022,Bradley2023}, and we do not claim that they are new. What we add is their exact canonical form: fixed spin populations, an arbitrary finite graph and arbitrary complex weights.
+
+In that setting both triangle-carrying traces are proportional to \(C_3=\Tr h^3\), but with different filling coefficients, and the difference has a transparent origin. Three projected hops can either relay one particle around a triangle or exchange two same-spin particles, and the two orders carry opposite fermionic signs. The virtual path, which passes once through a doubly occupied site, admits only one order, with positive sign. Our results are:
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}\renewcommand{\labelenumi}{(\roman{enumi})}
+\item closed formulas for both traces on every finite simple graph, for any spin populations and complex Hermitian hopping (Theorems~\ref{thm:cubic} and~\ref{thm:cross});
+\item the two combinatorial laws behind them, which make the projected moment vanish at balanced projected density \(2/3\), while the virtual coefficient stays positive and the cross trace is nonzero whenever \(C_3\neq0\) (Sec.~\ref{sec:consequences});
+\item the exact \(1/U\) term of the low-block variance on any finite graph, and a leading-order three-site flux contrast \(-8t^3/U\) with a built-in particle--hole control (Sec.~\ref{sec:variance});
+\item end-to-end proofs in Lean~4, with an independent, AI-assisted kernel replay (Sec.~\ref{sec:verification}).
+\end{enumerate}
+For uniform hopping in the grand-canonical ensemble, the formulas reproduce the published fcc coefficients, which serves as an independent check.
+
+\section{Setting}
+
+Let \(G\) have \(N\ge3\) sites and let \(h=h^\dagger\) be the actual hopping matrix, with \(h_{ii}=0\) and possibly zero or complex entries:
+\begin{equation}
+ H=\sum_{i,j,\sigma}h_{ij}c^\dagger_{i\sigma}c_{j\sigma}+U\sum_i n_{i\uparrow}n_{i\downarrow}.
+\end{equation}
+In the convention \(-\sum t_{ij}c^\dagger_{i\sigma}c_{j\sigma}\) one has \(h=-t\). Fix \(a\) up and \(b\) down electrons, \(n=a+b\le N\) and \(r=N-n\) empty sites. Let \(P_0\) project onto the doublon-free subspace of this sector, of dimension \(N!/(a!\,b!\,r!)\), and let \(Q_1\) project onto states with exactly one doubly occupied site. Define
+\begin{equation}
+ T_0=P_0H_tP_0,\qquad T_1=Q_1H_tP_0,\qquad V=T_1^\dagger T_1,
+\end{equation}
+so that \(T_0-V/U\) is the effective Hamiltonian of the low block through first order in \(1/U\)~\cite{SchriefferWolff1966,MacDonaldGirvinYoshioka1988,BravyiDiVincenzoLoss2011}. Write \(\langle X\rangle=\Tr_{P_0}X/\dim P_0\) and \(\ff3=N(N-1)(N-2)\). The triangle invariant is
+\begin{equation}
+ C_3=\Tr h^3=6\sum_{i<j<k}\Re\,(h_{ij}h_{jk}h_{ki}).
+\end{equation}
+The two orientations of a triangle contribute complex conjugates, and each has three cyclic representatives. Under a site gauge \(h\mapsto DhD^\dagger\) with diagonal unitary \(D\), every closed product is invariant.
+
+\section{Main results}
+
+\emph{Hypotheses.} \(G\) is a finite simple graph with \(N\ge3\) sites. The hopping matrix \(h\) is Hermitian with zero diagonal; complex entries are allowed, and missing bonds are zeros. The spin populations are any \(a,b\ge0\) with \(a+b\le N\). A uniform onsite energy \(\varepsilon\) shifts \(T_0\) by \(\varepsilon n\) and leaves \(V\), the centered third moment and the covariance \(\langle T_0V\rangle-\langle T_0\rangle\langle V\rangle\) unchanged. Nonuniform onsite energies are not covered.
+
+\begin{theorem}[Projected third moment]\label{thm:cubic}
+\begin{equation}
+ \langle T_0^3\rangle=\frac{r\,[\,n(r-1)-a(a-1)-b(b-1)\,]}{\ff3}\,C_3 .
+ \label{eq:cubic}
+\end{equation}
+\end{theorem}
+
+\begin{theorem}[Virtual-doublon cross trace]\label{thm:cross}
+\begin{equation}
+ \langle T_0V\rangle=\frac{2abr}{\ff3}\,C_3 .
+ \label{eq:cross}
+\end{equation}
+\end{theorem}
+
+Since \(T_0\) has zero diagonal, Eq.~\eqref{eq:cubic} is also the centered third moment of the projected spectrum. Both statements hold for every finite simple graph, every pair of spin populations and arbitrary complex weights. In particular they do not assume a lattice, uniform hopping magnitude or bipartiteness. Figure~\ref{fig:paths} shows the three admissible path types and the filling dependence of the two coefficients.
+
+\begin{figure*}[t]
+\centering
+\input{figures/fig_triangle_paths.tex}\\[8pt]
+\includegraphics[width=\textwidth]{fig_filling.pdf}
+\caption{Triangle paths and filling coefficients. (a) Relay: one particle circulates through two empty sites; fermionic sign \(+1\), any spin. (b) Exchange: two same-spin particles and one empty site; the particles are transposed, fermionic sign \(-1\). (c) Virtual path: hop 2 enters the one-doublon sector at an opposite-spin site and hop 3 returns; fermionic sign \(+1\). Numbers give the time order. The signs are fermionic permutation signs; the hopping product enters separately, through \(C_3\). The cross trace \(\langle T_0V\rangle\) contains no factor \(1/U\), which appears only in the effective Hamiltonian \(T_0-V/U\). Colors follow Ref.~\cite{Souza2026}: connectivity in blue, exchange in vermillion, virtual doublon in green. (d) Sign of the large-\(N\) cubic coefficient \(c_3=\rho(1-\rho)[1-(3+p^2)\rho/2]\) versus projected density \(\rho=n/N\) and polarization \(p=(a-b)/n\). Relay dominates in the blue region and exchange in the vermillion one; the boundary is \(\rho=2/(3+p^2)\). (e) Large-\(N\) virtual cross coefficient \(c_V=\rho^2(1-\rho)(1-p^2)/2\). The dotted line marks \(\rho=2/3\), where \(c_3\) vanishes at \(p=0\) and \(c_V\) is maximal.}
+\label{fig:paths}
+\end{figure*}
+
+\section{Proof}
+
+Expand each diagonal matrix element of the trace in ordered single hops \(c^\dagger_{j\sigma}c_{i\sigma}\) with \(i\ne j\). In the occupation basis the amplitude of a hop \(i\to j\) is \(h_{ji}\) times a fermionic sign. A closed route therefore carries the product of entries of \(h^{\mathsf T}\) around a cycle, and transposition leaves \(\Tr h^3\) unchanged.
+
+\begin{lemma}[Triangle support]\label{lem:support}
+In a fixed-spin occupation basis, every closed sequence of three single hops traverses a directed triangle on three distinct sites, and all three hops move the same spin species.
+\end{lemma}
+
+\begin{proof}
+For each spin, closure of the site occupations makes the multigraph of that spin's hops balanced, with equal in- and out-degree at every site. A balanced loopless multigraph is an edge-disjoint union of directed cycles of length at least two. A spin with one hop cannot be balanced. A spin with two hops would form a two-cycle and leave a single unbalanced hop for the other spin. Hence all three hops share one spin and form a directed triangle.
+\end{proof}
+
+The fermionic sign of a closed route equals the sign of the permutation it induces on the moving particles, independent of the orbital ordering and of the positions of spectators.
+
+\emph{Proof of Theorem~\ref{thm:cubic}.} Fix an unordered triangle and one orientation. By Lemma~\ref{lem:support} only the three triangle sites matter. Given the initial occupation of those sites, exactly two patterns admit a closed route of three projected hops, as shown in Fig.~\ref{fig:paths}(a,b):
+\begin{itemize}
+ \item \emph{Relay.} One particle and two empty sites. The particle circulates, so the sign is \(+1\).
+ \item \emph{Exchange.} Two same-spin particles and one empty site. The first hop enters the hole, the next hop is forced, and the two identical particles are transposed, so the sign is \(-1\).
+\end{itemize}
+Every other pattern blocks a hop or ends in a different spin configuration. For each pattern there are three choices of the distinguished site, and each choice admits exactly one time order. Averaged uniformly over the sector, the occupations of three given sites are a draw without replacement from \(a\) up, \(b\) down and \(r\) empty labels. The relay and exchange probabilities are therefore \(nr(r-1)/\ff3\) and \([a(a-1)+b(b-1)]r/\ff3\). All routes multiply the same three hopping entries. For hard-core bosons both orderings of a polygon contribute with positive sign~\cite{DekeyserReynaert1976}; fermionic statistics turn relay and exchange into a competition. Summing the two orientations gives \(2\Re\) of the oriented product, and summing over triangles gives
+\begin{align*}
+ \langle T_0^3\rangle&=3\cdot\frac{nr(r-1)-[a(a-1)+b(b-1)]\,r}{\ff3}\\
+ &\quad\times2\sum_{i<j<k}\Re\,(h_{ij}h_{jk}h_{ki}),
+\end{align*}
+which is Eq.~\eqref{eq:cubic}.\hfill\(\square\)
+
+\emph{Proof of Theorem~\ref{thm:cross}.} Use cyclicity to write \(\Tr(T_0V)=\Tr(T_1^\dagger T_1T_0)\). The route is then a projected hop \(x\to y\), a hop \(y\to w\) into \(Q_1\), and a return \(w\to x\), as in Fig.~\ref{fig:paths}(c). The sector constraints fix the occupation: \(x\) holds the moving spin \(\sigma\), \(y\) is empty, and \(w\) holds the opposite spin \(\bar\sigma\). The third hop must remove \(\sigma\) from \(w\), or the final spin labels would differ. The same particle therefore circulates past a spectator, and the sign is \(+1\). The probability of this occupation of an ordered triple is \((abr+bar)/\ff3\). Summing over all ordered triples of distinct sites reproduces \(\Tr h^3\), which gives Eq.~\eqref{eq:cross}.\hfill\(\square\)
+
+\section{Consequences}\label{sec:consequences}
+
+\emph{Gauge invariance and cancellations.} Both traces are gauge invariant and see the hopping only through \(C_3\). They vanish on triangle-free graphs~\cite{Souza2026}. They also vanish whenever triangle products cancel through phases or signs, for example when every oriented triangle product is purely imaginary. They cannot distinguish individual triangles.
+
+\emph{Filling dependence.} With imbalance \(m=a-b\), the two numerators are
+\begin{equation}
+ r\Big[n\big(N-\tfrac32n\big)-\tfrac12m^2\Big]\quad\text{and}\quad \tfrac12r(n^2-m^2).
+\end{equation}
+At balance (\(m=0\)) the cubic moment vanishes exactly at \(n=2N/3\) when \(3\mid N\), while the virtual coefficient is strictly positive for \(0<n<N\). As \(N\to\infty\) with \(\rho=n/N\) and \(p=m/n\) fixed, the coefficients tend to \(c_3\) and \(c_V\) of Fig.~\ref{fig:paths}(d,e). Full polarization (\(p=\pm1\)) removes the virtual term, because no opposite-spin spectator is available. Both coefficients carry the factor \(r\) and vanish at half filling for a simple reason: with every site singly occupied, \(T_0=0\). This is compatible with, but distinct from, the absence of odd powers of real hopping in the half-filled effective spin Hamiltonian~\cite{SenChitra1995}. A vanishing third moment does not make the spectrum symmetric.
+
+\emph{Cancellation without bipartiteness.} The cancellation is a statement about sector traces, not a symmetry of the configuration graph. Take triangles \(012\) and \(345\) with cyclic weights \((1,2,3)\) and \((1,1,-2)\), joined by a unit edge \(03\), in the sector \((a,b)=(2,2)\). The 90-state projected configuration graph contains an odd cycle with nonzero amplitude product, yet the exact integer traces are \(C_3=24\), \(\Tr_{P_0}T_0^3=0\) and \(\Tr_{P_0}(T_0V)=288\), as Eqs.~\eqref{eq:cubic}--\eqref{eq:cross} require.
+
+\emph{Particle--hole relation.} The full particle--hole map \(c_{i\sigma}\mapsto c^\dagger_{i\sigma}\) sends \(h\mapsto-h^{\mathsf T}\) and the sector \((a,b)\mapsto(N-a,N-b)\), and it adds the constant \(U(N-\hat N)\). It therefore maps the minimum-doublon subspace of an electron sector with \(n\ge N\) onto the doublon-free hole sector. Since \(\Tr(-h^{\mathsf T})^3=-C_3\), the third moment of the hopping restricted to that subspace is given by Eq.~\eqref{eq:cubic} with \((a,b)\to(N-a,N-b)\) and \(C_3\to-C_3\).
+
+\emph{Grand-canonical form.} Weighting sectors by spin fugacities \(x,y\) with \(z_0=1+x+y\), the site occupations become independent with probabilities \(1/z_0\), \(x/z_0\) and \(y/z_0\). The coefficients of \(C_3\) become \(A=(x+y-x^2-y^2)/z_0^3\) and \(B=2xy/z_0^3\). For uniform hopping these specializations are not new. On the fcc lattice with \(h=-t\), \(C_3/N=-48t^3\). At zero field (\(x=y\)), the hopping-degree-three terms of \(\ln Z\) per site are \((\beta t)^3(1+2x)^{-3}[16x(1-x)+96x^2/(\beta U)]\), to leading order in \(1/(\beta U)\) and up to terms of order \(e^{-\beta U}\). Both coefficients appear explicitly in the fcc table of Ref.~\cite{HendersonOitmaaAshley1992}; see the Supplemental Material, which also fixes the sign convention of that table. At \(x=y=1\), \(A\) vanishes. This is the fugacity-one point \(\rho=2/3\) of the projected model at infinite temperature. There the high-temperature chemical potential changes sign and the Mott--Heikes term of the thermopower vanishes~\cite{HaerterPetersonShastry2006,PetersonShastryHaerter2007}, so the cancellation of the projected cubic moment occurs at a known special point. The canonical, finite-sector and complex-weight statements are the ones proved here.
+
+\section{Finite-\texorpdfstring{\(U\)}{U} variance and a three-site test}\label{sec:variance}
+
+Because \(\langle T_0\rangle=0\), the identity
+\begin{equation}
+ \Var_{P_0}\!\Big(T_0-\frac VU\Big)=\Var_{P_0}T_0-\frac{4abr}{U\,\ff3}\,C_3+\frac{\Var_{P_0}V}{U^2}
+ \label{eq:var}
+\end{equation}
+holds exactly. At fixed \(N\) and \(h\), the Schrieffer--Wolff construction~\cite{SchriefferWolff1966,BravyiDiVincenzoLoss2011} gives a block Hamiltonian unitarily equivalent to the exact low block, \(H_{\rm eff}=T_0-V/U+R\) with \(\|R\|=O(U^{-2})\). Normalized Hilbert--Schmidt Cauchy--Schwarz bounds the change of variance by \(2\sqrt{\Var K}\,\|R\|+\|R\|^2\), where \(K=T_0-V/U\). The variance of the exact low block is therefore
+\begin{equation}
+ \mu_{2,c}(U)=\Var_{P_0}T_0-\frac{4abr}{U\,\ff3}\,C_3+O(U^{-2}).
+\end{equation}
+This fixes the \(1/U\) coefficient \(-2\langle T_0V\rangle\) of Ref.~\cite{Souza2026} on every finite graph. The \(U^{-2}\) coefficient also involves the third-order effective Hamiltonian~\cite{Souza2026}, and no volume-uniform remainder is asserted.
+
+\emph{Three-site ring.} For \(N=3\) and \((a,b)=(1,1)\), the projected sector is the six-state low block. Relay and exchange are impossible, so \(\langle T_0^3\rangle=0\), while \(\langle T_0V\rangle=C_3/3\). Take equal magnitudes and loop phase \(\Phi\), so that \(C_3=6t^3\cos\Phi\) in the convention where the actual entries are \(+t\) at \(\Phi=0\). The flux contrast of the low-block variance is then \(-8t^3/U\) at leading order. The exact two-flux spectrum (Supplemental Material) gives
+\begin{equation}
+ \Var(0)-\Var(\pi)=-\frac{8t^3}{U}+\frac{104\,t^5}{U^3}+O\!\Big(\frac{t^7}{U^5}\Big);
+\end{equation}
+the \(U^{-2}\) coefficients of the two variances coincide. Table~\ref{tab:ring} lists exact values, and Fig.~\ref{fig:ring} shows how the exact contrast approaches the leading term. By the particle--hole relation, the two-hole sector \((2,2)\) of the same ring realizes the opposite loop sign. Its contrast is exactly the negative of the \((1,1)\) contrast at every \(U\). With flux control, the four combinations of loading and loop phase therefore give a signal and a null test. Without flux control, the contrast equals \(\Var_{(1,1)}(0)-\Var_{(2,2)}(0)\), so comparing two- and four-fermion loadings at a single, calibrated loop phase measures it, provided both loadings realize the same hopping magnitudes and interaction. The same particle--hole sign flip underlies the doping asymmetries observed in triangular-lattice simulators~\cite{Xu2023,Lebrat2024,Prichard2024}. The observable requires all six eigenvalues of the isolated low block, with their multiplicities, not only bright transitions: an intensity-weighted spectrum does not give the uniform spectral variance. To our knowledge, the levels of an interacting spinful three-site ring have not yet been resolved as a function of loop phase. The closest proposal is tunnelling spectroscopy of a triangular triple quantum dot~\cite{Shim2009}. The ingredients exist separately: quantum-dot rings and triangles with magnetic flux or charge frustration~\cite{Gaudreau2009,Seo2013}, quantum-dot plaquettes~\cite{Dehollain2020}, level spectroscopy of two fermions in a double well~\cite{Murmann2015}, programmable fermionic tweezer arrays~\cite{Spar2022,Yan2022}, and tunable flux on a three-qubit triangle for hard-core bosons~\cite{Roushan2017}.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_ring.pdf}
+\caption{Flux contrast \(C=\Var(0)-\Var(\pi)\) of the low-block variance on the three-site ring with two opposite-spin fermions. (a)~Exact two-flux solution (solid), leading term \(-8t^3/U\) of Theorem~\ref{thm:cross} (dashed), the two-term series (dotted), and exact diagonalization (circles). (b)~Relative deviation from the leading term, approaching \(13\,t^2/U^2\). No parameter is fitted.}
+\label{fig:ring}
+\end{figure}
+
+\begin{table}[t]
+\caption{Exact low-block variance contrast \(\Var(0)-\Var(\pi)\) of the three-site ring with two opposite-spin fermions, in units of \(t^2\), and its deviation from the leading term \(-8t^3/U\).}
+\label{tab:ring}
+\begin{ruledtabular}
+\begin{tabular}{rrr}
+\(U/t\) & Exact contrast & Deviation from \(-8t^3/U\)\\
+\hline
+4 & \(-1.13108\) & 43.45\%\\
+8 & \(-0.82965\) & 17.04\%\\
+16 & \(-0.47565\) & 4.87\%\\
+32 & \(-0.24686\) & 1.26\%\\
+64 & \(-0.12460\) & 0.32\%\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\section{Verification}\label{sec:verification}
+
+\emph{Exact arithmetic.} Unnormalized traces were assembled from signed Fock-space matrices over the Gaussian integers, independently of the path proof. This covered 440 fixed-spin cases on 20 graphs, including complex flux, bipartite negative controls, and graphs with \(C_3=0\) but imaginary oriented triangle products. An independent, AI-assisted computational replay in a separate environment reproduced these checks byte for byte, along with the six-site and three-site examples.
+
+\emph{Formal proof.} Both theorems are proved end to end in Lean~4 with Mathlib~\cite{deMouraUllrich2021,mathlib2020}. The Fock basis consists of sets of occupied spin orbitals, with the sign of each creation or annihilation given by the number of occupied orbitals below it. \(P_0\) is the image of all fixed-spin configurations, and \(Q_1\) contains configurations with exactly one doubly occupied site. The proof enumerates closed three-hop routes. It then constructs a bijection with directed triangles carrying a first hop and a moving spin, matches the sector gates to the occupation tables, and sums the indicators over the fixed-spin basis. The headline declarations are \texttt{weighted\_projected\_third\_moment} and \texttt{weighted\_virtual\_triangle\_cross}. All 38 audited declarations depend only on the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, with no \texttt{sorryAx}. An independent, AI-assisted kernel replay from a fresh extraction of the frozen sources, on a separate machine, passed. It rebuilt 22 of 22 project modules, ran 4 of 4 axiom audits and checked 47 of 47 payload checksums. The formalization builds on the released library of Ref.~\cite{SoftwareHSM}. The Schrieffer--Wolff variance asymptotics of Sec.~VI are not formalized. Fermionic sign bookkeeping has been formalized in an abstract Wick algebra~\cite{ToobySmith2025Wick}. Here the signs are computed on an explicit fermionic Fock space.
+
+\section{Conclusion}
+
+A single invariant, \(C_3\), carries the odd-loop content of the projected Hubbard Hamiltonian into its two leading triangle traces, through two different combinatorial laws. In the projected moment, circulation and exchange compete; this gives the filling factor \(r[n(r-1)-a(a-1)-b(b-1)]\) and its cancellation at balanced projected density \(2/3\). The virtual-doublon path admits only circulation past a spectator; this gives \(2abr\), which survives the cancellation. Both identities hold exactly on every finite graph and are machine-checked. They supply closed canonical benchmarks for series expansions and for quantum simulators of frustrated Hubbard systems, and the three-site ring turns them into a falsifiable prediction with a built-in particle--hole control.
+
+\emph{Data and code availability.} The Lean sources, exact and numerical checks, recorded results and review archives are in the \texttt{hubbard-graph-theorems} repository, \url{https://github.com/zhineos/hubbard-graph-theorems}, archived as \releasedoi. It depends on the released library of Ref.~\cite{SoftwareHSM}.
+
+\begin{acknowledgments}
+The formal proofs build on Mathlib, and we thank its contributors. This work received no external funding. Generative AI tools were used in this work. Claude (Anthropic) was used under the author's direction to draft and revise text, code and Lean proofs, to screen and verify the literature, and to review the statements and proofs. GPT models (OpenAI) were used in writing code and for an independent AI-assisted review and computational replay of the statements, proofs, numerical checks and Lean build; no human peer review is implied. DeepSeek models were used in writing the numerical solvers. The author checked the results and takes full responsibility for the content.
+\end{acknowledgments}
+
+\bibliography{references}

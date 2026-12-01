@@ -1,0 +1,316 @@
+% Supplemental Material of Excess-Doublon Spectral Selection (preprint style, one column).
+\documentclass[10pt,letterpaper]{article}
+\usepackage{zpreprint}
+\usepackage{longtable}
+\input{macros}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\hypersetup{
+  pdftitle={Supplemental Material: Fourth-Power Suppression of Excess-Doublon Weight in Half-Filled Hubbard Pair Spectra},
+  pdfauthor={D. Souza},
+  pdfkeywords={Hubbard model, onsite pair spectra, Riesz projectors, cubic bound, allocation corollary, Lean 4}}
+\shorttitle{Supplemental Material\enspace\textperiodcentered\enspace Fourth-power suppression of excess-doublon weight}
+\subject{Supplemental Material}
+\firstpagenote{Preprint\enspace\textperiodcentered\enspace 29 November 2026}
+\title{Supplemental Material: Fourth-Power Suppression of Excess-Doublon Weight in Half-Filled Hubbard Pair Spectra}
+\author{D.~Souza}
+\noaffiliation
+\date{29 November 2026}
+\begin{document}
+\maketitle
+
+This supplement gives the proofs and records behind the main text. Sections~S1--S7 contain the support and sum rules, the cubic amplitude bound, the denominator, the allocation corollary, the exact witness, the finite-\(U\) controls and the formal inventory. Sections~S8--S11 keep the finite-density diagnostics of the eight-donor calculation. Section~S12 lists the commands that reproduce every number from the files in this repository.
+
+\section{Exact Fock-space support and local sum rules}
+
+Let \(S\) be the set of occupied spin orbitals in a Fock basis ordered by any injective orbital ordering. Creation or annihilation at orbital \(o\) carries the sign \((-1)^{|\{s\in S:s<o\}|}\), or is zero if Pauli blocked. A product \(B_i^+=c^\dagger_{i\uparrow}c^\dagger_{i\downarrow}\) is nonzero on \(S\) precisely when both orbitals on site \(i\) are absent; the target adds the two orbitals. Its adjoint is nonzero precisely when both are present; the target removes them. In either case the allowed matrix element has modulus one. Thus on a nonzero entry the charge changes by \(\pm2\), and \(d(T)-d(S)=\pm1\) for the doublon counts. Multiplication by a diagonal count on the left (right) multiplies each entry by its target (source) value. This gives \([\Dop,B^\pm]=\pm B^\pm\) for arbitrary coherent combinations, with adjoint-conjugated coefficients for removal.
+
+For \(s\) singly occupied sites and \(e\) empty sites, \(N_e=2d+s\) and \(L=d+s+e\), hence \(d-e=N_e-L\). Packing the two spin sets with minimal overlap realizes \(d_{\min}=(N_e-L)_+\) for each nonempty spin sector: the first spin occupies its prescribed sites, and the second fills as many of the remaining sites as possible. Subtracting the atomic floor in source and destination blocks gives the rectangular excess-doublon identity. Vacuum or one-particle removal vanishes by charge support. At half filling an \(X=0\) configuration is singly occupied at every site, so neither pair operator survives; its \(X\) change on a nonzero entry is \(-1\) in either direction.
+
+Inserting the full final identity into the transition Gram gives
+\begin{align*}
+ \sum_{q,\ell}\Tr G_\ell^- &= \langle\Dop\rangle,\\
+ \sum_{q,\ell}\Tr G_\ell^+ &= L-N_e+\langle\Dop\rangle .
+\end{align*}
+The complete donor Fourier probes are related to local probes by a unitary transformation, so the two trace conventions agree without an additional momentum factor. The RHS measures doublon and empty-site probabilities summed over sites, respectively. The normalized removal Gram in real-space indices is not inferred from a coherent uniform line strength; it is obtained by integrating all Gram entries and undoing the Fourier basis change. The equal-time pair matrix is not divided by its trace before extracting the absolute leading eigenvalue or off-diagonal norm; the separate normalized value is undefined at zero trace.
+
+\section{Dressed projectors and the cubic amplitude bound}
+
+Use the notation of the main text, with \(J_c=\|T_c\|\), \(\alpha_c=2J_c/U<1\) and \(\lambda=1/U\). Fix finite sectors. After the constant subtraction and division by \(U\), \(K_c=X_c+\lambda T_c\), where \(X_c\) is diagonal with nonnegative integer eigenvalues. Around grade \(j\) use the contour \(\Gamma_j=\{z:|z-j|=1/2\}\), on which the free resolvent \(R_c(z)=(z-X_c)^{-1}\) has \(\|R_c(z)\|=2\). The series
+\[
+ (z-K_c)^{-1}=\sum_{n\ge0}R_c(z)\big[\lambda T_cR_c(z)\big]^n
+\]
+converges uniformly on \(\Gamma_j\), since \(\|\lambda T_cR_c\|\le\alpha_c<1\). Integrating and dividing by \(2\pi i\) gives \(E_j^c=\sum_{n\ge0}\lambda^nC_n^{c,j}\) with
+\[
+ C_n^{c,j}=\frac1{2\pi i}\oint_{\Gamma_j}R_c(z)\big[T_cR_c(z)\big]^n\,dz .
+\]
+The contour has length \(\pi\), so \(\|\lambda^nC_n^{c,j}\|\le\alpha_c^n\). By Weyl's inequality the spectrum of \(X_c+s\lambda T_c\) stays within \(\alpha_c/2<1/2\) of the integers for every \(s\in[0,1]\). The group continued from grade \(j\) therefore stays isolated inside \(\Gamma_j\) along the whole kinetic turn-on path, and a missing grade gives a zero projector. An isolated numerical group at larger \(J_c/U\) need not satisfy these bounds.
+
+Inserting the spectral decomposition \(X_c=\sum_a aP_a^c\) gives a finite word expansion
+\[
+ C_n^{c,j}=\sum_{a_0,\ldots,a_n}c_j(\mathbf a)\,P_{a_n}^cT_cP_{a_{n-1}}^c\cdots T_cP_{a_0}^c,
+ \qquad
+ c_j(\mathbf a)=[w^{r-1}]\prod_{a_\ell\ne j}(j-a_\ell+w)^{-1},
+\]
+where \(r\) is the multiplicity of \(j\) in \(\mathbf a\), and \(c_j=0\) for \(r=0\). This is the residue of \(\prod_\ell(z-a_\ell)^{-1}\) at \(z=j\), written with \(z=j+w\). Ordinary hopping changes \(\Dop\) by \(-1\), \(0\) or \(+1\), so consecutive grades in a nonzero word differ by at most one. In particular \(C_0^{c,j}=P_j^c\) and
+\[
+ C_1^{c,j}=\sum_{a\ne j}\frac{P_a^cT_cP_j^c+P_j^cT_cP_a^c}{j-a}.
+\]
+
+At half filling every nonzero onsite action has \(\Delta X=-1\), so \(P_{a'}^fBP_a^s=0\) unless \(a'=a-1\), and \(BP_0^s=0\). Write \(v_{m,k}=\lambda^{m+k}C_k^{f,1}BC_m^{s,0}\), so that \(M=E_1^fBE_0^s=\sum_{m,k\ge0}v_{m,k}\). Then:
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \(v_{0,k}=0\) for every \(k\), since \(BC_0^{s,0}=BP_0^s=0\);
+\item \(v_{1,0}=0\), since \(C_1^{s,0}\) maps into grades \(0\) and \(1\), and \(B\) sends grade \(1\) to \(X_f=0\);
+\item \(v_{1,1}+v_{2,0}=0\). The only word of \(C_2^{s,0}\) that survives \(P_1^fB\) is \(0\to1\to2\), with \(c_0=1/2\), and the only surviving part of \(C_1^{f,1}BC_1^{s,0}\) is \(-P_1^fT_fP_0^fBP_1^sT_sP_0^s\). Together they give Eq.~(2) of the main text, whose first product is twice the second;
+\item \(\|v_{m,k}\|\le\|B\|\,\alpha_s^m\alpha_f^k\).
+\end{itemize}
+These four properties are exactly the hypotheses of the Lean theorem \path{pair_cubic_remainder}, whose conclusion is Eq.~(3) of the main text. The factor two in the third item is the Lean theorem \path{half_filled_projected_pair_factor_two}, proved for the actual fermionic hopping and onsite pair operators. The word expansion and the identification of \(v_{m,k}\) with the Riesz coefficients are analytical.
+
+Each spectral projector is an orthogonal contraction, so \(\|E_1^fB\psi\|\le\|M\|\) for every unit \(\psi\in E_0^s\), and the same bound holds for any trace-one mixture supported in \(E_0^s\). The half-filled fixed-spin ground eigenspace lies in \(E_0^s\), because the lowest cluster is within \(\alpha_s/2<1/2\) of grade \(0\). Averaging local probes with \(\|B_i\|=1\) gives \(R_1\le L^{-1}\sum_i\|E_1^fB_iE_0^s\|^2=O(U^{-6})\). Similarly \(B_iE_0^s=B_i(E_0^s-P_0^s)\) and \(\|E_0^s-P_0^s\|\le\sum_{n\ge1}\alpha_s^n=\alpha_s/(1-\alpha_s)\), so \(R_{\rm tot}\le\alpha_s^2/(1-\alpha_s)^2\). All constants can depend on the volume and on the kinetic matrices.
+
+\section{Variational denominator}
+
+Assume both spin populations are present and there is a nonzero directed hopping entry. Construct a singly occupied Fock state \(\phi\) with the corresponding spin on the source and opposite spin on the target. The resulting hopped Fock state can arise by only that one directed orbital move, so the hopping amplitude does not cancel. With any common onsite constant removed, \(P_0^sT_sP_0^s=0\) and \(a=\|T_s\phi\|>0\). A surviving hop creates one doublon and one hole, so \(\chi=T_s\phi/a\) is orthogonal to \(\phi\) and \(\Dop\chi=\chi\). With \(J=\|T_s\|\), the compression of \(H_s\) to \((\phi,\chi)\) has entries \(0,a,a,U+b\), with \(b=\langle\chi,T_s\chi\rangle\le J\).
+
+Let \(\epsilon>0\) solve \(\epsilon(U+J+\epsilon)=a^2\). Replacing \(b\) by \(J\) only increases the quadratic form, and the vector \(a\phi-\epsilon\chi\) has Rayleigh quotient \(-\epsilon\) in the replacement compression. Hence \(E_{\rm g}\le-\epsilon\). For any unit ground state, split \(\psi=x+y\) with \(x=P_0^s\psi\), \(q=\|y\|^2\). The kinetic diagonal in \(x\) vanishes, the mixed terms are at least \(-2J\sqrt{q(1-q)}\), the \(y\) kinetic term is at least \(-Jq\), and \(\langle\Dop\rangle\ge q\). For \(U\ge J\),
+\[
+ E_{\rm g}\ge (U-J)q-2J\sqrt{q(1-q)}\ge-2J\sqrt q.
+\]
+Thus \(q\ge \epsilon^2/(4J^2)\), including for each state of a degenerate ground multiplet. Since \(\epsilon\le a\le J\le U\), the exact formula gives \(\epsilon\ge a^2/(3U)\). At half filling both full local probes have the same trace per site, \(\langle\Dop\rangle/L\), so this trace is bounded below by \(a^4/(36LJ^2U^2)\). Together with Sec.~S2, this gives \(R_{\rm tot}=\Theta(U^{-2})\) and \(R_1/R_{\rm tot}=O(U^{-4})\). The argument bounds the complete local-probe average. It does not prevent a particular coherent probe from cancelling.
+
+\section{Allocation among the final groups}
+
+This section proves the grade-support step of Sec.~III of the main text. The proof is analytical, not Lean-checked, and passed independent analytical review on 29 November 2026.
+
+\emph{Lemma.} \(C_k^{f,j}BC_m^{s,0}=0\) whenever \(m+k\le j\).
+
+\emph{Proof.} By the word expansion of Sec.~S2, a word contributes to \(C_n^{c,j}\) only if it visits grade \(j\), and consecutive grades differ by at most one. A word of \(C_m^{s,0}\) visits \(0\) and has \(m\) steps, so its output grade is at most \(m\). The probe lowers the grade by one and annihilates grade \(0\), so \(BC_m^{s,0}\) maps into grades at most \(m-1\). A word of \(C_k^{f,j}\) whose input grade is at most \(m-1\) visits \(j\) only if \(k\ge j+1-m\).\hfill\(\square\)
+
+With \(\alpha=\max(\alpha_s,\alpha_f)\), there are \(n+1\) pairs \((m,k)\) with \(m+k=n\), so
+\[
+ \|E_j^fBE_0^s\|\le\|B\|\!\!\sum_{m+k\ge j+1}\!\!\alpha_s^m\alpha_f^k
+ \le\|B\|\sum_{n\ge j+1}(n+1)\alpha^n
+ =\|B\|\,\frac{\alpha^{j+1}[(j+2)-(j+1)\alpha]}{(1-\alpha)^2}.
+\]
+The closed form follows from \(\sum_{n\ge0}(n+1)\alpha^n=(1-\alpha)^{-2}\) after subtracting the first \(j+1\) terms. For \(j\ge2\) the bound is \(O(\alpha^3)\); for \(j=1\), Sec.~S2 gives the same order through the disjoint-path cancellation. The \(E_j^f\) are mutually orthogonal, and there are at most \(L+1\) final grades. Hence
+\[
+ R_{\rm exc}=\sum_{j\ge1}R_j\le L^{-1}\sum_i\sum_{j\ge1}\|E_j^fB_iE_0^s\|^2=O(U^{-6}),
+\]
+and with Sec.~S3, \(R_0/R_{\rm tot}=1-R_{\rm exc}/R_{\rm tot}=1-O(U^{-4})\). The lemma uses only grade adjacency, the residue support of the coefficients and the half-filling probe shift. The disjoint-path cancellation enters only for \(j=1\). Like Eq.~(3) of the main text, the amplitude bound holds for any coherent probe in one channel, whereas the ratio needs the complete local-probe denominator. No volume-uniform bound is asserted.
+
+\emph{Numerical illustration (unregistered).} Floating-point exact diagonalization at \(U/(2\max_c\|T_c\|)=2,4,8,16\), and \(32\) for the witness, is consistent with these orders on three graphs. They are the four-site witness (final grades \(0,1\)), a \(2\times3\) triangular strip with random complex hopping (grades \(0\)--\(2\)) and a \(2\times4\) strip with random real signed hopping (addition, grades \(0\)--\(3\)). On all three, the log-slopes of \(R_{\rm exc}\) and of \(1-R_0/R_{\rm tot}\) approach \(-6.00\) and \(-4.00\) over the last interval, and the sum-rule defect stays below \(10^{-15}\). This illustrates the statement but does not prove it, and no exponent is inferred from it.
+
+\section{Exact cubic witness}
+
+All values in this section are exact, in units \(t=1\). Use the hopping of Sec.~III of the main text, the kinetic term \(\sum h_{ij}c^\dagger_{i\sigma}c_{j\sigma}\), the half-filled source \((2,2)\) and the final sectors \((3,3)\) or \((1,1)\). Order the eight orbitals as \(0{\uparrow},\ldots,3{\uparrow},0{\downarrow},\ldots,3{\downarrow}\) and identify occupied orbital \(k\) with bit \(2^k\). Creation and annihilation at \(k\) carry the factor \((-1)^{\#\{\text{occupied orbitals below }k\}}\). The local creator puts the up operator on the left; removal is its adjoint.
+
+\emph{Limiting ground state.} Since \(P_0^sT_sP_0^s=0\), the effective operator at order \(\lambda^2\) is \(-P_0^sT_sP_1^sT_sP_0^s\). Returning in two hops requires the same bond, which contributes \(4|h_{ij}|^2(\mathbf S_i\cdot\mathbf S_j-\tfrac14)\). The four bonds between \(A=\{0,2\}\) and \(B=\{1,3\}\) give \(16\,\mathbf S_A\cdot\mathbf S_B-16\); the \(0\)--\(2\) bond subtracts \(4\) on the \(A\)-singlet only. In the \(S_z=0\) source the spectrum is \((-48,-32,-20,-20,-16,0)\). Sublattice spins \(S_A=S_B=1\) coupled to total spin \(0,1,2\) give \(-48,-32,0\); the \(A\)-singlet gives the two levels \(-20\); and \(S_A=1\), \(S_B=0\) gives \(-16\). The minimum is simple and gapped, so the fixed-spin ground projector converges to the span of the vector \(g\) below, with \(\|g\|^2=12\).
+\begin{center}\small
+\begin{tabular}{lrrrrrr}\toprule
+Atomic mask & 195 & 165 & 105 & 150 & 90 & 60\\
+\(g\) (grouped-spin order) & \(-1\) & \(-2\) & \(-1\) & \(-1\) & \(-2\) & \(-1\)\\\bottomrule
+\end{tabular}
+\end{center}
+In site order this is coefficient \(2\) on the two alternating-spin configurations and \(-1\) on the other four singly occupied configurations, times the sign of reordering the occupied orbitals.
+
+\emph{Cubic coefficient.} Since \(B_iC_0^{s,0}=0\) and the orders through two vanish,
+\[
+ M_{3,i}=C_0^{f,1}B_iC_3^{s,0}+C_1^{f,1}B_iC_2^{s,0}+C_2^{f,1}B_iC_1^{s,0}.
+\]
+The site-0 entries on \(g\) show how the three terms combine:
+\begin{center}\small
+\begin{tabular}{lrrrr}\toprule
+Channel, output mask & \(C_0^{f,1}B_0C_3^{s,0}g\) & \(C_1^{f,1}B_0C_2^{s,0}g\) & \(C_2^{f,1}B_0C_1^{s,0}g\) & Sum\\\midrule
+Addition, 119 & \(-36-36i\) & \(24\) & \(24i\) & \(-12-12i\)\\
+Removal, 34 & \(36+36i\) & \(-24\) & \(-24i\) & \(12+12i\)\\\bottomrule
+\end{tabular}
+\end{center}
+At every site and in both channels, \(\|M_{3,i}g\|^2=576\) and \(\|B_iC_1^{s,0}g\|^2=144\). Dividing the site sums by \(4\|g\|^2=48\) and using convergence of the ground projector gives
+\[
+ \lim_{U\to\infty}U^2R_{\rm tot}=12,\qquad
+ \lim_{U\to\infty}U^6R_1=48,\qquad
+ \lim_{U\to\infty}U^4R_1/R_{\rm tot}=4 .
+\]
+This is sharpness for the actual half-filled ground state on this graph, not merely a nonzero entry somewhere in the atomic source space. Two calculations give these values. The first evaluates the residue formula (\path{checks/pair_disjoint_cubic.py}). The second uses a different orbital order and obtains the coefficients from \([X,C_n]=-[T,C_{n-1}]\) and \(E^2=E\), without residues (\path{checks/review_pair_cubic_recurrence.py}). An independent, AI-assisted computational replay, using exact symbolic arithmetic, reproduced the effective spectrum, the vanishing of every local-probe coefficient through order two, and the three limits in both channels.
+
+\section{Finite-\(U\) controls on four sites}
+
+\emph{Cubic control (registered).} The witness Hamiltonian was evaluated in floating point at \(U/t=64,128,256,512\) under a separate registration. The kinetic row bounds \(J_s=16\) and \(J_f=10\) give sufficient source and final gaps \(U-32\) and \(U-20\) along the whole hopping path. The final dressed group has rank four, and the fixed-spin ground ensemble has rank one at every point.
+\begin{center}\small
+\begin{tabular}{rrrr}\toprule
+\(U/t\) & \(U^2R_{\rm tot}\), both & \(U^6R_1\), add / remove & \(U^4R_1/R_{\rm tot}\), add / remove\\\midrule
+64 & 11.880347 & 47.936453 / 47.820744 & 4.034937 / 4.025197\\
+128 & 11.969922 & 47.998059 / 47.982366 & 4.009889 / 4.008578\\
+256 & 11.992470 & 47.999913 / 47.997911 & 4.002504 / 4.002337\\
+512 & 11.998117 & 47.999940 / 47.999689 & 4.000623 / 4.000602\\\midrule
+Exact limit & 12 & 48 / 48 & 4 / 4\\\bottomrule
+\end{tabular}
+\end{center}
+The limits are the exact values of Sec.~S5, not a fit. The record keeps the unscaled residues, all gap and weight bounds, and the eigensystem checks. An independent, AI-assisted replay in a different environment agreed to a maximum absolute difference of \(2.94\times10^{-7}\) (relative \(6.12\times10^{-9}\)) across the rescaled quantities. The floating-point records were not byte-identical across the two environments.
+
+\emph{Earlier fixture.} The v1.0 fixture, registered before the cubic theorem, has five nonzero hopping entries in units \(t=1\):
+\(h_{01}=1,\ h_{12}=3/4,\ h_{20}=i/2,\ h_{23}=5/8,\ h_{30}=-3/8\), with Hermitian reverse entries. The half-filled source has populations \((2,2)\) (36 states) and the two destinations \((3,3)\) and \((1,1)\) (16 each). The exact dyadic row-sum bounds are \(J_s=5.5t\) and \(J_f=3.75t\), so the larger \(2J/U\) is at most \(0.34375\) throughout \(U/t=32,64,128\). The sufficient source and final path gap minima at \(U/t=32\) are \(21t\) and \(24.5t\); both increase with \(U\).
+\begin{center}\small
+\begin{tabular}{rrrr}\toprule
+\(U/t\) & Total/site & Group/site & Group fraction \\\midrule
+32 & \(1.6294\times10^{-3}\) & \(2.4379\times10^{-10}\) & \(1.4962\times10^{-7}\)\\
+64 & \(4.0750\times10^{-4}\) & \(3.8662\times10^{-12}\) & \(9.4876\times10^{-9}\)\\
+128 & \(1.0188\times10^{-4}\) & \(6.0629\times10^{-14}\) & \(5.9509\times10^{-10}\)\\\bottomrule
+\end{tabular}
+\end{center}
+Both channels agree to the shown precision. The fixture checks the norm hypotheses and the earlier, weaker inequalities; its upper bound on the fraction exceeds one at all three points. It does not test a power law.
+
+\section{Formal proof inventory and independent replay}
+
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.30\linewidth}>{\raggedright\arraybackslash}p{.66\linewidth}@{}}
+\toprule
+Module (declarations) & Scope \\\midrule
+\path{ExcessDoublon} (10) & End-to-end Fock-operator support, exact onsite availability, vacuum and one-particle removal, the commutators \path{doublon_comm_pairPlus} and \path{doublon_comm_pairMinus}, and the fixed-charge shifts \path{excess_pairPlus} and \path{excess_pairMinus} (Eq.~(1) of the main text). \\
+\path{PairDisjointPaths} (14) & Raising hops on Fock states: commutation of disjoint ladder pairs, admissibility after a step or a probe, the order bijection \path{RaisingHop.orderEquiv}, \path{RaisingHop.order_sum_eq_twice} and \path{RaisingHop.physical_order_sum}. \\
+\path{PairPhysicalBridge} (8) & From actual hopping to raising hops: \path{CanHop.doublon_raise_iff}, block-column and occupation lemmas, \path{projected_probe_after_two_hops} and \path{projected_probe_between_hops}. \\
+\path{PairProjectedIdentity} (4) & \path{doublonRaise_eq_sum}, the double commutator \path{doublonRaise_double_comm}, \path{projected_pair_factor_two} and \path{half_filled_projected_pair_factor_two}: the first product of Eq.~(2) is twice the second. \\
+\path{PairCubicRemainder} (1) & \path{pair_cubic_remainder}: the double-series bound Eq.~(3) from the four properties listed in Sec.~S2. \\
+\path{PairResidueVariational} (8) & Conditional Hilbert-space inequality: \path{trialGain_spec}, \path{trialGain_rationalized}, \path{pair_ground_energy_le_neg_gain}, \path{pair_energy_ge_neg_kinetic_leakage}, \path{pair_ground_doublon_lower}, \path{trialGain_ge_inverse}, \path{total_pair_residue_ge_inverse_sq}, \path{normalized_pair_residue_le}. The assumptions supply the atomic trial, the split, the ground variational property and the sum-rule input. \\
+Analytical proofs & The Riesz representation and word expansion, the identification of \(v_{m,k}\), the Fock instantiation of the variational trial, spectral completeness, and the grade-support lemma of Sec.~S4. These are not claimed to be formal instances of the Lean lemmas. \\\bottomrule
+\end{tabular}
+
+\smallskip
+Every audit reports only \path{propext}, \path{Classical.choice} and \path{Quot.sound}, with no \path{sorryAx}. On 29 November 2026 an independent, AI-assisted replay on a separate Linux machine installed the pinned Lean~4.35.0 toolchain, fetched the nine pinned dependencies and rebuilt the modules from a fresh extraction of the reviewed archive; this is a computational replay, not human peer review. All 20 project modules built, all 6 audit scripts passed, all 45 declarations were audited, and no \path{sorryAx} or unexpected axiom appeared. The same AI-assisted review of the statements checked that the projected identity uses actual fermionic hopping and onsite pair operators rather than taking the path identity as a hypothesis. In this repository the modules live under \path{lean/HubbardGraphTheorems/}, with the Lean namespace \path{HubbardMoments} unchanged. The script \path{checks/verify_lean_migration.py} checks that the move from the reviewed archive changed import lines only.
+
+\section{Registered continuation: all channels and momentum blocks}
+
+Absolute donor weights are per site, while the uniform columns are coherent sums over the two individually normalized \(q\) probes, not per-site donor traces. Numerical zero is retained as a measured floating-point record but not plotted. A depth-cap failure is not assigned a weight or group slope.
+
+\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}lccrrrrrl@{}}
+\toprule Filling & \(U/U_*\) & Op. & Total/site & Group/site & Fraction & Unif. total & Unif. group & Screen \\\midrule
+\endhead
+\bottomrule\endlastfoot
+\input{tables/continuation_channels.tex}
+\end{longtable}
+\endgroup
+
+Here \(q=0,1\) labels the two translation characters, \(J\) is the row-sum bound in eV, \(g_{\rm obs}\) is the smallest \emph{evaluated} gap in eV (not a lower bound), and \(n_\lambda\) counts evaluated nodes before the deterministic stopping rule. Intervals of ranks are zero-based and half-open. Edges are final-ground-relative eV. \(\overline{\partial_U E}\) is the mean Hellmann--Feynman slope relative to the complete final ground multiplet; \(\mathcal O\) is the mean squared cosine of principal angles relative to the previous qualified \(U\) when measured. The trace of a compressed observable and its coherent filtered-state expectation are different quantities. Individual dyadic nodes and unrounded values remain in the archived JSON.
+
+\begingroup\scriptsize\setlength{\tabcolsep}{2.6pt}
+\begin{longtable}{@{}lcccrrrrlrrl@{}}
+\toprule Filling & \(U/U_*\) & Op. & \(q\) & Ranks & \(J\) & \(g_{\rm obs}\) & \(n_\lambda\) & Edges & Slope & \(\mathcal O\) & Screen \\\midrule
+\endhead
+\bottomrule\endlastfoot
+\input{tables/continuation_blocks.tex}
+\end{longtable}
+\endgroup
+
+The rigorous asymptotic estimate requires the full-sector operator norms, not the observed local gap along the path. On the nominal torus they can be found from the \(n\) smallest/largest one-body eigenvalue sums for each spin. The full half-filled source ratios \(J_s/U=1.3811,0.9207,0.6905\), and the \(n=3,5\) final ratios \(1.3054,0.8703,0.6527\), violate \(2J_c/U<1\) at each sampled half-filled interaction. This does not invalidate the numerical group screen.
+
+\section{Cumulative spectra and common-window tests}
+
+\emph{Summary of the window comparison (moved from the main text).} The transferred vacuum window is a distinct diagnostic. Across the registered cases it contains \(93.7\)--\(97.2\%\) of addition weight in vacuum, \(7.15\)--\(27.07\%\) at quarter filling, and \(0.00041\)--\(0.00322\%\) at half filling. On the \(2\times1\) torus the quarter-filled raw addition fraction is \(27.07\%\) in its own window but \(0.37\%\) in nominal's window (nominal: \(21.37\%\)). Neither comparison substitutes for the continued-group weights. Exact particle--hole comparison also requires changing the hopping to \(-h^{\mathsf T}\). Equal-time pair Grams are separate: for example, the quarter-filled leading trace fraction \(0.37\) exceeds the half-filled \(0.24\) in one comparison even though the whole matrix trace is much smaller (\(0.0167\) versus \(0.352\)).
+
+The CDFs show absolute trace and its own availability normalization on the final-ground-relative axis. Vertical shading is indicative of the registered windows, not a linewidth. Half-filled weight lost from the vacuum-transfer region does not visibly reappear there by taking the union with the other arms' windows. At quarter filling the \(2\times1\) raw and nominal ordering changes between own and common nominal windows.
+
+\newcommand{\cdf}[2]{\begin{figure}[p]\centering
+ \includegraphics[width=\textwidth,height=.78\textheight,keepaspectratio]{../../evidence/finite_density/reports/molecular_pair_cumulative_#1/cumulative_#2.png}
+ \caption{Archived #1 CDF, #2 channel: both geometries and momentum characters.}\end{figure}}
+\cdf{quarter}{plus}
+\cdf{quarter}{minus}
+\cdf{half}{plus}
+\cdf{half}{minus}
+
+The next table gives availability per site and fractional weights for the own, common nominal, union and intersection windows. Multiply a fraction by its row's availability to obtain absolute weight per site. The sealed reduction retains the absolute values and all momentum-specific window edges. Free controls at numerical roundoff are not evidence for tiny physical peaks.
+
+\begingroup\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}lllccrrrrr@{}}
+\toprule Filling & Shape & Arm & \(U\) & Op. & Avail./site & Own & Nominal & Union & Intersection \\\midrule
+\endhead
+\bottomrule\endlastfoot
+\input{tables/window_fractions.tex}
+\end{longtable}
+\endgroup
+\clearpage
+
+\section{Accompanying figures}
+
+Figures~\ref{fig:F2}--\ref{fig:F4} are the accompanying figure set cited in the main text. The sealed script \path{evidence/finite_density/docs/figures/plot_synthesis.py} reduced the archived records to JSON extracts, without Hamiltonian diagonalization; each extract lists the hash of every source record. The figures here are redrawn from those extracts in the manuscript style by \path{papers/excess-doublon-selection/figures/plot_accompanying.py}, which checks each extract's checksum first.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{fig_supp_weight.pdf}
+\caption{Spectral weight by filling at \(U=U_*\). (a) Absolute weight per site; (b) fraction of the available donor trace. Addition uses each arm's own vacuum-transfer window; three-quarter removal uses a distinct canonical window near \(-U_*\). Interacting cases only, with both shapes and all arms; no curve connects the channels.}
+\label{fig:F2}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{fig_supp_group.pdf}
+\caption{Atomic-connected \(X=1\) residue on the nominal \(2\times1\) torus: a continued group, not an energy-window score. The three \(U_*\) aggregates are undefined because some blocks are unqualified; quarter removal there is at numerical zero and is omitted on the log axes. Half-filled symbols are offset horizontally for visibility. Segments guide the eye; no interpolation or fit is implied.}
+\label{fig:F3}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{fig_supp_coherence.pdf}
+\caption{Onsite pair coherence from integrated removal Grams: the leading eigenvalue, its trace fraction and the squared off-diagonal norm. Open markers are free controls; filled markers are interacting. The vacuum normalization is undefined. Absolute panels use symmetric-log scaling to retain zeros.}
+\label{fig:F4}
+\end{figure}
+\clearpage
+
+\section{Electron--hole map and spectral checks}
+
+For the spinful particle--hole transformation, \(c_{i\sigma}\) becomes a hole creation operator (up to a chosen site-independent convention for phases). Reordering the bilinear by the CAR gives \(h_{\rm hole}=-h_{\rm electron}^{\mathsf T}\) and a constant \(2\Tr h\). The local interaction transforms as \(U(1-n_{i\uparrow}^{h})(1-n_{i\downarrow}^{h})\), hence add \(U(L-N_h)\) in a fixed hole sector. A global phase in the transformed pair operator cancels in a residue; the pair creation and removal probes interchange. Consequently the canonical electron addition energy equals the corresponding hole removal energy plus \(2U\), and electron removal is the matching hole addition energy minus \(2U\); final-ground-relative offsets cancel. These intertwiners were checked on the actual fixed-spin/momentum blocks and Gram spectra. Above-half electron filling is not the same-hopping-arm copy of the dilute holes.
+
+For each final spectral measure and \(k=0,1,2\), completeness yields
+\[
+ \sum_\ell \big(E_\ell^f-E_{\rm ref}\big)^k G_{\ell,ij}
+ =g^{-1}\Tr\!\left(P_{\rm g} B_i^\dagger
+       (H_f-E_{\rm ref})^k B_jP_{\rm g}\right).
+\]
+The Gram positivity and total Pauli availability supply independent zeroth-moment checks. The half-filled archive verifier rechecks saved Gram arrays and reductions. It neither reproduces eigensystems nor reconstructs coherent filtered doublon expectations from the energy-diagonal Grams; the latter require the filtered states and are reported from the original solver.
+
+\section{Reproduction inventory}
+
+All paths are relative to the root of the \path{hubbard-graph-theorems} repository; \texttt{/new} stands for a fresh output location. The numerical records were produced with Python, NumPy~2.3.1, SciPy~1.18.0 and Matplotlib~3.10.5. The exception is the allocation illustration, which records NumPy~2.5.4 and SciPy~1.18.1. Replayed with the older versions, it gives identical values. The evidence map \path{EVIDENCE.md} links every claim of the main text to its record.
+
+\emph{Formal proofs.}
+\begin{verbatim}
+cd lean && lake build
+for m in ExcessDoublon PairDisjointPaths PairPhysicalBridge \
+         PairProjectedIdentity PairCubicRemainder PairResidueVariational; do
+  lake env lean ${m}AxiomAudit.lean
+done
+cd .. && python3 -B checks/verify_lean_migration.py
+\end{verbatim}
+
+\emph{Exact witness, four-site controls and allocation illustration.} Compare each output with the record of the same name in \path{results/}.
+\begin{verbatim}
+python3 -B checks/pair_disjoint_cubic.py --out /new/pair_disjoint_cubic.json
+python3 -B checks/review_pair_cubic_recurrence.py
+python3 -B checks/half_filling_cubic_control.py --out /new/cubic_control.json
+python3 -B checks/half_filling_four_site_control.py --out /new/four_site.json
+python3 -B checks/half_filling_spectral_allocation.py --out /new/allocation.json
+\end{verbatim}
+The allocation run takes about nine minutes on a laptop CPU.
+
+\emph{Eight-donor records.} The files under \path{evidence/finite_density/} are byte-identical copies of the registered records and keep their original relative paths; its \path{README.md} gives their provenance. Run from that directory:
+\begin{verbatim}
+for m in pair_spectra_vacuum pair_spectra_dilute pair_spectra_half \
+         eight_donor_pair_spectra pair_doublon_group; do
+  shasum -a 256 -c ambient_cooling/${m}_20261128.sha256
+done
+python3 -B -m ambient_cooling.verify_pair_doublon_group_archive
+python3 -B -m ambient_cooling.verify_pair_half_archive \
+        ambient_cooling/pair_spectra_half_20261128
+python3 -B -m ambient_cooling.verify_eight_donor_spectral_archive \
+        ambient_cooling/eight_donor_pair_spectra_20261128
+for f in F2 F3 F4; do
+  python3 -B docs/figures/plot_synthesis.py --only $f --out /new/figures
+done
+python3 -B -m ambient_cooling.run_pair_doublon_group --out /new/group.json
+\end{verbatim}
+The verifiers revisit the archived records and recompute their summary checks without diagonalization. The last command is a separate local replay of the registered continuation; the runner restricts numerical threads and wall time and checks source hashes.
+
+\emph{Manuscript inputs.} Run from \path{papers/excess-doublon-selection/}:
+\begin{verbatim}
+python3 -B make_tables.py --out /new/tables
+python3 -B figures/plot_cubic_control.py    # Fig. 1(b) and its JSON extract
+python3 -B figures/plot_accompanying.py     # Figs. S5-S7
+\end{verbatim}
+In the stated environment the tables and the figure data extract reproduce byte for byte. The figures are typeset with pdflatex through Matplotlib's pgf backend, so their bytes also depend on the \TeX\ installation. This supplement makes no claim about any driven certificate.
+\end{document}

@@ -1,0 +1,125 @@
+{
+  "L": 4,
+  "source_kinetic_bound": 5.5,
+  "trial_state_bits": 165,
+  "trial_a_squared": 4.1875,
+  "rows": [
+    {
+      "U_over_t": 32.0,
+      "ground_energy": -0.2086290347009102,
+      "ground_rank": 1,
+      "source_gap_lower": 21.0,
+      "ground_leakage": 0.006509705797430524,
+      "total_per_site_lower": 2.5611012912087075e-05,
+      "total_per_site_upper": 0.2743764172335601,
+      "channels": {
+        "plus": {
+          "final_kinetic_bound": 3.75,
+          "final_gap_lower": 24.5,
+          "group_rank": 4,
+          "group_energy_edges": [
+            96.00000000000001,
+            96.15869528985263
+          ],
+          "total_per_site": 0.0016294029605129173,
+          "group_per_site": 2.4379255681325326e-10,
+          "group_fraction": 1.4962078916102508e-07,
+          "group_per_site_upper": 0.11587854465548887,
+          "group_fraction_upper": 4524.559221974395
+        },
+        "minus": {
+          "final_kinetic_bound": 3.75,
+          "final_gap_lower": 24.5,
+          "group_rank": 4,
+          "group_energy_edges": [
+            32.0,
+            32.158695289852616
+          ],
+          "total_per_site": 0.0016294029605129173,
+          "group_per_site": 2.4379255681333965e-10,
+          "group_fraction": 1.496207891610781e-07,
+          "group_per_site_upper": 0.11587854465548887,
+          "group_fraction_upper": 4524.559221974395
+        }
+      }
+    },
+    {
+      "U_over_t": 64.0,
+      "ground_energy": -0.10432501950034126,
+      "ground_rank": 1,
+      "source_gap_lower": 53.0,
+      "ground_leakage": 0.0016294893136471911,
+      "total_per_site_lower": 7.4876000534458716e-06,
+      "total_per_site_upper": 0.04307582769668922,
+      "channels": {
+        "plus": {
+          "final_kinetic_bound": 3.75,
+          "final_gap_lower": 56.5,
+          "group_rank": 4,
+          "group_energy_edges": [
+            192.00000000000006,
+            192.0795103512203
+          ],
+          "total_per_site": 0.00040749691541048323,
+          "group_per_site": 3.866176442936487e-12,
+          "group_fraction": 9.48762137019363e-09,
+          "group_per_site_upper": 0.003997107149839007,
+          "group_fraction_upper": 533.8302154639653
+        },
+        "minus": {
+          "final_kinetic_bound": 3.75,
+          "final_gap_lower": 56.5,
+          "group_rank": 4,
+          "group_energy_edges": [
+            63.999999999999964,
+            64.0795103512204
+          ],
+          "total_per_site": 0.00040749691541048323,
+          "group_per_site": 3.866176442927686e-12,
+          "group_fraction": 9.487621370172033e-09,
+          "group_per_site_upper": 0.003997107149839007,
+          "group_fraction_upper": 533.8302154639653
+        }
+      }
+    },
+    {
+      "U_over_t": 128.0,
+      "ground_energy": -0.05216354238663645,
+      "ground_rank": 1,
+      "source_gap_lower": 117.0,
+      "ground_leakage": 0.0004074913793378228,
+      "total_per_site_lower": 2.031878505198912e-06,
+      "total_per_site_upper": 0.008839213967419095,
+      "channels": {
+        "plus": {
+          "final_kinetic_bound": 3.75,
+          "final_gap_lower": 120.5,
+          "group_rank": 4,
+          "group_energy_edges": [
+            384.0,
+            384.03977559709494
+          ],
+          "total_per_site": 0.00010188064799848571,
+          "group_per_site": 6.062853787449781e-14,
+          "group_fraction": 5.950937598610381e-10,
+          "group_per_site_upper": 0.00019408057265575911,
+          "group_fraction_upper": 95.51780392339919
+        },
+        "minus": {
+          "final_kinetic_bound": 3.75,
+          "final_gap_lower": 120.5,
+          "group_rank": 4,
+          "group_energy_edges": [
+            127.99999999999999,
+            128.0397755970951
+          ],
+          "total_per_site": 0.00010188064799848573,
+          "group_per_site": 6.062853787453445e-14,
+          "group_fraction": 5.950937598613977e-10,
+          "group_per_site_upper": 0.00019408057265575911,
+          "group_fraction_upper": 95.51780392339919
+        }
+      }
+    }
+  ]
+}

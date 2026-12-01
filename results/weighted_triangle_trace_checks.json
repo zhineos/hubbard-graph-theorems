@@ -1,0 +1,106 @@
+{
+  "sectors": 440,
+  "with_C3_zero": 245,
+  "graphs": [
+    {
+      "sites": 3,
+      "mode": "dense",
+      "C3": 216
+    },
+    {
+      "sites": 3,
+      "mode": "sparse",
+      "C3": 0
+    },
+    {
+      "sites": 3,
+      "mode": "square",
+      "C3": 0
+    },
+    {
+      "sites": 3,
+      "mode": "pure_phase",
+      "C3": 0
+    },
+    {
+      "sites": 4,
+      "mode": "dense",
+      "C3": -42
+    },
+    {
+      "sites": 4,
+      "mode": "sparse",
+      "C3": 0
+    },
+    {
+      "sites": 4,
+      "mode": "square",
+      "C3": 0
+    },
+    {
+      "sites": 4,
+      "mode": "pure_phase",
+      "C3": 0
+    },
+    {
+      "sites": 5,
+      "mode": "dense",
+      "C3": 48
+    },
+    {
+      "sites": 5,
+      "mode": "sparse",
+      "C3": 60
+    },
+    {
+      "sites": 5,
+      "mode": "square",
+      "C3": 0
+    },
+    {
+      "sites": 5,
+      "mode": "pure_phase",
+      "C3": 0
+    },
+    {
+      "sites": 6,
+      "mode": "dense",
+      "C3": -234
+    },
+    {
+      "sites": 6,
+      "mode": "sparse",
+      "C3": -78
+    },
+    {
+      "sites": 6,
+      "mode": "square",
+      "C3": 0
+    },
+    {
+      "sites": 6,
+      "mode": "pure_phase",
+      "C3": 0
+    },
+    {
+      "sites": 7,
+      "mode": "dense",
+      "C3": -204
+    },
+    {
+      "sites": 7,
+      "mode": "sparse",
+      "C3": -42
+    },
+    {
+      "sites": 7,
+      "mode": "square",
+      "C3": 0
+    },
+    {
+      "sites": 7,
+      "mode": "pure_phase",
+      "C3": 0
+    }
+  ]
+}

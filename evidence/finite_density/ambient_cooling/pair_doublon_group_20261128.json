@@ -1,0 +1,1068 @@
+{
+  "registration_sha256": "f22fa1b295324161fedb811d93d6da618a90dc6f0b29fdf11cbadee3e632c511",
+  "cases": [
+    {
+      "filling": "quarter",
+      "U_eV": 2.36119564,
+      "ratio": 1.0,
+      "ground_rank": 1,
+      "channels": {
+        "plus": {
+          "total_per_site": 0.5020927754483533,
+          "group_per_site": null,
+          "group_fraction": null,
+          "uniform_total_q_sum": 1.0098873077894452,
+          "uniform_group_q_sum": null,
+          "missing_group_blocks": [
+            {
+              "q_transfer": 0,
+              "q_final": 0,
+              "missing_weight": 2.007499186159983
+            },
+            {
+              "q_transfer": 1,
+              "q_final": 1,
+              "missing_weight": 2.0092430174268436
+            }
+          ],
+          "groups": [
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000015,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 2.36119564
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 0.0035161950087863048
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 0.9808289308330567
+                },
+                {
+                  "lambda": 0.25,
+                  "min_gap_eV": 1.6767360827730755
+                },
+                {
+                  "lambda": 0.75,
+                  "min_gap_eV": 0.2741217877445443
+                },
+                {
+                  "lambda": 0.625,
+                  "min_gap_eV": 0.6287678780070536
+                },
+                {
+                  "lambda": 0.6875,
+                  "min_gap_eV": 0.451759872970908
+                },
+                {
+                  "lambda": 0.875,
+                  "min_gap_eV": 0.04138108064005763
+                },
+                {
+                  "lambda": 0.8125,
+                  "min_gap_eV": 0.09587095640929189
+                }
+              ],
+              "qualified": false,
+              "reason": "Gap remains uncertified at dyadic depth cap",
+              "q_final": 0
+            },
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000015,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 2.36119564
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 0.0018483489590812585
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 1.0151069742652252
+                },
+                {
+                  "lambda": 0.25,
+                  "min_gap_eV": 1.6834039462640495
+                },
+                {
+                  "lambda": 0.75,
+                  "min_gap_eV": 0.3432024808023382
+                },
+                {
+                  "lambda": 0.625,
+                  "min_gap_eV": 0.6791945485714717
+                },
+                {
+                  "lambda": 0.6875,
+                  "min_gap_eV": 0.5111852528365031
+                },
+                {
+                  "lambda": 0.875,
+                  "min_gap_eV": 0.007327952182174968
+                },
+                {
+                  "lambda": 0.8125,
+                  "min_gap_eV": 0.17524879033476903
+                }
+              ],
+              "qualified": false,
+              "reason": "Gap remains uncertified at dyadic depth cap",
+              "q_final": 1
+            }
+          ]
+        },
+        "minus": {
+          "total_per_site": 0.002092775448353419,
+          "group_per_site": 1.0772734918554616e-32,
+          "group_fraction": 5.147582807811764e-30,
+          "uniform_total_q_sum": 0.009887307789445502,
+          "uniform_group_q_sum": 1.0285829995109789e-32,
+          "missing_group_blocks": [],
+          "groups": [
+            {
+              "indices": [
+                28,
+                32
+              ],
+              "kinetic_row_sum_eV": 1.3440930201,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 2.36119564
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 1.1872762775414638
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 1.7597979796163625
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 0,
+              "energy_edges_relative_eV": [
+                3.3456686633182473,
+                3.6664231876025677
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9365063341295193
+            },
+            {
+              "indices": [
+                28,
+                32
+              ],
+              "kinetic_row_sum_eV": 1.3440930201,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 2.36119564
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 1.2878905866350552
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 1.8163325061424247
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 1,
+              "energy_edges_relative_eV": [
+                3.3733265744856613,
+                3.6238448843694857
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9368919151419838
+            }
+          ]
+        }
+      }
+    },
+    {
+      "filling": "quarter",
+      "U_eV": 3.54179346,
+      "ratio": 1.5,
+      "ground_rank": 1,
+      "channels": {
+        "plus": {
+          "total_per_site": 0.5005163637376682,
+          "group_per_site": 0.49720238900797753,
+          "group_fraction": 0.9933788883445426,
+          "uniform_total_q_sum": 1.0024776842131846,
+          "uniform_group_q_sum": 0.9937967301543338,
+          "missing_group_blocks": [],
+          "groups": [
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000015,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 3.54179346
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 0.7662500702948396
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 2.16902799468943
+                },
+                {
+                  "lambda": 0.75,
+                  "min_gap_eV": 1.4712433962495854
+                },
+                {
+                  "lambda": 0.875,
+                  "min_gap_eV": 1.1196225341013513
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 0,
+              "energy_edges_relative_eV": [
+                3.2624411780671436,
+                6.653280572297746
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9107995843431611
+            },
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000015,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 3.54179346
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 0.8507782465126263
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 2.191560671577827
+                },
+                {
+                  "lambda": 0.75,
+                  "min_gap_eV": 1.5226604613978374
+                },
+                {
+                  "lambda": 0.875,
+                  "min_gap_eV": 1.1868221066085622
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 1,
+              "energy_edges_relative_eV": [
+                3.279855414422445,
+                6.612303899190723
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9107999620224214
+            }
+          ]
+        },
+        "minus": {
+          "total_per_site": 0.0005163637376685772,
+          "group_per_site": 4.905337654118576e-12,
+          "group_fraction": 9.499771762181753e-09,
+          "uniform_total_q_sum": 0.002477684213185607,
+          "uniform_group_q_sum": 8.083199221768324e-12,
+          "missing_group_blocks": [],
+          "groups": [
+            {
+              "indices": [
+                28,
+                32
+              ],
+              "kinetic_row_sum_eV": 1.3440930201000005,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 3.54179346
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 2.3480863199318467
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 0,
+              "energy_edges_relative_eV": [
+                4.523024160978009,
+                4.7404727849804535
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9696621349403722,
+              "overlap_with_previous_U": 0.993423221626182,
+              "previous_U_eV": 2.36119564
+            },
+            {
+              "indices": [
+                28,
+                32
+              ],
+              "kinetic_row_sum_eV": 1.3440930201000005,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 3.54179346
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 2.4575741826747093
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 1,
+              "energy_edges_relative_eV": [
+                4.54165462409657,
+                4.713184530680488
+              ],
+              "mean_HF_slope_vs_final_ground": 0.969699915702976,
+              "overlap_with_previous_U": 0.9935898728842023,
+              "previous_U_eV": 2.36119564
+            }
+          ]
+        }
+      }
+    },
+    {
+      "filling": "quarter",
+      "U_eV": 4.72239128,
+      "ratio": 2.0,
+      "ground_rank": 1,
+      "channels": {
+        "plus": {
+          "total_per_site": 0.5002963841991481,
+          "group_per_site": 0.4985263919758232,
+          "group_fraction": 0.9964621127011377,
+          "uniform_total_q_sum": 1.001405412604746,
+          "uniform_group_q_sum": 0.9965809603702673,
+          "missing_group_blocks": [],
+          "groups": [
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000033,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 4.72239128
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 1.961657861666116
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 3.35347216554615
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 0,
+              "energy_edges_relative_eV": [
+                4.368054303527404,
+                7.734701495098646
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9471822288682676,
+              "overlap_with_previous_U": 0.9983100673496175,
+              "previous_U_eV": 3.54179346
+            },
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000033,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 4.72239128
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 2.0302139485304496
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 3.3668078925280955
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 1,
+              "energy_edges_relative_eV": [
+                4.379952284478964,
+                7.702247885201036
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9471822902175209,
+              "overlap_with_previous_U": 0.9983102895649552,
+              "previous_U_eV": 3.54179346
+            }
+          ]
+        },
+        "minus": {
+          "total_per_site": 0.0002963841991485551,
+          "group_per_site": 1.1586045292754855e-12,
+          "group_fraction": 3.9091305562303755e-09,
+          "uniform_total_q_sum": 0.001405412604746845,
+          "uniform_group_q_sum": 1.8170483283381844e-12,
+          "missing_group_blocks": [],
+          "groups": [
+            {
+              "indices": [
+                28,
+                32
+              ],
+              "kinetic_row_sum_eV": 1.3440930201000005,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 4.72239128
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 3.519595959232729
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 0,
+              "energy_edges_relative_eV": [
+                5.701975167078763,
+                5.865448641575828
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9824978934395365,
+              "overlap_with_previous_U": 0.9981957883351221,
+              "previous_U_eV": 3.54179346
+            },
+            {
+              "indices": [
+                28,
+                32
+              ],
+              "kinetic_row_sum_eV": 1.3440930201000005,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 4.72239128
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 3.632665012284844
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 1,
+              "energy_edges_relative_eV": [
+                5.716042038553568,
+                5.845583631903762
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9825049431936805,
+              "overlap_with_previous_U": 0.9982065502122174,
+              "previous_U_eV": 3.54179346
+            }
+          ]
+        }
+      }
+    },
+    {
+      "filling": "half",
+      "U_eV": 2.36119564,
+      "ratio": 1.0,
+      "ground_rank": 1,
+      "channels": {
+        "plus": {
+          "total_per_site": 0.043997133060081434,
+          "group_per_site": null,
+          "group_fraction": null,
+          "uniform_total_q_sum": 0.16895732860917412,
+          "uniform_group_q_sum": null,
+          "missing_group_blocks": [
+            {
+              "q_transfer": 0,
+              "q_final": 0,
+              "missing_weight": 0.17596001298632807
+            },
+            {
+              "q_transfer": 1,
+              "q_final": 1,
+              "missing_weight": 0.17601705149432342
+            }
+          ],
+          "groups": [
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000033,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 2.36119564
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 0.0002956490432151071
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 0.9129112838339823
+                },
+                {
+                  "lambda": 0.25,
+                  "min_gap_eV": 1.6392504355374093
+                },
+                {
+                  "lambda": 0.375,
+                  "min_gap_eV": 1.2766046687521655
+                },
+                {
+                  "lambda": 0.75,
+                  "min_gap_eV": 0.18315388290635504
+                },
+                {
+                  "lambda": 0.625,
+                  "min_gap_eV": 0.5483487572156669
+                },
+                {
+                  "lambda": 0.6875,
+                  "min_gap_eV": 0.36581379541034664
+                }
+              ],
+              "qualified": false,
+              "reason": "Gap remains uncertified at dyadic depth cap",
+              "q_final": 0
+            },
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000033,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 2.36119564
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 0.02413309712670575
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 0.9288852320268184
+                },
+                {
+                  "lambda": 0.25,
+                  "min_gap_eV": 1.6459406486581099
+                },
+                {
+                  "lambda": 0.375,
+                  "min_gap_eV": 1.287430292526138
+                },
+                {
+                  "lambda": 0.75,
+                  "min_gap_eV": 0.21355764200848526
+                },
+                {
+                  "lambda": 0.625,
+                  "min_gap_eV": 0.570772964042841
+                },
+                {
+                  "lambda": 0.6875,
+                  "min_gap_eV": 0.39202474744359694
+                }
+              ],
+              "qualified": false,
+              "reason": "Gap remains uncertified at dyadic depth cap",
+              "q_final": 1
+            }
+          ]
+        },
+        "minus": {
+          "total_per_site": 0.043997133060081434,
+          "group_per_site": null,
+          "group_fraction": null,
+          "uniform_total_q_sum": 0.16895732860917412,
+          "uniform_group_q_sum": null,
+          "missing_group_blocks": [
+            {
+              "q_transfer": 0,
+              "q_final": 0,
+              "missing_weight": 0.17596001298632807
+            },
+            {
+              "q_transfer": 1,
+              "q_final": 1,
+              "missing_weight": 0.17601705149432342
+            }
+          ],
+          "groups": [
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000015,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 2.36119564
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 0.0035161950087863048
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 0.9808289308330567
+                },
+                {
+                  "lambda": 0.25,
+                  "min_gap_eV": 1.6767360827730755
+                },
+                {
+                  "lambda": 0.75,
+                  "min_gap_eV": 0.2741217877445443
+                },
+                {
+                  "lambda": 0.625,
+                  "min_gap_eV": 0.6287678780070536
+                },
+                {
+                  "lambda": 0.6875,
+                  "min_gap_eV": 0.451759872970908
+                },
+                {
+                  "lambda": 0.875,
+                  "min_gap_eV": 0.04138108064005763
+                },
+                {
+                  "lambda": 0.8125,
+                  "min_gap_eV": 0.09587095640929189
+                }
+              ],
+              "qualified": false,
+              "reason": "Gap remains uncertified at dyadic depth cap",
+              "q_final": 0
+            },
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000015,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 2.36119564
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 0.0018483489590812585
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 1.0151069742652252
+                },
+                {
+                  "lambda": 0.25,
+                  "min_gap_eV": 1.6834039462640495
+                },
+                {
+                  "lambda": 0.75,
+                  "min_gap_eV": 0.3432024808023382
+                },
+                {
+                  "lambda": 0.625,
+                  "min_gap_eV": 0.6791945485714717
+                },
+                {
+                  "lambda": 0.6875,
+                  "min_gap_eV": 0.5111852528365031
+                },
+                {
+                  "lambda": 0.875,
+                  "min_gap_eV": 0.007327952182174968
+                },
+                {
+                  "lambda": 0.8125,
+                  "min_gap_eV": 0.17524879033476903
+                }
+              ],
+              "qualified": false,
+              "reason": "Gap remains uncertified at dyadic depth cap",
+              "q_final": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "filling": "half",
+      "U_eV": 3.54179346,
+      "ratio": 1.5,
+      "ground_rank": 1,
+      "channels": {
+        "plus": {
+          "total_per_site": 0.02231188552676854,
+          "group_per_site": 5.248874468571933e-08,
+          "group_fraction": 2.3525015231342196e-06,
+          "uniform_total_q_sum": 0.0863929379040793,
+          "uniform_group_q_sum": 2.1047511964773906e-07,
+          "missing_group_blocks": [],
+          "groups": [
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000033,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 3.541793459999999
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 0.6400115763286536
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 2.096414457343906
+                },
+                {
+                  "lambda": 0.75,
+                  "min_gap_eV": 1.369366925750974
+                },
+                {
+                  "lambda": 0.875,
+                  "min_gap_eV": 1.004928795162325
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 0,
+              "energy_edges_relative_eV": [
+                3.379607342795512,
+                6.857341635276856
+              ],
+              "mean_HF_slope_vs_final_ground": 0.8916719052314024
+            },
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000033,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 3.541793459999999
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 0.6773685356354768
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 2.1104404556189316
+                },
+                {
+                  "lambda": 0.75,
+                  "min_gap_eV": 1.3933278480402347
+                },
+                {
+                  "lambda": 0.875,
+                  "min_gap_eV": 1.0351000623364879
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 1,
+              "energy_edges_relative_eV": [
+                3.403237555149242,
+                6.834421843362574
+              ],
+              "mean_HF_slope_vs_final_ground": 0.8916719056055205
+            }
+          ]
+        },
+        "minus": {
+          "total_per_site": 0.02231188552676854,
+          "group_per_site": 4.7174022154487973e-08,
+          "group_fraction": 2.114300115868345e-06,
+          "uniform_total_q_sum": 0.0863929379040793,
+          "uniform_group_q_sum": 6.858394579952578e-08,
+          "missing_group_blocks": [],
+          "groups": [
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000015,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 3.54179346
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 0.7662500702948396
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 2.16902799468943
+                },
+                {
+                  "lambda": 0.75,
+                  "min_gap_eV": 1.4712433962495854
+                },
+                {
+                  "lambda": 0.875,
+                  "min_gap_eV": 1.1196225341013513
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 0,
+              "energy_edges_relative_eV": [
+                3.2624411780671436,
+                6.653280572297746
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9107995843431611
+            },
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000015,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 3.54179346
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 0.8507782465126263
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 2.191560671577827
+                },
+                {
+                  "lambda": 0.75,
+                  "min_gap_eV": 1.5226604613978374
+                },
+                {
+                  "lambda": 0.875,
+                  "min_gap_eV": 1.1868221066085622
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 1,
+              "energy_edges_relative_eV": [
+                3.279855414422445,
+                6.612303899190723
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9107999620224214
+            }
+          ]
+        }
+      }
+    },
+    {
+      "filling": "half",
+      "U_eV": 4.72239128,
+      "ratio": 2.0,
+      "ground_rank": 1,
+      "channels": {
+        "plus": {
+          "total_per_site": 0.013205150055669867,
+          "group_per_site": 7.876836260290666e-09,
+          "group_fraction": 5.964972928807125e-07,
+          "uniform_total_q_sum": 0.05132613881152216,
+          "uniform_group_q_sum": 3.023677110302185e-08,
+          "missing_group_blocks": [],
+          "groups": [
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.868783860100007,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 4.72239128
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 1.8258225676679611
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 3.2785008710748382
+                },
+                {
+                  "lambda": 0.75,
+                  "min_gap_eV": 2.5532093375043203
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 0,
+              "energy_edges_relative_eV": [
+                4.4749124823421775,
+                7.9203947299060635
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9349362752095245,
+              "overlap_with_previous_U": 0.9984116354029843,
+              "previous_U_eV": 3.54179346
+            },
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.868783860100007,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 4.72239128
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 1.8577704640536403
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 3.291881297316211
+                },
+                {
+                  "lambda": 0.75,
+                  "min_gap_eV": 2.574860585052269
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 1,
+              "energy_edges_relative_eV": [
+                4.4933083974156345,
+                7.902693578696458
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9349362863900099,
+              "overlap_with_previous_U": 0.9984116266704671,
+              "previous_U_eV": 3.54179346
+            }
+          ]
+        },
+        "minus": {
+          "total_per_site": 0.013205150055669867,
+          "group_per_site": 6.996235251982194e-09,
+          "group_fraction": 5.298111132768412e-07,
+          "uniform_total_q_sum": 0.051326138811522176,
+          "uniform_group_q_sum": 8.90381200286265e-09,
+          "missing_group_blocks": [],
+          "groups": [
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000033,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 4.72239128
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 1.961657861666116
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 3.35347216554615
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 0,
+              "energy_edges_relative_eV": [
+                4.368054303527404,
+                7.734701495098646
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9471822288682676,
+              "overlap_with_previous_U": 0.9983100673496175,
+              "previous_U_eV": 3.54179346
+            },
+            {
+              "indices": [
+                280,
+                1120
+              ],
+              "kinetic_row_sum_eV": 3.8687838601000033,
+              "checks": [
+                {
+                  "lambda": 0.0,
+                  "min_gap_eV": 4.72239128
+                },
+                {
+                  "lambda": 1.0,
+                  "min_gap_eV": 2.0302139485304496
+                },
+                {
+                  "lambda": 0.5,
+                  "min_gap_eV": 3.3668078925280955
+                }
+              ],
+              "qualified": true,
+              "reason": null,
+              "q_final": 1,
+              "energy_edges_relative_eV": [
+                4.379952284478964,
+                7.702247885201036
+              ],
+              "mean_HF_slope_vs_final_ground": 0.9471822902175209,
+              "overlap_with_previous_U": 0.9983102895649552,
+              "previous_U_eV": 3.54179346
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

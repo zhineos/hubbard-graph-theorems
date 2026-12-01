@@ -1,0 +1,48 @@
+# Citation metadata. doi is the Zenodo version DOI of this release; each new release needs a new
+# version, date-released and doi. Add each paper's arXiv identifier when posted.
+cff-version: 1.2.0
+message: "If you use these proofs, checks or the Lean formalization, please cite the corresponding paper and this repository. The base library is hubbard-spectral-moments (Zenodo concept DOI 10.5281/zenodo.24244236)."
+type: software
+version: 1.0.0
+date-released: "2026-12-01"
+doi: "10.5281/zenodo.24723204"
+title: "Hubbard Graph Theorems: Machine-Checked Triangle Identities and Excess-Doublon Spectral Selection"
+abstract: >-
+  Proofs, exact checks, recorded results, review archives and a Lean 4 formalization for two
+  papers on the Hubbard model on arbitrary finite graphs. "Weighted Triangle Identities for
+  Projected Hubbard Hamiltonians and Virtual Doublon Paths" proves two fixed-spin weighted
+  triangle trace identities, for the projected third moment and the virtual-doublon cross
+  term, which fix the 1/U correction to the low-band variance. "Fourth-Power Suppression of
+  Excess-Doublon Weight in Half-Filled Hubbard Pair Spectra" proves that the onsite-pair weight
+  entering isolated excess-doublon groups at half filling is suppressed to a fraction O(U^-4),
+  sharply, with all but that fraction in the minimum-doublon group. The Lean modules build on
+  the released hubbard-spectral-moments library (v1.1.0).
+authors:
+  - family-names: Souza
+    given-names: D.
+    orcid: "https://orcid.org/0000-0003-2671-9227"
+repository-code: "https://github.com/zhineos/hubbard-graph-theorems"
+license: Apache-2.0
+keywords:
+  - Hubbard model
+  - spectral moments
+  - triangle loops
+  - doublon
+  - formal verification
+  - Lean 4
+references:
+  - type: software
+    authors:
+      - family-names: Souza
+        given-names: D.
+    title: "Hubbard spectral moments: code, checks and Lean formalization for 'Spectral Moments of the Projected Hubbard Configuration Graph'"
+    doi: "10.5281/zenodo.24244236"
+    repository-code: "https://github.com/zhineos/hubbard-spectral-moments"
+  - type: article
+    authors:
+      - family-names: Souza
+        given-names: D.
+    title: "Spectral Moments of the Projected Hubbard Configuration Graph: Connectivity, Exchange, and Virtual Doublons"
+    journal: "arXiv preprint arXiv:2611.19929"
+    year: 2026
+    doi: "10.48550/arXiv.2611.19929"

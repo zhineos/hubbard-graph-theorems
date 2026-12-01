@@ -1,0 +1,147 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zpreprint}[2026/11/29 v0.1 Two-column preprint style]
+% Two-column preprint style for physics papers. Load with
+%   \documentclass[10pt,twocolumn,letterpaper]{article}
+%   \usepackage{zpreprint}      % Libertinus; options [charter] or [palatino]
+% It accepts REVTeX front matter (\title, \author, \affiliation, abstract before \maketitle,
+% acknowledgments), so one body file can also be compiled with revtex4-2 for submission.
+
+\def\zp@font{libertinus}
+\DeclareOption{charter}{\def\zp@font{charter}}
+\DeclareOption{libertinus}{\def\zp@font{libertinus}}
+\DeclareOption{palatino}{\def\zp@font{palatino}}
+\ProcessOptions\relax
+
+% ---------------------------------------------------------------- page
+\if@twocolumn
+  \RequirePackage[letterpaper,top=0.78in,bottom=0.82in,left=0.70in,right=0.70in,
+    columnsep=0.27in,headheight=12pt,headsep=12pt,footskip=22pt]{geometry}
+\else  % one column (supplements): a readable measure
+  \RequirePackage[letterpaper,top=0.9in,bottom=0.9in,left=1.25in,right=1.25in,
+    headheight=12pt,headsep=14pt,footskip=24pt]{geometry}
+\fi
+
+% ---------------------------------------------------------------- fonts
+\RequirePackage[T1]{fontenc}
+\RequirePackage{amsmath,amsthm}   % before the math fonts (\openbox)
+\def\zp@tmp{charter}\ifx\zp@font\zp@tmp
+  \RequirePackage{XCharter}
+  \RequirePackage[xcharter,vvarbb,bigdelims]{newtxmath}
+  \RequirePackage[scale=0.93,semibold]{sourcesanspro}
+\fi
+\def\zp@tmp{libertinus}\ifx\zp@font\zp@tmp
+  \RequirePackage{libertinus}
+  \RequirePackage{libertinust1math}
+\fi
+\def\zp@tmp{palatino}\ifx\zp@font\zp@tmp
+  \RequirePackage{newpxtext}
+  \RequirePackage{newpxmath}
+  \RequirePackage[scale=0.92,semibold]{sourcesanspro}
+\fi
+\RequirePackage[protrusion=true,expansion=true]{microtype}
+% Extractable text: map every glyph to Unicode, so copy, search and machine readers work.
+\ifdefined\pdfgentounicode \input{glyphtounicode}\pdfgentounicode=1 \fi
+
+% ---------------------------------------------------------------- colour
+\RequirePackage{xcolor}
+\definecolor{zpaccent}{HTML}{1B3A5C}   % deep navy: headings, labels
+\definecolor{zplink}{HTML}{1F5F8B}     % links and citations
+\definecolor{zprule}{HTML}{A3AEBA}     % hairlines
+
+% ---------------------------------------------------------------- structure
+\RequirePackage{graphicx,booktabs,array}
+\setlength{\emergencystretch}{1.5em}
+\RequirePackage[numbers,sort&compress]{natbib}
+\setlength{\bibsep}{1.2pt plus .4pt}
+\renewcommand{\bibfont}{\footnotesize}
+\RequirePackage{titlesec}
+\renewcommand{\thesection}{\Roman{section}}   % main texts cite "Sec. III"; supplements redefine
+\titleformat{\section}{\normalfont\sffamily\bfseries\color{zpaccent}}{\thesection}{.75em}{}
+\titlespacing*{\section}{0pt}{2.4ex plus .6ex minus .3ex}{1.0ex plus .2ex}
+\titleformat{\subsection}{\normalfont\sffamily\color{zpaccent}}{\thesubsection}{.6em}{}
+\titlespacing*{\subsection}{0pt}{1.8ex plus .4ex minus .2ex}{.6ex plus .1ex}
+\titleformat{\paragraph}[runin]{\normalfont\itshape}{}{0pt}{}[.]
+\titlespacing*{\paragraph}{0pt}{.8ex plus .3ex}{.6em}
+
+\RequirePackage{caption}
+\captionsetup{font=small,labelfont={sf,bf,color=zpaccent},labelsep=period,
+  justification=justified,singlelinecheck=false,skip=5pt}
+\captionsetup[table]{position=top,skip=3pt}
+
+\newtheoremstyle{zptheorem}{.9ex plus .3ex}{.9ex plus .3ex}{\itshape}{}
+  {\sffamily\bfseries\color{zpaccent}}{.}{.5em}
+  {\thmname{#1}\thmnumber{ #2}\thmnote{\ \normalfont\sffamily(#3)}}
+\theoremstyle{zptheorem}
+\renewcommand{\qedsymbol}{\textcolor{zpaccent}{$\square$}}
+
+% apsrev4-2 prints article titles only when it sees REVTeX's control entry; write and cite it.
+\newwrite\zp@ctl
+\AtBeginDocument{\immediate\openout\zp@ctl=\jobname-zpctl.bib
+  \immediate\write\zp@ctl{@CONTROL{REVTEX42Control}}%
+  \immediate\write\zp@ctl{@CONTROL{apsrev42Control,author="08",editor="1",pages="0",title="0",year="1"}}%
+  \immediate\closeout\zp@ctl
+  \global\@namedef{b@REVTEX42Control}{}\global\@namedef{b@apsrev42Control}{}%
+  \nocite{REVTEX42Control,apsrev42Control}}
+\let\zp@bibliography\bibliography
+\renewcommand{\bibliography}[1]{\zp@bibliography{\jobname-zpctl,#1}}
+
+% ---------------------------------------------------------------- front matter
+\def\zp@shorttitle{}\def\zp@subject{}\def\zp@keywords{}\def\zp@note{}\def\zp@affil{}
+\def\zp@abstract{}
+\newcommand{\shorttitle}[1]{\gdef\zp@shorttitle{#1}}
+\newcommand{\subject}[1]{\gdef\zp@subject{#1}}
+\newcommand{\keywords}[1]{\gdef\zp@keywords{#1}}
+\newcommand{\firstpagenote}[1]{\gdef\zp@note{#1}}
+\newcommand{\affiliation}[1]{\gdef\zp@affil{#1}}
+\newcommand{\noaffiliation}{}
+\providecommand{\email}[1]{}
+\RequirePackage{environ}
+\RenewEnviron{abstract}{\global\let\zp@abstract\BODY}
+
+\newcommand{\zp@hair}{{\color{zprule}\rule{\textwidth}{.4pt}}}
+\newcommand{\zp@titleblock}{%
+    \centering
+    \ifx\zp@subject\@empty\else
+      {\sffamily\footnotesize\color{zpaccent}\zp@subject\par}\vskip 9pt\fi
+    {\fontsize{18.5}{23}\selectfont\@title\par}
+    \vskip 11pt
+    {\large\scshape\@author\par}
+    \ifx\zp@affil\@empty\else\vskip 2pt{\small\itshape\zp@affil\par}\fi
+    \vskip 3pt{\footnotesize\sffamily\color{black!70}\@date\par}
+    \vskip 13pt\zp@hair\par
+    \ifx\zp@abstract\@empty\vskip 14pt\else\vskip 8pt
+    \begin{minipage}{.94\textwidth}\small\setlength{\parindent}{1em}\noindent\zp@abstract\par
+      \ifx\zp@keywords\@empty\else\vskip 5pt\noindent
+        {\footnotesize\sffamily\bfseries\color{zpaccent}Keywords\enspace}{\footnotesize\zp@keywords}\par\fi
+    \end{minipage}\par
+    \vskip 8pt\zp@hair\par\vskip 16pt\fi}
+\renewcommand{\maketitle}{%
+  \if@twocolumn\twocolumn[{\zp@titleblock}]\else{\zp@titleblock}\fi
+  \thispagestyle{zpfirst}}
+
+% ---------------------------------------------------------------- running heads
+\RequirePackage{fancyhdr}
+\fancypagestyle{zpmain}{\fancyhf{}%
+  \fancyhead[L]{\footnotesize\sffamily\color{zpaccent}\zp@shorttitle}%
+  \fancyhead[R]{\footnotesize\sffamily\color{zpaccent}\thepage}%
+  \renewcommand{\headrulewidth}{.4pt}%
+  \renewcommand{\headrule}{{\color{zprule}\hrule\@height\headrulewidth\@width\headwidth}\vskip-\headrulewidth}}
+\fancypagestyle{zpfirst}{\fancyhf{}%
+  \fancyfoot[L]{\footnotesize\sffamily\color{black!65}\zp@note}%
+  \fancyfoot[R]{\footnotesize\sffamily\color{zpaccent}\thepage}%
+  \renewcommand{\headrulewidth}{0pt}}
+\pagestyle{zpmain}
+
+% ---------------------------------------------------------------- REVTeX compatibility
+\newenvironment{acknowledgments}{\section*{Acknowledgments}\small}{\par}
+% booktabs rules around every tabular inside; \hline becomes a mid rule
+\newenvironment{ruledtabular}{\par\centering\renewcommand{\arraystretch}{1.12}%
+  \let\zp@tabular\tabular\let\zp@endtabular\endtabular
+  \def\tabular##1{\zp@tabular{##1}\toprule}\def\endtabular{\bottomrule\zp@endtabular}%
+  \let\hline\midrule}{\par}
+
+% ---------------------------------------------------------------- links (last)
+\RequirePackage[colorlinks,linkcolor=zpaccent,citecolor=zplink,urlcolor=zplink,
+  bookmarksnumbered,pdfdisplaydoctitle]{hyperref}
+\urlstyle{same}
+\endinput

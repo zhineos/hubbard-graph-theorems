@@ -1,0 +1,1878 @@
+{
+  "scope": "Exploratory window sensitivity; original scores are not modified",
+  "spectra_sha256": "30a354caabf01a766ce23781859a3d91c303d6174ef426664e15da6c218f893f",
+  "cases": [
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "operator": "plus",
+      "U_eV": 0.0,
+      "arm": "nominal",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 2.2499999999999987,
+          "windows": {
+            "nominal": [
+              3.0505192083182475,
+              3.961572642602568
+            ],
+            "raw": [
+              2.647597348916376,
+              3.368988908311197
+            ],
+            "matched": [
+              2.815843700034563,
+              3.6243129780626857
+            ]
+          },
+          "weight_absolute": {
+            "own": 4.179501151155424e-30,
+            "nominal": 4.179501151155424e-30,
+            "union": 6.872260430456025e-30,
+            "intersection": 2.0111621807499607e-30
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 2.249999999999999,
+          "windows": {
+            "nominal": [
+              3.0781771194856615,
+              3.918994339369486
+            ],
+            "raw": [
+              2.660485711364843,
+              3.3450730393433616
+            ],
+            "matched": [
+              2.8365932135356813,
+              3.5834656597727994
+            ]
+          },
+          "weight_absolute": {
+            "own": 4.2947932286353575e-30,
+            "nominal": 4.2947932286353575e-30,
+            "union": 7.171453357445237e-30,
+            "intersection": 1.628589881924953e-30
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.5624999999999998,
+      "results": {
+        "own": {
+          "absolute_per_site": 1.0592867974738477e-30,
+          "fraction_of_availability": 1.8831765288423966e-30
+        },
+        "nominal": {
+          "absolute_per_site": 1.0592867974738477e-30,
+          "fraction_of_availability": 1.8831765288423966e-30
+        },
+        "union": {
+          "absolute_per_site": 1.7554642234876577e-30,
+          "fraction_of_availability": 3.1208252862002817e-30
+        },
+        "intersection": {
+          "absolute_per_site": 4.549690078343642e-31,
+          "fraction_of_availability": 8.088337917055367e-31
+        }
+      }
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "operator": "plus",
+      "U_eV": 0.0,
+      "arm": "raw",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 2.249999999999998,
+          "windows": {
+            "nominal": [
+              3.0505192083182475,
+              3.961572642602568
+            ],
+            "raw": [
+              2.647597348916376,
+              3.368988908311197
+            ],
+            "matched": [
+              2.815843700034563,
+              3.6243129780626857
+            ]
+          },
+          "weight_absolute": {
+            "own": 1.0104634352966225e-30,
+            "nominal": 2.5359289371092496e-31,
+            "union": 1.0445479487292687e-30,
+            "intersection": 2.1950838027827873e-31
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 2.249999999999998,
+          "windows": {
+            "nominal": [
+              3.0781771194856615,
+              3.918994339369486
+            ],
+            "raw": [
+              2.660485711364843,
+              3.3450730393433616
+            ],
+            "matched": [
+              2.8365932135356813,
+              3.5834656597727994
+            ]
+          },
+          "weight_absolute": {
+            "own": 1.2229104383565528e-30,
+            "nominal": 4.3251932564161055e-31,
+            "union": 1.3030034702906001e-30,
+            "intersection": 3.5242629370756327e-31
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.5624999999999994,
+      "results": {
+        "own": {
+          "absolute_per_site": 2.791717342066469e-31,
+          "fraction_of_availability": 4.963053052562617e-31
+        },
+        "nominal": {
+          "absolute_per_site": 8.576402741906694e-32,
+          "fraction_of_availability": 1.5246938207834137e-31
+        },
+        "union": {
+          "absolute_per_site": 2.934439273774836e-31,
+          "fraction_of_availability": 5.21678093115527e-31
+        },
+        "intersection": {
+          "absolute_per_site": 7.149183424823025e-32,
+          "fraction_of_availability": 1.2709659421907612e-31
+        }
+      }
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "operator": "plus",
+      "U_eV": 0.0,
+      "arm": "matched",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 2.2499999999999987,
+          "windows": {
+            "nominal": [
+              3.0505192083182475,
+              3.961572642602568
+            ],
+            "raw": [
+              2.647597348916376,
+              3.368988908311197
+            ],
+            "matched": [
+              2.815843700034563,
+              3.6243129780626857
+            ]
+          },
+          "weight_absolute": {
+            "own": 2.3153421069040326e-30,
+            "nominal": 1.7266623298550835e-30,
+            "union": 3.585588172867482e-30,
+            "intersection": 9.245259638434124e-31
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 2.249999999999999,
+          "windows": {
+            "nominal": [
+              3.0781771194856615,
+              3.918994339369486
+            ],
+            "raw": [
+              2.660485711364843,
+              3.3450730393433616
+            ],
+            "matched": [
+              2.8365932135356813,
+              3.5834656597727994
+            ]
+          },
+          "weight_absolute": {
+            "own": 2.545225416799536e-30,
+            "nominal": 1.3759348641955849e-30,
+            "union": 3.518451333605594e-30,
+            "intersection": 5.513534039976592e-31
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.5624999999999998,
+      "results": {
+        "own": {
+          "absolute_per_site": 6.075709404629461e-31,
+          "fraction_of_availability": 1.0801261163785713e-30
+        },
+        "nominal": {
+          "absolute_per_site": 3.8782464925633357e-31,
+          "fraction_of_availability": 6.894660431223711e-31
+        },
+        "union": {
+          "absolute_per_site": 8.880049383091345e-31,
+          "fraction_of_availability": 1.5786754458829063e-30
+        },
+        "intersection": {
+          "absolute_per_site": 1.8448492098013394e-31,
+          "fraction_of_availability": 3.279731928535716e-31
+        }
+      }
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "operator": "minus",
+      "U_eV": 0.0,
+      "arm": "nominal",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 0.2499999999999999,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 1.6106084097575108e-31,
+            "nominal": 1.6106084097575108e-31,
+            "union": 1.6106084097575108e-31,
+            "intersection": 1.6106084097575108e-31
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 0.2499999999999999,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 6.85571172112046e-32,
+            "nominal": 6.85571172112046e-32,
+            "union": 6.85571172112046e-32,
+            "intersection": 6.85571172112046e-32
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.06249999999999997,
+      "results": {
+        "own": {
+          "absolute_per_site": 2.870224477336946e-32,
+          "fraction_of_availability": 4.592359163739115e-31
+        },
+        "nominal": {
+          "absolute_per_site": 2.870224477336946e-32,
+          "fraction_of_availability": 4.592359163739115e-31
+        },
+        "union": {
+          "absolute_per_site": 2.870224477336946e-32,
+          "fraction_of_availability": 4.592359163739115e-31
+        },
+        "intersection": {
+          "absolute_per_site": 2.870224477336946e-32,
+          "fraction_of_availability": 4.592359163739115e-31
+        }
+      }
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "operator": "minus",
+      "U_eV": 0.0,
+      "arm": "raw",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 0.2499999999999999,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.0,
+            "nominal": 0.0,
+            "union": 0.0,
+            "intersection": 0.0
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 0.24999999999999983,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.0,
+            "nominal": 0.0,
+            "union": 0.0,
+            "intersection": 0.0
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.062499999999999965,
+      "results": {
+        "own": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        },
+        "nominal": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        },
+        "union": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        },
+        "intersection": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        }
+      }
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "operator": "minus",
+      "U_eV": 0.0,
+      "arm": "matched",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 0.24999999999999986,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 8.623195450956341e-33,
+            "nominal": 8.623195450956341e-33,
+            "union": 8.623195450956341e-33,
+            "intersection": 8.623195450956341e-33
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 0.24999999999999975,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.0,
+            "nominal": 0.0,
+            "union": 0.0,
+            "intersection": 0.0
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.06249999999999995,
+      "results": {
+        "own": {
+          "absolute_per_site": 1.0778994313695426e-33,
+          "fraction_of_availability": 1.7246390901912696e-32
+        },
+        "nominal": {
+          "absolute_per_site": 1.0778994313695426e-33,
+          "fraction_of_availability": 1.7246390901912696e-32
+        },
+        "union": {
+          "absolute_per_site": 1.0778994313695426e-33,
+          "fraction_of_availability": 1.7246390901912696e-32
+        },
+        "intersection": {
+          "absolute_per_site": 1.0778994313695426e-33,
+          "fraction_of_availability": 1.7246390901912696e-32
+        }
+      }
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "operator": "plus",
+      "U_eV": 2.36119564,
+      "arm": "nominal",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 2.0074991861599836,
+          "windows": {
+            "nominal": [
+              3.0505192083182475,
+              3.961572642602568
+            ],
+            "raw": [
+              2.647597348916376,
+              3.368988908311197
+            ],
+            "matched": [
+              2.815843700034563,
+              3.6243129780626857
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.45293560468106453,
+            "nominal": 0.45293560468106453,
+            "union": 1.0921916633937523,
+            "intersection": 0.4084181727654993
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 2.009243017426845,
+          "windows": {
+            "nominal": [
+              3.0781771194856615,
+              3.918994339369486
+            ],
+            "raw": [
+              2.660485711364843,
+              3.3450730393433616
+            ],
+            "matched": [
+              2.8365932135356813,
+              3.5834656597727994
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.4053566265588174,
+            "nominal": 0.4053566265588174,
+            "union": 1.012239955402569,
+            "intersection": 0.35113838947843123
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.5020927754483535,
+      "results": {
+        "own": {
+          "absolute_per_site": 0.10728652890498525,
+          "fraction_of_availability": 0.21367869475752096
+        },
+        "nominal": {
+          "absolute_per_site": 0.10728652890498525,
+          "fraction_of_availability": 0.21367869475752096
+        },
+        "union": {
+          "absolute_per_site": 0.26305395234954015,
+          "fraction_of_availability": 0.523915031668482
+        },
+        "intersection": {
+          "absolute_per_site": 0.09494457028049132,
+          "fraction_of_availability": 0.1890976626694314
+        }
+      }
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "operator": "plus",
+      "U_eV": 2.36119564,
+      "arm": "raw",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 2.003239192183498,
+          "windows": {
+            "nominal": [
+              3.0505192083182475,
+              3.961572642602568
+            ],
+            "raw": [
+              2.647597348916376,
+              3.368988908311197
+            ],
+            "matched": [
+              2.815843700034563,
+              3.6243129780626857
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.444731979073825,
+            "nominal": 0.008273485177717857,
+            "union": 0.4448315014601646,
+            "intersection": 0.008173962791378206
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 2.0013273320922558,
+          "windows": {
+            "nominal": [
+              3.0781771194856615,
+              3.918994339369486
+            ],
+            "raw": [
+              2.660485711364843,
+              3.3450730393433616
+            ],
+            "matched": [
+              2.8365932135356813,
+              3.5834656597727994
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.6393081534320855,
+            "nominal": 0.006603935336206992,
+            "union": 0.6395900514962549,
+            "intersection": 0.006322037272037592
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.5005708155344692,
+      "results": {
+        "own": {
+          "absolute_per_site": 0.13550501656323882,
+          "fraction_of_availability": 0.2707009924630893
+        },
+        "nominal": {
+          "absolute_per_site": 0.0018596775642406062,
+          "fraction_of_availability": 0.003715113839097855
+        },
+        "union": {
+          "absolute_per_site": 0.13555269411955245,
+          "fraction_of_availability": 0.27079623883949405
+        },
+        "intersection": {
+          "absolute_per_site": 0.0018120000079269749,
+          "fraction_of_availability": 0.0036198674626930997
+        }
+      }
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "operator": "plus",
+      "U_eV": 2.36119564,
+      "arm": "matched",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 2.0051771453171896,
+          "windows": {
+            "nominal": [
+              3.0505192083182475,
+              3.961572642602568
+            ],
+            "raw": [
+              2.647597348916376,
+              3.368988908311197
+            ],
+            "matched": [
+              2.815843700034563,
+              3.6243129780626857
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.4109747562487693,
+            "nominal": 0.2596463040125611,
+            "union": 0.7495037510880165,
+            "intersection": 0.2547025647912416
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 2.00214463538488,
+          "windows": {
+            "nominal": [
+              3.0781771194856615,
+              3.918994339369486
+            ],
+            "raw": [
+              2.660485711364843,
+              3.3450730393433616
+            ],
+            "matched": [
+              2.8365932135356813,
+              3.5834656597727994
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.38869096978858264,
+            "nominal": 0.22449176348125668,
+            "union": 0.7756387033654951,
+            "intersection": 0.2191210352121183
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.5009152225877587,
+      "results": {
+        "own": {
+          "absolute_per_site": 0.09995821575466898,
+          "fraction_of_availability": 0.19955116404384504
+        },
+        "nominal": {
+          "absolute_per_site": 0.06051725843672723,
+          "fraction_of_availability": 0.12081337461475292
+        },
+        "union": {
+          "absolute_per_site": 0.19064280680668894,
+          "fraction_of_availability": 0.38058896637601974
+        },
+        "intersection": {
+          "absolute_per_site": 0.059227950000419985,
+          "fraction_of_availability": 0.11823946913500606
+        }
+      }
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "operator": "minus",
+      "U_eV": 2.36119564,
+      "arm": "nominal",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 0.007499186159983402,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 1.4026410955643003e-10,
+            "nominal": 1.4026410955643003e-10,
+            "union": 1.4026410955643003e-10,
+            "intersection": 1.4026410955643003e-10
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 0.009243017426843947,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 1.5678541540591844e-10,
+            "nominal": 1.5678541540591844e-10,
+            "union": 1.5678541540591844e-10,
+            "intersection": 1.5678541540591844e-10
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.0020927754483534185,
+      "results": {
+        "own": {
+          "absolute_per_site": 3.713119062029356e-11,
+          "fraction_of_availability": 1.774255840468127e-08
+        },
+        "nominal": {
+          "absolute_per_site": 3.713119062029356e-11,
+          "fraction_of_availability": 1.774255840468127e-08
+        },
+        "union": {
+          "absolute_per_site": 3.713119062029356e-11,
+          "fraction_of_availability": 1.774255840468127e-08
+        },
+        "intersection": {
+          "absolute_per_site": 3.713119062029356e-11,
+          "fraction_of_availability": 1.774255840468127e-08
+        }
+      }
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "operator": "minus",
+      "U_eV": 2.36119564,
+      "arm": "raw",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 0.0032391921835010803,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 6.102142786013403e-11,
+            "nominal": 6.102142786013403e-11,
+            "union": 6.102142786013403e-11,
+            "intersection": 6.102142786013403e-11
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 0.0013273320922585032,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.0,
+            "nominal": 0.0,
+            "union": 0.0,
+            "intersection": 0.0
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.0005708155344699479,
+      "results": {
+        "own": {
+          "absolute_per_site": 7.627678482516754e-12,
+          "fraction_of_availability": 1.3362773123544579e-08
+        },
+        "nominal": {
+          "absolute_per_site": 7.627678482516754e-12,
+          "fraction_of_availability": 1.3362773123544579e-08
+        },
+        "union": {
+          "absolute_per_site": 7.627678482516754e-12,
+          "fraction_of_availability": 1.3362773123544579e-08
+        },
+        "intersection": {
+          "absolute_per_site": 7.627678482516754e-12,
+          "fraction_of_availability": 1.3362773123544579e-08
+        }
+      }
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "operator": "minus",
+      "U_eV": 2.36119564,
+      "arm": "matched",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 0.005177145317189059,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.0,
+            "nominal": 0.0,
+            "union": 0.0,
+            "intersection": 0.0
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 0.0021446353848826754,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.0,
+            "nominal": 0.0,
+            "union": 0.0,
+            "intersection": 0.0
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.0009152225877589668,
+      "results": {
+        "own": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        },
+        "nominal": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        },
+        "union": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        },
+        "intersection": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        }
+      }
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "operator": "plus",
+      "U_eV": 0.0,
+      "arm": "nominal",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 2.4999999999999947,
+          "windows": {
+            "nominal": [
+              3.012214786591781,
+              3.824067146001653
+            ],
+            "raw": [
+              2.8566714500888786,
+              3.630861071386411
+            ],
+            "matched": [
+              3.087384086942887,
+              3.9742485696996583
+            ]
+          },
+          "weight_absolute": {
+            "own": 2.1009105926484493e-30,
+            "nominal": 2.1009105926484493e-30,
+            "union": 2.3431917309411222e-30,
+            "intersection": 1.0718468396346457e-30
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 1.9999999999999953,
+          "windows": {
+            "nominal": [
+              3.0469185948399558,
+              3.748888836196632
+            ],
+            "raw": [
+              2.8838540332585234,
+              3.591881697904613
+            ],
+            "matched": [
+              3.1297987225275996,
+              3.9148989681074156
+            ]
+          },
+          "weight_absolute": {
+            "own": 1.6065386164435568e-30,
+            "nominal": 1.6065386164435568e-30,
+            "union": 2.5443685302284972e-30,
+            "intersection": 1.3140480961768553e-30
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.5624999999999988,
+      "results": {
+        "own": {
+          "absolute_per_site": 4.634311511365008e-31,
+          "fraction_of_availability": 8.238776020204477e-31
+        },
+        "nominal": {
+          "absolute_per_site": 4.634311511365008e-31,
+          "fraction_of_availability": 8.238776020204477e-31
+        },
+        "union": {
+          "absolute_per_site": 6.109450326462024e-31,
+          "fraction_of_availability": 1.08612450248214e-30
+        },
+        "intersection": {
+          "absolute_per_site": 2.982368669764376e-31,
+          "fraction_of_availability": 5.301988746247791e-31
+        }
+      }
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "operator": "plus",
+      "U_eV": 0.0,
+      "arm": "raw",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 2.4999999999999964,
+          "windows": {
+            "nominal": [
+              3.012214786591781,
+              3.824067146001653
+            ],
+            "raw": [
+              2.8566714500888786,
+              3.630861071386411
+            ],
+            "matched": [
+              3.087384086942887,
+              3.9742485696996583
+            ]
+          },
+          "weight_absolute": {
+            "own": 4.327072343171415e-30,
+            "nominal": 3.1985155338409154e-30,
+            "union": 5.320487188057454e-30,
+            "intersection": 2.622940626615159e-30
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 1.9999999999999967,
+          "windows": {
+            "nominal": [
+              3.0469185948399558,
+              3.748888836196632
+            ],
+            "raw": [
+              2.8838540332585234,
+              3.591881697904613
+            ],
+            "matched": [
+              3.1297987225275996,
+              3.9148989681074156
+            ]
+          },
+          "weight_absolute": {
+            "own": 3.0825032883741888e-30,
+            "nominal": 2.7355538310609044e-30,
+            "union": 3.64357206588431e-30,
+            "intersection": 2.1644890667825946e-30
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.5624999999999991,
+      "results": {
+        "own": {
+          "absolute_per_site": 9.261969539432004e-31,
+          "fraction_of_availability": 1.6465723625656923e-30
+        },
+        "nominal": {
+          "absolute_per_site": 7.417586706127275e-31,
+          "fraction_of_availability": 1.3186820810892953e-30
+        },
+        "union": {
+          "absolute_per_site": 1.1205074067427206e-30,
+          "fraction_of_availability": 1.9920131675426175e-30
+        },
+        "intersection": {
+          "absolute_per_site": 5.984287116747192e-31,
+          "fraction_of_availability": 1.0638732651995025e-30
+        }
+      }
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "operator": "plus",
+      "U_eV": 0.0,
+      "arm": "matched",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 2.4999999999999987,
+          "windows": {
+            "nominal": [
+              3.012214786591781,
+              3.824067146001653
+            ],
+            "raw": [
+              2.8566714500888786,
+              3.630861071386411
+            ],
+            "matched": [
+              3.087384086942887,
+              3.9742485696996583
+            ]
+          },
+          "weight_absolute": {
+            "own": 5.751177927504043e-30,
+            "nominal": 4.96210169083009e-30,
+            "union": 7.535481794924146e-30,
+            "intersection": 3.525376307392449e-30
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 1.9999999999999998,
+          "windows": {
+            "nominal": [
+              3.0469185948399558,
+              3.748888836196632
+            ],
+            "raw": [
+              2.8838540332585234,
+              3.591881697904613
+            ],
+            "matched": [
+              3.1297987225275996,
+              3.9148989681074156
+            ]
+          },
+          "weight_absolute": {
+            "own": 4.537428570738817e-30,
+            "nominal": 4.268085584310478e-30,
+            "union": 5.887716262951577e-30,
+            "intersection": 2.5482743400725303e-30
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.5624999999999998,
+      "results": {
+        "own": {
+          "absolute_per_site": 1.2860758122803576e-30,
+          "fraction_of_availability": 2.2863569996095255e-30
+        },
+        "nominal": {
+          "absolute_per_site": 1.153773409392571e-30,
+          "fraction_of_availability": 2.0511527278090158e-30
+        },
+        "union": {
+          "absolute_per_site": 1.6778997572344654e-30,
+          "fraction_of_availability": 2.982932901750162e-30
+        },
+        "intersection": {
+          "absolute_per_site": 7.592063309331225e-31,
+          "fraction_of_availability": 1.3497001438811071e-30
+        }
+      }
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "operator": "minus",
+      "U_eV": 0.0,
+      "arm": "nominal",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 0.49999999999999856,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 2.2913666914002544e-32,
+            "nominal": 2.2913666914002544e-32,
+            "union": 2.2913666914002544e-32,
+            "intersection": 2.2913666914002544e-32
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 3.9071132421405335e-31,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 3.141617476412053e-32,
+            "nominal": 3.141617476412053e-32,
+            "union": 3.141617476412053e-32,
+            "intersection": 3.141617476412053e-32
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.06249999999999982,
+      "results": {
+        "own": {
+          "absolute_per_site": 6.791230209765384e-33,
+          "fraction_of_availability": 1.0865968335624645e-31
+        },
+        "nominal": {
+          "absolute_per_site": 6.791230209765384e-33,
+          "fraction_of_availability": 1.0865968335624645e-31
+        },
+        "union": {
+          "absolute_per_site": 6.791230209765384e-33,
+          "fraction_of_availability": 1.0865968335624645e-31
+        },
+        "intersection": {
+          "absolute_per_site": 6.791230209765384e-33,
+          "fraction_of_availability": 1.0865968335624645e-31
+        }
+      }
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "operator": "minus",
+      "U_eV": 0.0,
+      "arm": "raw",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 0.4999999999999994,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.0,
+            "nominal": 0.0,
+            "union": 0.0,
+            "intersection": 0.0
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 1.8687728985259955e-30,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.0,
+            "nominal": 0.0,
+            "union": 0.0,
+            "intersection": 0.0
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.062499999999999924,
+      "results": {
+        "own": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        },
+        "nominal": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        },
+        "union": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        },
+        "intersection": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        }
+      }
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "operator": "minus",
+      "U_eV": 0.0,
+      "arm": "matched",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 0.49999999999999967,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 6.248298804595883e-31,
+            "nominal": 6.248298804595883e-31,
+            "union": 6.248298804595883e-31,
+            "intersection": 6.248298804595883e-31
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 1.7215901990654982e-30,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 3.992526522758532e-31,
+            "nominal": 3.992526522758532e-31,
+            "union": 3.992526522758532e-31,
+            "intersection": 3.992526522758532e-31
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.06249999999999996,
+      "results": {
+        "own": {
+          "absolute_per_site": 1.2801031659193019e-31,
+          "fraction_of_availability": 2.0481650654708844e-30
+        },
+        "nominal": {
+          "absolute_per_site": 1.2801031659193019e-31,
+          "fraction_of_availability": 2.0481650654708844e-30
+        },
+        "union": {
+          "absolute_per_site": 1.2801031659193019e-31,
+          "fraction_of_availability": 2.0481650654708844e-30
+        },
+        "intersection": {
+          "absolute_per_site": 1.2801031659193019e-31,
+          "fraction_of_availability": 2.0481650654708844e-30
+        }
+      }
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "operator": "plus",
+      "U_eV": 2.36119564,
+      "arm": "nominal",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 2.020817207598224,
+          "windows": {
+            "nominal": [
+              3.012214786591781,
+              3.824067146001653
+            ],
+            "raw": [
+              2.8566714500888786,
+              3.630861071386411
+            ],
+            "matched": [
+              3.087384086942887,
+              3.9742485696996583
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.18246318095720165,
+            "nominal": 0.18246318095720165,
+            "union": 0.2629691812941901,
+            "intersection": 0.1613182029031754
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 2.0016971785551227,
+          "windows": {
+            "nominal": [
+              3.0469185948399558,
+              3.748888836196632
+            ],
+            "raw": [
+              2.8838540332585234,
+              3.591881697904613
+            ],
+            "matched": [
+              3.1297987225275996,
+              3.9148989681074156
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.10509814410992341,
+            "nominal": 0.10509814410992341,
+            "union": 0.2159082031465399,
+            "intersection": 0.04348089341694008
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.5028142982691683,
+      "results": {
+        "own": {
+          "absolute_per_site": 0.03594516563339063,
+          "fraction_of_availability": 0.07148795441403366
+        },
+        "nominal": {
+          "absolute_per_site": 0.03594516563339063,
+          "fraction_of_availability": 0.07148795441403366
+        },
+        "union": {
+          "absolute_per_site": 0.05985967305509125,
+          "fraction_of_availability": 0.11904926582467024
+        },
+        "intersection": {
+          "absolute_per_site": 0.025599887040014434,
+          "fraction_of_availability": 0.05091320419514047
+        }
+      }
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "operator": "plus",
+      "U_eV": 2.36119564,
+      "arm": "raw",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 2.0211594490933837,
+          "windows": {
+            "nominal": [
+              3.012214786591781,
+              3.824067146001653
+            ],
+            "raw": [
+              2.8566714500888786,
+              3.630861071386411
+            ],
+            "matched": [
+              3.087384086942887,
+              3.9742485696996583
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.33520676435945373,
+            "nominal": 0.22362083945153333,
+            "union": 0.33586349665501786,
+            "intersection": 0.14395528300287955
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 2.0015019350129566,
+          "windows": {
+            "nominal": [
+              3.0469185948399558,
+              3.748888836196632
+            ],
+            "raw": [
+              2.8838540332585234,
+              3.591881697904613
+            ],
+            "matched": [
+              3.1297987225275996,
+              3.9148989681074156
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.2929860404257429,
+            "nominal": 0.13412757653793766,
+            "union": 0.2939815054953739,
+            "intersection": 0.09719002507028893
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.5028326730132926,
+      "results": {
+        "own": {
+          "absolute_per_site": 0.07852410059814957,
+          "fraction_of_availability": 0.15616348103949432
+        },
+        "nominal": {
+          "absolute_per_site": 0.044718551998683874,
+          "fraction_of_availability": 0.08893326627066997
+        },
+        "union": {
+          "absolute_per_site": 0.07873062526879897,
+          "fraction_of_availability": 0.15657420349595638
+        },
+        "intersection": {
+          "absolute_per_site": 0.03014316350914606,
+          "fraction_of_availability": 0.05994670817333545
+        }
+      }
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "operator": "plus",
+      "U_eV": 2.36119564,
+      "arm": "matched",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 2.032090791189204,
+          "windows": {
+            "nominal": [
+              3.012214786591781,
+              3.824067146001653
+            ],
+            "raw": [
+              2.8566714500888786,
+              3.630861071386411
+            ],
+            "matched": [
+              3.087384086942887,
+              3.9742485696996583
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.31997026125563927,
+            "nominal": 0.4595336585068367,
+            "union": 0.9727981033353197,
+            "intersection": 0.3105847609469348
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 2.0020639025314546,
+          "windows": {
+            "nominal": [
+              3.0469185948399558,
+              3.748888836196632
+            ],
+            "raw": [
+              2.8838540332585234,
+              3.591881697904613
+            ],
+            "matched": [
+              3.1297987225275996,
+              3.9148989681074156
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.28018086892277705,
+            "nominal": 0.4987909419132024,
+            "union": 0.6221536692444325,
+            "intersection": 0.2577937903233237
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.5042693367150823,
+      "results": {
+        "own": {
+          "absolute_per_site": 0.07501889127230205,
+          "fraction_of_availability": 0.14876750539898193
+        },
+        "nominal": {
+          "absolute_per_site": 0.11979057505250489,
+          "fraction_of_availability": 0.23755276462544037
+        },
+        "union": {
+          "absolute_per_site": 0.19936897157246902,
+          "fraction_of_availability": 0.3953620754956089
+        },
+        "intersection": {
+          "absolute_per_site": 0.07104731890878233,
+          "fraction_of_availability": 0.14089161036758582
+        }
+      }
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "operator": "minus",
+      "U_eV": 2.36119564,
+      "arm": "nominal",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 0.020817207598222025,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 1.2607472251335727e-09,
+            "nominal": 1.2607472251335727e-09,
+            "union": 1.2607472251335727e-09,
+            "intersection": 1.2607472251335727e-09
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 0.00169717855512262,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 1.1031728506732132e-31,
+            "nominal": 1.1031728506732132e-31,
+            "union": 1.1031728506732132e-31,
+            "intersection": 1.1031728506732132e-31
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.0028142982691680804,
+      "results": {
+        "own": {
+          "absolute_per_site": 1.5759340314169658e-10,
+          "fraction_of_availability": 5.599740612720553e-08
+        },
+        "nominal": {
+          "absolute_per_site": 1.5759340314169658e-10,
+          "fraction_of_availability": 5.599740612720553e-08
+        },
+        "union": {
+          "absolute_per_site": 1.5759340314169658e-10,
+          "fraction_of_availability": 5.599740612720553e-08
+        },
+        "intersection": {
+          "absolute_per_site": 1.5759340314169658e-10,
+          "fraction_of_availability": 5.599740612720553e-08
+        }
+      }
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "operator": "minus",
+      "U_eV": 2.36119564,
+      "arm": "raw",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 0.02115944909339299,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.0,
+            "nominal": 0.0,
+            "union": 0.0,
+            "intersection": 0.0
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 0.0015019350129573633,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 0.0,
+            "nominal": 0.0,
+            "union": 0.0,
+            "intersection": 0.0
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.0028326730132937944,
+      "results": {
+        "own": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        },
+        "nominal": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        },
+        "union": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        },
+        "intersection": {
+          "absolute_per_site": 0.0,
+          "fraction_of_availability": 0.0
+        }
+      }
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "operator": "minus",
+      "U_eV": 2.36119564,
+      "arm": "matched",
+      "rows": [
+        {
+          "q": 0,
+          "total_absolute": 0.032090791189210675,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 2.5075581764156267e-08,
+            "nominal": 2.5075581764156267e-08,
+            "union": 2.5075581764156267e-08,
+            "intersection": 2.5075581764156267e-08
+          }
+        },
+        {
+          "q": 1,
+          "total_absolute": 0.002063902531455258,
+          "windows": {
+            "nominal": [
+              1.77089673,
+              2.95149455
+            ],
+            "raw": [
+              1.77089673,
+              2.95149455
+            ],
+            "matched": [
+              1.77089673,
+              2.95149455
+            ]
+          },
+          "weight_absolute": {
+            "own": 1.4046311760875118e-31,
+            "nominal": 1.4046311760875118e-31,
+            "union": 1.4046311760875118e-31,
+            "intersection": 1.4046311760875118e-31
+          }
+        }
+      ],
+      "ground_availability_per_site": 0.004269336715083242,
+      "results": {
+        "own": {
+          "absolute_per_site": 3.1344477205195334e-09,
+          "fraction_of_availability": 7.341767421261874e-07
+        },
+        "nominal": {
+          "absolute_per_site": 3.1344477205195334e-09,
+          "fraction_of_availability": 7.341767421261874e-07
+        },
+        "union": {
+          "absolute_per_site": 3.1344477205195334e-09,
+          "fraction_of_availability": 7.341767421261874e-07
+        },
+        "intersection": {
+          "absolute_per_site": 3.1344477205195334e-09,
+          "fraction_of_availability": 7.341767421261874e-07
+        }
+      }
+    }
+  ]
+}

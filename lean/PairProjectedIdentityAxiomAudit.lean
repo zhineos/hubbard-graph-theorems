@@ -1,0 +1,6 @@
+import HubbardGraphTheorems.PairProjectedIdentity
+
+#print axioms HubbardMoments.doublonRaise_eq_sum
+#print axioms HubbardMoments.doublonRaise_double_comm
+#print axioms HubbardMoments.projected_pair_factor_two
+#print axioms HubbardMoments.half_filled_projected_pair_factor_two

@@ -1,0 +1,163 @@
+% Supplemental Material of Weighted Triangle Identities (preprint style, one column).
+\documentclass[10pt,letterpaper]{article}
+\usepackage{zpreprint}
+\input{macros}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\bibliographystyle{apsrev4-2}
+\hypersetup{
+  pdftitle={Supplemental Material: Weighted Triangle Identities for Projected Hubbard Hamiltonians and Virtual Doublon Paths},
+  pdfauthor={D. Souza},
+  pdfkeywords={Hubbard model, triangle traces, virtual doublons, high-temperature series, Lean 4}}
+\shorttitle{Supplemental Material\enspace\textperiodcentered\enspace Weighted triangle identities}
+\subject{Supplemental Material}
+\firstpagenote{Preprint\enspace\textperiodcentered\enspace 29 November 2026}
+
+\begin{document}
+
+\title{Supplemental Material for ``Weighted Triangle Identities for Projected Hubbard Hamiltonians and Virtual Doublon Paths''}
+\author{D.~Souza}
+\noaffiliation
+\date{29 November 2026}
+\maketitle
+
+\section{Conventions}
+
+\begin{table}[h]
+\caption{Conventions used in the main text and in the formal proof.}
+\begin{ruledtabular}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{.76\textwidth}@{}}
+Object & Convention\\
+\hline
+Hopping & actual matrix \(h=h^\dagger\), \(h_{ii}=0\); \(H_t=\sum_{ij\sigma}h_{ij}c^\dagger_{i\sigma}c_{j\sigma}\); legacy \(-t\) form: \(h=-t\)\\
+Route weight & hop \(i\to j\) has amplitude \(h_{ji}\) times a fermionic sign, so routes multiply entries of \(h^{\mathsf T}\); \(\Tr(h^{\mathsf T})^3=\Tr h^3\)\\
+Sector & fixed \((a,b)=(n_\uparrow,n_\downarrow)\), \(n=a+b\le N\), \(r=N-n\)\\
+\(P_0\), \(Q_1\) & zero and exactly one doubly occupied site, same spin counts; \(\dim P_0=N!/(a!\,b!\,r!)=\binom Na\binom{N-a}b\)\\
+Operators & \(T_0=P_0H_tP_0\), \(T_1=Q_1H_tP_0\), \(V=T_1^\dagger T_1\)\\
+Average & \(\langle X\rangle=\Tr_{P_0}X/\dim P_0\); \(\Var X=\langle X^2\rangle-\langle X\rangle^2\)\\
+Falling factorials & \((N)_3=N(N-1)(N-2)\); \((a)_2=a(a-1)\) vanishes for \(a\in\{0,1\}\)\\
+Triangle sum & \(C_3=\Tr h^3=6\sum_{i<j<k}\Re(h_{ij}h_{jk}h_{ki})\); missing bonds may be kept as zeros\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\section{Triangle support and the sign rule}
+
+Let \(|s\rangle\) be an occupation basis state of the sector and consider a nonzero contribution of three single hops \(c^\dagger_{j\sigma}c_{i\sigma}\) (\(i\ne j\)) that returns to \(|s\rangle\). For each spin \(\sigma\), let \(E_\sigma\) be the multiset of directed edges \(i\to j\) of the hops of that spin. The \(\sigma\)-occupation of every site is restored, so in-degree equals out-degree at every site of \((V,E_\sigma)\). A finite balanced directed multigraph without loops decomposes into edge-disjoint directed cycles of length at least two: follow unused outgoing edges until a vertex repeats, remove that cycle, and iterate. With \(|E_\uparrow|+|E_\downarrow|=3\), either one spin has three edges and the other none, or the split is \(2+1\) or \(1+2\). A single edge is never balanced. Hence one spin carries all three edges, and they form either a directed triangle on three distinct sites or a two-cycle plus an unbalanced edge, which is excluded. The three hops therefore traverse a directed triangle and move one spin species.
+
+In the exterior-product basis, each hop contributes the sign needed to re-sort the list of occupied orbitals. For a closed route, the product of these signs is the sign of the permutation the route induces on the labels of the moving particles. It does not depend on the ordering of orbitals or on spectators.
+
+\section{Projected third moment}
+
+Fix an unordered triangle \(\{x,y,z\}\) and the orientation \(x\to y\to z\to x\). The trace counts, for each initial state, the ordered sequences of three projected hops along these three oriented edges that return to the initial state. The table lists all occupation patterns of the triangle sites.
+
+\begin{table}[h]
+\caption{Occupation patterns of a triangle and the closed routes of three projected hops along one orientation. ``Particle'' means a site singly occupied by the moving spin.}
+\begin{ruledtabular}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.27\textwidth}>{\raggedright\arraybackslash}p{.56\textwidth}l@{}}
+Pattern on \(\{x,y,z\}\) & Closed projected routes per orientation & Sign\\
+\hline
+one particle, two empty & 1 (start at the particle, go around) & \(+1\)\\
+two same-spin particles, one empty & 1 (enter the hole, then the forced hop, then close) & \(-1\)\\
+two opposite-spin particles, one empty & 0 (the circulating particle would need to enter an occupied site) & ---\\
+three empty or three occupied & 0 (no hop, or every hop blocked) & ---\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+In the exchange row, label the particles \(A\) at \(x\) and \(B\) at \(z\), with \(y\) empty. The only route is \(x\to y\) (\(A\)), then \(z\to x\) (\(B\)), then \(y\to z\) (\(A\)). It ends with \(A\) at \(z\) and \(B\) at \(x\), a transposition, and uses each oriented edge once. Under the uniform average over the sector, the labels on three given sites are a draw without replacement from \(a\) up, \(b\) down and \(r\) empty. The probability that a given site holds a particle and the other two are empty is \(nr(r-1)/\ff3\). The probability that two given sites hold same-spin particles and the third is empty is \([(a)_2+(b)_2]\,r/\ff3\). Each pattern has three choices of distinguished site, the particle in the relay and the hole in the exchange. All routes multiply the same oriented product \(W_{xyz}\) of three hopping entries, so the orientation contributes
+\begin{equation}
+ 3\,\frac{nr(r-1)-[(a)_2+(b)_2]\,r}{\ff3}\,W_{xyz}.
+\end{equation}
+The reverse orientation contributes the complex conjugate. Summing over unordered triangles and using \(C_3=6\sum\Re W\) gives Theorem~1. Both formulas vanish at \(r=0\). The exchange term vanishes when \(a,b\in\{0,1\}\), because the falling factorials \((a)_2\) and \((b)_2\) vanish; the relay term does not. For a single particle (\(n=1\)) the formula gives \(\langle T_0^3\rangle=C_3/N\), which is the one-body value \(\Tr h^3\) divided by the \(N\) states.
+
+\section{Virtual cross trace}
+
+By cyclicity, \(\Tr(T_0V)=\Tr(T_1^\dagger T_1T_0)\). Read in time order, a route is a projected hop, then a hop into \(Q_1\), then a hop back into \(P_0\). By triangle support it uses a directed triangle \(x\to y\to w\to x\) and one spin \(\sigma\). The projected first hop needs \(\sigma\) at \(x\) and \(y\) empty. The second hop must create the unique doublon, so \(w\) holds \(\bar\sigma\). The third hop restores the initial spin-resolved occupation only if it moves \(\sigma\) from \(w\) to \(x\). The circulating particle returns to its own site, so the sign is \(+1\), even though the middle site holds an opposite-spin spectator. The exchange pattern contributes nothing: it has no opposite-spin site on the triangle, so the second hop cannot enter \(Q_1\). The probability of the required occupation of the ordered triple \((x,y,w)\) is \((a\,r\,b+b\,r\,a)/\ff3\). Every ordered triple of distinct sites gives exactly one route, and the sum of the oriented products over ordered triples is \(\Tr h^3\), because terms with coinciding indices vanish when \(h_{ii}=0\). This proves Theorem~2. The proof uses Hermiticity only to identify \(T_1^\dagger\) with the reversed physical hop.
+
+\section{Filling dependence and grand-canonical form}
+
+With \(m=a-b\), \((a)_2+(b)_2=(n^2+m^2)/2-n\), so the cubic numerator is \(r[nr-(n^2+m^2)/2]=r[n(N-\tfrac32n)-\tfrac12m^2]\) and the virtual numerator is \(2abr=r(n^2-m^2)/2\). With \(\rho=n/N\) and \(p=m/n\), dividing by \(N^3\) gives the limits
+\begin{equation}
+ c_3=\rho(1-\rho)\Big[1-\frac{(3+p^2)\rho}{2}\Big],\qquad c_V=\frac{\rho^2(1-\rho)(1-p^2)}{2}.
+\end{equation}
+The zero line of \(c_3\) is \(\rho=2/(3+p^2)\). At fixed \(p\), \(c_V\) is maximal at \(\rho=2/3\).
+
+Weighting the sectors by spin fugacities \(x,y\) makes the site occupations independent: empty with probability \(1/z_0\), up with \(x/z_0\), down with \(y/z_0\), where \(z_0=1+x+y\). The relay, exchange and virtual probabilities become \((x+y)/z_0^3\), \((x^2+y^2)/z_0^3\) and \(2xy/z_0^3\). Hence \(A=(x+y-x^2-y^2)/z_0^3\) and \(B=2xy/z_0^3\). In the high-temperature expansion of the low-block \(\ln Z\), the hopping-degree-three terms are \(-\beta^3AC_3/6\) and \(-\beta^2BC_3/U\). For the nearest-neighbor triangular lattice with \(h=-t\), \(C_3/N=-12t^3\), so the per-site coefficients of \((\beta t)^3\) and \((\beta t)^3/(\beta U)\) are \(2A\) and \(12B\). These follow from the two traces. Section~\ref{sec:hts} compares them with a published table.
+
+\section{Particle--hole relation}
+
+Let \(\mathcal P c_{i\sigma}\mathcal P^\dagger=c^\dagger_{i\sigma}\). Then \(\mathcal PH_t\mathcal P^\dagger=-\sum_{ij\sigma}h_{ji}c^\dagger_{i\sigma}c_{j\sigma}\), the hopping term with matrix \(-h^{\mathsf T}\). Also \(\mathcal Pn_{i\uparrow}n_{i\downarrow}\mathcal P^\dagger=(1-n_{i\uparrow})(1-n_{i\downarrow})\), so the interaction acquires \(U(N-\hat N)\). The sector \((a,b)\) maps to \((N-a,N-b)\). For \(n\ge N\), the minimum number of doubly occupied sites is \(n-N\), and states attaining it have no empty site. They map to states with no doubly occupied site in the image sector. The restricted hopping maps to the projected hopping with matrix \(-h^{\mathsf T}\), and \(\Tr(-h^{\mathsf T})^3=-C_3\), which gives the relation stated in the main text. The trace transformation is formalized as \texttt{particleHole\_odd\_trace}.
+
+\section{Finite-\texorpdfstring{\(U\)}{U} variance}
+
+Since \(\langle T_0\rangle=0\), \(\Var(T_0-V/U)=\Var T_0-2\langle T_0V\rangle/U+\Var V/U^2\), and Theorem~2 gives the middle term. Write \(\|X\|_2^2=\langle X^\dagger X\rangle\) and \(X_c=X-\langle X\rangle\). If the exact low block is unitarily equivalent to \(K+R\) with \(K=T_0-V/U\), then
+\begin{equation}
+ \big|\Var(K+R)-\Var K\big|=\big|\|K_c+R_c\|_2^2-\|K_c\|_2^2\big|\le2\|K_c\|_2\|R_c\|_2+\|R_c\|_2^2\le2\sqrt{\Var K}\,\|R\|+\|R\|^2 .
+\end{equation}
+At fixed \(N\) and \(h\), the Schrieffer--Wolff block Hamiltonian satisfies \(\|R\|=O(U^{-2})\), which gives the stated \(1/U\) term. The coefficient of \(U^{-2}\) for the exact block is not simply \(\Var V\); it includes the overlap of the third-order term with \(T_0\).
+
+\section{Three-site ring}
+
+Take actual hopping entries \(\epsilon t\) on the three edges, with \(\epsilon=+1\) at flux \(0\) and \(\epsilon=-1\) at flux \(\pi\), and set \(u=U/t\). In the sector \((1,1)\) the three triplet energies are \(t(-2\epsilon,\epsilon,\epsilon)\). In each singlet momentum block, the undoubled basis vector has diagonal \(d\), the doubled vector has diagonal \(u\), and their squared coupling is \(g\), with \((d,g)=(2\epsilon,8)\) at \(k=0\) and \((-\epsilon,2)\) at \(k=\pm2\pi/3\). The lower singlet eigenvalue is
+\begin{equation}
+ t\Big[d-\frac{2g}{u-d+\sqrt{(u-d)^2+4g}}\Big]=t\Big[d-\frac gu-\frac{gd}{u^2}+\frac{g^2-gd^2}{u^3}+\cdots\Big].
+\end{equation}
+The low block consists of these three singlets and the three triplets. Reversing \(\epsilon\) maps the series of every level at \(1/u\) to minus the series at \(-1/u\), so the variance contrast is odd in \(1/u\):
+\begin{equation}
+ \Var(0)-\Var(\pi)=-\frac{8t^3}{U}+\frac{104\,t^5}{U^3}+O(t^7/U^5).
+\end{equation}
+The leading term agrees with Theorem~2: \(-\tfrac2U[\langle T_0V\rangle_0-\langle T_0V\rangle_\pi]=-\tfrac2U\cdot\tfrac{12t^3}3\). The closed form reproduces the five table entries of the main text, \(-1.13108\), \(-0.82965\), \(-0.47565\), \(-0.24686\) and \(-0.12460\) for \(U/t=4,8,16,32,64\). It also agrees with an independent direct nine-state diagonalization. The six-level block is separated from the remaining three levels by at least \(2.56t\) at \(U/t=4\) and by more at larger \(U\).
+
+\emph{Two-hole control.} By Sec.~S6, the sector \((2,2)\) with hopping \(h\) is unitarily equivalent to \((1,1)\) with \(-h^{\mathsf T}\), up to the constant \(U\): level by level, \(E_{(2,2)}(-h)=E_{(1,1)}(h)+U\). The \((2,2)\) contrast is therefore exactly the negative of the \((1,1)\) contrast at every \(U\). With spin-independent site detunings \(\delta_i\) shared by both loadings, the shift becomes \(U-2\sum_i\delta_i\) and the detunings are reversed. The half-sum of the two contrasts then isolates the odd-in-detuning part, which vanishes in the ideal model.
+
+\section{Six-site example}
+
+The graph has triangles \(012\) and \(345\) with cyclic weights \((h_{01},h_{12},h_{20})=(1,2,3)\) and \((h_{34},h_{45},h_{53})=(1,1,-2)\), joined by \(h_{03}=1\), all real and symmetric. Then \(C_3=6(6-2)=24\). In the sector \((2,2)\), \(\dim P_0=90\). Start with up spins at 0 and 3 and down spins at 4 and 5. The configuration cycle that moves the first up spin \(0\to1\to2\to0\) has nonzero amplitude product 6, so the projected configuration graph is not bipartite. Theorem~1 gives a cubic numerator \(2[4\cdot1-2-2]=0\), and Theorem~2 gives \(\langle T_0V\rangle=\tfrac{16}{120}\cdot24\), hence \(\Tr_{P_0}T_0^3=0\) and \(\Tr_{P_0}(T_0V)=288\). Exact integer evaluation confirms both.
+
+\section{Comparison with published high-temperature coefficients}\label{sec:hts}
+
+Henderson, Oitmaa and Ashley~\cite{HendersonOitmaaAshley1992} write
+\begin{equation*}
+ -\frac{\beta F}{N}=\ln z_0+\sum_r(\beta t)^r z_0^{-r}F_r(\beta U,x,y),\qquad F_r=\sum_{pml} f_{rpml}(y)\,(\beta U)^{p-r}x^m w^l,
+\end{equation*}
+with \(x=e^{\beta\mu}\), \(y=e^{\beta h}\) and \(w=e^{-\beta U}\). The ten nonzero fcc entries \((p,m,l;f_{3pml}(1))\) on p.~6335 are
+\((1,2,0;-96)\), \((1,2,1;96)\), \((1,4,1;96)\), \((1,4,2;-96)\), \((2,2,0;96)\), \((2,4,1;-96)\), \((3,1,0;16)\), \((3,2,0;-16)\), \((3,4,1;16)\) and \((3,5,2;-16)\). Hence
+\begin{equation}
+ F_3=16x-16x^2+\frac{96x^2}{\beta U}+O\!\big((\beta U)^{-2}\big)+O(e^{-\beta U}).
+\end{equation}
+With \(C_3/N=-48t^3\), the traces give \(-\beta^3AC_3/(6N)-\beta^2BC_3/(UN)=(\beta t)^3[8A+48B/(\beta U)]\). At \(x=y\), with \(A=2x(1-x)/z_0^3\) and \(B=2x^2/z_0^3\), this is exactly \(z_0^{-3}[16x-16x^2+96x^2/(\beta U)]\).
+
+\emph{Sign convention.} The hopping term of that paper is printed with \(+t\). However, the same table at \(U\to0\) (all entries, including the \(w\) terms) equals the free-fermion triangle term \(-16s\,x(1-x)(1+x)^3\) for actual hopping \(h=st\) only when \(s=-1\). We checked this exactly, as polynomials in \(x\): the poles in \(\beta U\) cancel, and the finite part matches only for \(s=-1\). The tabulated coefficients therefore correspond to \(h=-t\), the convention used above, and the comparison does not rely on the printed sign.
+
+\emph{Prediction for triangular-lattice tables.} With \(h=-t\), \(C_3/N=-12t^3\), \(x,y=\zeta e^{\pm s}\), \(s=\beta h/2\) and \(z_0=1+2\zeta\cosh s\), the traces predict the third-order numerator \(4\zeta\cosh s-4\zeta^2\cosh2s+24\zeta^2/(\beta U)\). This holds in the large-\(\beta U\) limit at fixed fugacity. It can be compared with the coefficient tables announced in Ref.~\cite{Bradley2023}.
+
+\section{Formal verification and replay}
+
+\begin{table}[h]
+\caption{Lean modules and their role. Module names are those of the released repository (root \texttt{HubbardGraphTheorems}); the independently replayed archive used the root \texttt{HubbardMoments} with otherwise identical sources.}
+\begin{ruledtabular}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{0.56\textwidth}r@{}}
+Module & Content & Audited\\
+\hline
+\texttt{Triangles} & gauge cancellation, oriented-triangle decomposition of \(\Tr h^3\), local signs, particle--hole trace & 15\\
+\texttt{TriangleTrace} & expansion of both block traces into closed three-hop routes with sector gates & 9\\
+\texttt{TriangleBijection} & bijection between routes and directed triangles with first hop and moving spin; relay/exchange signs & (imported)\\
+\texttt{TriangleCounts} & occupation indicators summed over the fixed-spin basis; falling-factorial counts & 6\\
+\texttt{TriangleSector} & normalized theorems \texttt{weighted\_projected\_third\_moment}, \texttt{weighted\_virtual\_triangle\_cross} & 8\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+All 38 audited declarations depend only on \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The independent, AI-assisted replay used a fresh extraction of the frozen v1.0 review archive with the pinned Lean 4.35.0 toolchain and pinned Mathlib. It rebuilt 22 of 22 project modules, passed 4 of 4 axiom audits covering 38 declarations, and verified 47 of 47 payload checksums. To replay the released repository, run the following from its \texttt{lean/} directory:
+\begin{verbatim}
+lake build
+for a in Triangle*AxiomAudit.lean; do lake env lean "$a"; done
+\end{verbatim}
+{\sloppy Exact arithmetic checks are run from the repository root with \texttt{python3 -B checks/triangle\_traces.py} (440 fixed-spin cases on 20 graphs) and \texttt{python3 -B checks/triangle\_simulator.py --out <file>}, which covers the three- and six-site examples. \texttt{python3 -B checks/henderson\_fcc\_comparison.py --out <file>} performs the exact comparison of Sec.~\ref{sec:hts}, including the fcc walk count and the sign check. \texttt{python3 -B checks/three\_site\_variance\_series.py --out <file>} expands the three-site contrast exactly to order \(U^{-5}\) and compares the closed form with the recorded values. \texttt{python3 -B checks/verify\_lean\_migration.py} confirms that the released Lean sources differ from the replayed archive only in their import lines. The Schrieffer--Wolff asymptotics of Sec.~S7 are not formalized.\par}
+
+\bibliography{references}
+
+\end{document}

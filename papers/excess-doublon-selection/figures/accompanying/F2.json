@@ -1,0 +1,353 @@
+{
+  "figure": "F2",
+  "sources": {
+    "structure-to-hamiltonian-validation/ambient_cooling/pair_spectra_vacuum_20261128.sha256": "4ee501e09b9886d0189218ec3931f104c146a06071768510b179ee249e85a1f4",
+    "structure-to-hamiltonian-validation/ambient_cooling/pair_spectra_vacuum_20261128.json": "65f94fe9054c7146ff50dd323c1bb31dae57d5ea51f565552d2371649516f5d5",
+    "structure-to-hamiltonian-validation/ambient_cooling/pair_spectra_dilute_20261128.sha256": "b69989b62854637c23ba092f4c1766eb00e86a0be3cd8dd7a769fa9b7b27af3a",
+    "structure-to-hamiltonian-validation/ambient_cooling/pair_spectra_quarter_20261128.json": "12f51b91813ea2b46c8129e887a66e1a59401149cd76da4473367d1ddea815cd",
+    "structure-to-hamiltonian-validation/ambient_cooling/pair_spectra_half_20261128.sha256": "8891e675ca00ee1cd7b11ead480345f979fcf6076928776e750502aab2e4dd97",
+    "structure-to-hamiltonian-validation/ambient_cooling/pair_spectra_half_20261128.json": "28740a50c57e51fc753a9f3aa5fcbf871d0867f919fa3a9eb2931357e900f435",
+    "structure-to-hamiltonian-validation/ambient_cooling/eight_donor_pair_spectra_20261128.sha256": "87bb02cebc50202091983c74bac05cc93b1a3c80922a93f05d850a3be8233742",
+    "structure-to-hamiltonian-validation/ambient_cooling/eight_donor_pair_spectra_20261128.json": "4662bc3a8290be1bc383960ababee3dcc8b430531132dc986cd42b2c81a086df",
+    "structure-to-hamiltonian-validation/ambient_cooling/eight_donor_pair_spectra_20261128.npz": "c53a480808db1473fc963342e56d01b6b12dba9c7f4c0e6068b39bd53b8f147b"
+  },
+  "scope": "U=U*: own vacuum-window addition, and a separate canonical removal window.",
+  "rows": [
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "nominal",
+      "U_eV": 2.36119564,
+      "nu": 0,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.9999999999999998,
+      "weight_per_site": 0.9383786176712443,
+      "fraction": 0.9383786176712443
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "raw",
+      "U_eV": 2.36119564,
+      "nu": 0,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.9999999999999994,
+      "weight_per_site": 0.972063973378183,
+      "fraction": 0.972063973378183
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "matched",
+      "U_eV": 2.36119564,
+      "nu": 0,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.9999999999999998,
+      "weight_per_site": 0.954633038286995,
+      "fraction": 0.954633038286995
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "nominal",
+      "U_eV": 2.36119564,
+      "nu": 0,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.9999999999999998,
+      "weight_per_site": 0.9539068890921237,
+      "fraction": 0.9539068890921237
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "raw",
+      "U_eV": 2.36119564,
+      "nu": 0,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 1.0,
+      "weight_per_site": 0.9602258233463588,
+      "fraction": 0.9602258233463588
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "matched",
+      "U_eV": 2.36119564,
+      "nu": 0,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.9999999999999996,
+      "weight_per_site": 0.9372405965684728,
+      "fraction": 0.9372405965684728
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "nominal",
+      "U_eV": 2.36119564,
+      "nu": 0.25,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.5020927754483535,
+      "weight_per_site": 0.10728652890498525,
+      "fraction": 0.21367869475752102
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "raw",
+      "U_eV": 2.36119564,
+      "nu": 0.25,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.5005708155344692,
+      "weight_per_site": 0.13550501656323882,
+      "fraction": 0.27070099246308893
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "matched",
+      "U_eV": 2.36119564,
+      "nu": 0.25,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.5009152225877587,
+      "weight_per_site": 0.09995821575466898,
+      "fraction": 0.1995511640438449
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "nominal",
+      "U_eV": 2.36119564,
+      "nu": 0.25,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.5028142982691683,
+      "weight_per_site": 0.03594516563339063,
+      "fraction": 0.0714879544140337
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "raw",
+      "U_eV": 2.36119564,
+      "nu": 0.25,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.5028326730132926,
+      "weight_per_site": 0.07852410059814957,
+      "fraction": 0.15616348103949396
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "matched",
+      "U_eV": 2.36119564,
+      "nu": 0.25,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.5042693367150823,
+      "weight_per_site": 0.07501889127230205,
+      "fraction": 0.14876750539898168
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "nominal",
+      "U_eV": 2.36119564,
+      "nu": 0.5,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.04399713306008146,
+      "weight_per_site": 4.547662019348248e-07,
+      "fraction": 1.0336268986295239e-05
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "raw",
+      "U_eV": 2.36119564,
+      "nu": 0.5,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.017669397574550466,
+      "weight_per_site": 7.196619529223141e-08,
+      "fraction": 4.072928632036982e-06
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "matched",
+      "U_eV": 2.36119564,
+      "nu": 0.5,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.027711746926475572,
+      "weight_per_site": 3.2904512010041865e-07,
+      "fraction": 1.187384977834262e-05
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "nominal",
+      "U_eV": 2.36119564,
+      "nu": 0.5,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.02484991013619392,
+      "weight_per_site": 1.6395199577581142e-07,
+      "fraction": 6.597689684882e-06
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "raw",
+      "U_eV": 2.36119564,
+      "nu": 0.5,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.025632316804797127,
+      "weight_per_site": 2.828244541869416e-07,
+      "fraction": 1.1033901318432923e-05
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "matched",
+      "U_eV": 2.36119564,
+      "nu": 0.5,
+      "channel": "plus",
+      "window": "own vacuum-transfer, final-ground relative",
+      "total_per_site": 0.03842366141847408,
+      "weight_per_site": 1.2379132305998513e-06,
+      "fraction": 3.2217471862394244e-05
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "nominal",
+      "U_eV": 2.36119564,
+      "nu": 0.75,
+      "channel": "minus",
+      "window": "registered near \u2212U, canonical energy",
+      "total_per_site": 0.5062524906321595,
+      "weight_per_site": 0.26444001039724097,
+      "fraction": 0.5223480679908037
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "raw",
+      "U_eV": 2.36119564,
+      "nu": 0.75,
+      "channel": "minus",
+      "window": "registered near \u2212U, canonical energy",
+      "total_per_site": 0.5040216831983753,
+      "weight_per_site": 0.46340441883552885,
+      "fraction": 0.9194136567595643
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "matched",
+      "U_eV": 2.36119564,
+      "nu": 0.75,
+      "channel": "minus",
+      "window": "registered near \u2212U, canonical energy",
+      "total_per_site": 0.5059855866568472,
+      "weight_per_site": 0.3616546495862704,
+      "fraction": 0.7147528687048151
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "nominal",
+      "U_eV": 2.36119564,
+      "nu": 0.75,
+      "channel": "minus",
+      "window": "registered near \u2212U, canonical energy",
+      "total_per_site": 0.5049337803087586,
+      "weight_per_site": 0.3644952734209684,
+      "fraction": 0.7218674757669918
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "raw",
+      "U_eV": 2.36119564,
+      "nu": 0.75,
+      "channel": "minus",
+      "window": "registered near \u2212U, canonical energy",
+      "total_per_site": 0.504385447957764,
+      "weight_per_site": 0.36239769024973323,
+      "fraction": 0.7184935483707284
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "matched",
+      "U_eV": 2.36119564,
+      "nu": 0.75,
+      "channel": "minus",
+      "window": "registered near \u2212U, canonical energy",
+      "total_per_site": 0.5063038175213825,
+      "weight_per_site": 0.2938362877003013,
+      "fraction": 0.5803556630064157
+    }
+  ]
+}

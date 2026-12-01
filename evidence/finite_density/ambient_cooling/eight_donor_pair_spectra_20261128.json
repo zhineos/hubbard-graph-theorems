@@ -1,0 +1,1459 @@
+{
+  "scope": "Three-quarter-filled electron finite tori; no material inference",
+  "registration_sha256": "dae4a690878c96b5ec2727bb6fbe791abf73a2e6ea056a3f1389ffcc9488d3c9",
+  "cases": [
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "nominal",
+      "U_eV": 0,
+      "ground_rank": 4,
+      "E0_eV": -2.2132466883816546,
+      "channels": [
+        {
+          "array_key": "case0_q0_plus",
+          "q_index": 0,
+          "operator": "plus",
+          "total_weight": 0.1874999999999999,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 1.7797933000581666e-31,
+              "fraction": 9.492230933643561e-31,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 13
+        },
+        {
+          "array_key": "case0_q0_minus",
+          "q_index": 0,
+          "operator": "minus",
+          "total_weight": 0.6874999999999992,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 111
+        },
+        {
+          "array_key": "case0_q1_plus",
+          "q_index": 1,
+          "operator": "plus",
+          "total_weight": 0.11724852489387974,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 1.078922749559267e-31,
+              "fraction": 9.202015552313236e-31,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 8
+        },
+        {
+          "array_key": "case0_q1_minus",
+          "q_index": 1,
+          "operator": "minus",
+          "total_weight": 0.6172485248938792,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 104
+        }
+      ],
+      "seconds": 1.1605145828798413
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "nominal",
+      "U_eV": 2.36119564,
+      "ground_rank": 1,
+      "E0_eV": 7.59560655388854,
+      "channels": [
+        {
+          "array_key": "case1_q0_plus",
+          "q_index": 0,
+          "operator": "plus",
+          "total_weight": 0.020562544356296574,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 28
+        },
+        {
+          "array_key": "case1_q0_minus",
+          "q_index": 0,
+          "operator": "minus",
+          "total_weight": 0.5205625443562961,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.009289613770453566,
+              "fraction": 0.017845336494466152,
+              "filtered_doublons": 3.0105304260341956
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.004241064171894817,
+              "fraction": 0.008147078997278076,
+              "filtered_doublons": 2.1513549204583335
+            }
+          ],
+          "poles_including_dark": 1565
+        },
+        {
+          "array_key": "case1_q1_plus",
+          "q_index": 1,
+          "operator": "plus",
+          "total_weight": 0.013186522877655357,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 16
+        },
+        {
+          "array_key": "case1_q1_minus",
+          "q_index": 1,
+          "operator": "minus",
+          "total_weight": 0.5131865228776555,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.06414864888694304,
+              "fraction": 0.12500064991425383,
+              "filtered_doublons": 3.035672472964749
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.006282931292957947,
+              "fraction": 0.0122429779677901,
+              "filtered_doublons": 2.1787039435790083
+            }
+          ],
+          "poles_including_dark": 784
+        }
+      ],
+      "seconds": 1.5274590831249952
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "raw",
+      "U_eV": 0,
+      "ground_rank": 4,
+      "E0_eV": -1.4561337588153818,
+      "channels": [
+        {
+          "array_key": "case2_q0_plus",
+          "q_index": 0,
+          "operator": "plus",
+          "total_weight": 0.18750000000000017,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 7.637800884511512e-32,
+              "fraction": 4.073493805072803e-31,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 13
+        },
+        {
+          "array_key": "case2_q0_minus",
+          "q_index": 0,
+          "operator": "minus",
+          "total_weight": 0.6875000000000003,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 111
+        },
+        {
+          "array_key": "case2_q1_plus",
+          "q_index": 1,
+          "operator": "plus",
+          "total_weight": 0.10159222666952594,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 4.8012640131907354e-32,
+              "fraction": 4.7260151397301185e-31,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 8
+        },
+        {
+          "array_key": "case2_q1_minus",
+          "q_index": 1,
+          "operator": "minus",
+          "total_weight": 0.601592226669526,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 104
+        }
+      ],
+      "seconds": 1.2207343326881528
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "raw",
+      "U_eV": 2.36119564,
+      "ground_rank": 1,
+      "E0_eV": 8.282142711688959,
+      "channels": [
+        {
+          "array_key": "case3_q0_plus",
+          "q_index": 0,
+          "operator": "plus",
+          "total_weight": 0.013490207197297172,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 1.3357800585230108e-32,
+              "fraction": 9.901849830673029e-31,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 28
+        },
+        {
+          "array_key": "case3_q0_minus",
+          "q_index": 0,
+          "operator": "minus",
+          "total_weight": 0.5134902071972995,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.443276235191918,
+              "fraction": 0.8632613221805746,
+              "filtered_doublons": 3.034789670379677
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0015074330708157938,
+              "fraction": 0.002935660796811631,
+              "filtered_doublons": 2.044312261022329
+            }
+          ],
+          "poles_including_dark": 1565
+        },
+        {
+          "array_key": "case3_q1_plus",
+          "q_index": 1,
+          "operator": "plus",
+          "total_weight": 0.007570054549215782,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.007348057063047227,
+              "fraction": 0.9706742554197905,
+              "filtered_doublons": 6.000000000000001
+            }
+          ],
+          "poles_including_dark": 16
+        },
+        {
+          "array_key": "case3_q1_minus",
+          "q_index": 1,
+          "operator": "minus",
+          "total_weight": 0.5075700545492166,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.44838221495986147,
+              "fraction": 0.8833898117927366,
+              "filtered_doublons": 3.024007301654156
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0022837551100870993,
+              "fraction": 0.004499388980138613,
+              "filtered_doublons": 2.0581781082302983
+            }
+          ],
+          "poles_including_dark": 784
+        }
+      ],
+      "seconds": 1.4291566661559045
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "matched",
+      "U_eV": 0,
+      "ground_rank": 4,
+      "E0_eV": -1.8716216218050319,
+      "channels": [
+        {
+          "array_key": "case4_q0_plus",
+          "q_index": 0,
+          "operator": "plus",
+          "total_weight": 0.18749999999999972,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 9.046771064751238e-32,
+              "fraction": 4.824944567867333e-31,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 13
+        },
+        {
+          "array_key": "case4_q0_minus",
+          "q_index": 0,
+          "operator": "minus",
+          "total_weight": 0.687499999999999,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 111
+        },
+        {
+          "array_key": "case4_q1_plus",
+          "q_index": 1,
+          "operator": "plus",
+          "total_weight": 0.10159222666952569,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 8.123895106246809e-32,
+              "fraction": 7.99657156120165e-31,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 8
+        },
+        {
+          "array_key": "case4_q1_minus",
+          "q_index": 1,
+          "operator": "minus",
+          "total_weight": 0.6015922266695252,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 104
+        }
+      ],
+      "seconds": 1.1394631671719253
+    },
+    {
+      "shape": [
+        2,
+        1
+      ],
+      "arm": "matched",
+      "U_eV": 2.36119564,
+      "ground_rank": 1,
+      "E0_eV": 7.923932949610607,
+      "channels": [
+        {
+          "array_key": "case5_q0_plus",
+          "q_index": 0,
+          "operator": "plus",
+          "total_weight": 0.019695552086252777,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 2.7083389842945504e-31,
+              "fraction": 1.3751018364115487e-29,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 28
+        },
+        {
+          "array_key": "case5_q0_minus",
+          "q_index": 0,
+          "operator": "minus",
+          "total_weight": 0.5196955520862462,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.029049242929390748,
+              "fraction": 0.05589665490261859,
+              "filtered_doublons": 3.0162453852643414
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.001003587866072052,
+              "fraction": 0.0019311072839536278,
+              "filtered_doublons": 2.086459570998284
+            }
+          ],
+          "poles_including_dark": 1565
+        },
+        {
+          "array_key": "case5_q1_plus",
+          "q_index": 1,
+          "operator": "plus",
+          "total_weight": 0.011437881900855401,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.011175674655429827,
+              "fraction": 0.9770755418093655,
+              "filtered_doublons": 6.0
+            }
+          ],
+          "poles_including_dark": 16
+        },
+        {
+          "array_key": "case5_q1_minus",
+          "q_index": 1,
+          "operator": "minus",
+          "total_weight": 0.5114378819008559,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.31635003049390487,
+              "fraction": 0.6185502515342234,
+              "filtered_doublons": 3.016909536568186
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.003341178938684388,
+              "fraction": 0.006532912513766603,
+              "filtered_doublons": 2.1037151133279473
+            }
+          ],
+          "poles_including_dark": 784
+        }
+      ],
+      "seconds": 1.451484499964863
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "nominal",
+      "U_eV": 0,
+      "ground_rank": 4,
+      "E0_eV": -1.7178314039091858,
+      "channels": [
+        {
+          "array_key": "case6_q0_plus",
+          "q_index": 0,
+          "operator": "plus",
+          "total_weight": 0.18749999999999992,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 2.338463475216532e-31,
+              "fraction": 1.2471805201154842e-30,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 13
+        },
+        {
+          "array_key": "case6_q0_minus",
+          "q_index": 0,
+          "operator": "minus",
+          "total_weight": 0.6874999999999999,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 111
+        },
+        {
+          "array_key": "case6_q1_plus",
+          "q_index": 1,
+          "operator": "plus",
+          "total_weight": 0.11870239893557186,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 2.161439558292937e-31,
+              "fraction": 1.8208895335519734e-30,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 8
+        },
+        {
+          "array_key": "case6_q1_minus",
+          "q_index": 1,
+          "operator": "minus",
+          "total_weight": 0.6187023989355718,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 104
+        }
+      ],
+      "seconds": 1.1311184582300484
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "nominal",
+      "U_eV": 2.36119564,
+      "ground_rank": 1,
+      "E0_eV": 8.044384035283036,
+      "channels": [
+        {
+          "array_key": "case7_q0_plus",
+          "q_index": 0,
+          "operator": "plus",
+          "total_weight": 0.018608880122264686,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 2.3424423875163567e-31,
+              "fraction": 1.2587766550840047e-29,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 28
+        },
+        {
+          "array_key": "case7_q0_minus",
+          "q_index": 0,
+          "operator": "minus",
+          "total_weight": 0.5186088801222649,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.15682974039234704,
+              "fraction": 0.30240465677212,
+              "filtered_doublons": 3.0341097860749118
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.002399490315219302,
+              "fraction": 0.004626782161257263,
+              "filtered_doublons": 2.1031027726150797
+            }
+          ],
+          "poles_including_dark": 1565
+        },
+        {
+          "array_key": "case7_q1_plus",
+          "q_index": 1,
+          "operator": "plus",
+          "total_weight": 0.009470685176195188,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 2.64395721747473e-31,
+              "fraction": 2.791727492030233e-29,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 16
+        },
+        {
+          "array_key": "case7_q1_minus",
+          "q_index": 1,
+          "operator": "minus",
+          "total_weight": 0.509470685176195,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.23338177605117932,
+              "fraction": 0.45808676110670965,
+              "filtered_doublons": 3.021858073877786
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0014717805199212185,
+              "fraction": 0.002888842405941804,
+              "filtered_doublons": 2.107493468011734
+            }
+          ],
+          "poles_including_dark": 784
+        }
+      ],
+      "seconds": 1.4384354171343148
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "raw",
+      "U_eV": 0,
+      "ground_rank": 4,
+      "E0_eV": -1.697529682358906,
+      "channels": [
+        {
+          "array_key": "case8_q0_plus",
+          "q_index": 0,
+          "operator": "plus",
+          "total_weight": 0.18749999999999964,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 1.1425676445726665e-31,
+              "fraction": 6.0936941043875666e-31,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 13
+        },
+        {
+          "array_key": "case8_q0_minus",
+          "q_index": 0,
+          "operator": "minus",
+          "total_weight": 0.6874999999999996,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 111
+        },
+        {
+          "array_key": "case8_q1_plus",
+          "q_index": 1,
+          "operator": "plus",
+          "total_weight": 0.12360693856009684,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 6.923727518106975e-32,
+              "fraction": 5.601406845571785e-31,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 8
+        },
+        {
+          "array_key": "case8_q1_minus",
+          "q_index": 1,
+          "operator": "minus",
+          "total_weight": 0.6236069385600969,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 104
+        }
+      ],
+      "seconds": 1.162329708226025
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "raw",
+      "U_eV": 2.36119564,
+      "ground_rank": 1,
+      "E0_eV": 8.036466093508679,
+      "channels": [
+        {
+          "array_key": "case9_q0_plus",
+          "q_index": 0,
+          "operator": "plus",
+          "total_weight": 0.014837684397859216,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 3.4787109620494434e-31,
+              "fraction": 2.3445106856103182e-29,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 28
+        },
+        {
+          "array_key": "case9_q0_minus",
+          "q_index": 0,
+          "operator": "minus",
+          "total_weight": 0.5148376843978593,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.19811221890599026,
+              "fraction": 0.3848052015417192,
+              "filtered_doublons": 3.0193691307324895
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0019751120376106596,
+              "fraction": 0.0038363781391035877,
+              "filtered_doublons": 2.0509339304302747
+            }
+          ],
+          "poles_including_dark": 1565
+        },
+        {
+          "array_key": "case9_q1_plus",
+          "q_index": 1,
+          "operator": "plus",
+          "total_weight": 0.009565205148377574,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 4.423207199089443e-30,
+              "fraction": 4.624267990571741e-28,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 16
+        },
+        {
+          "array_key": "case9_q1_minus",
+          "q_index": 1,
+          "operator": "minus",
+          "total_weight": 0.5095652051483803,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.23313549483274348,
+              "fraction": 0.457518473548163,
+              "filtered_doublons": 3.011185329672019
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0019722499065567968,
+              "fraction": 0.00387045639425576,
+              "filtered_doublons": 2.107929010361906
+            }
+          ],
+          "poles_including_dark": 784
+        }
+      ],
+      "seconds": 1.4501876668073237
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "matched",
+      "U_eV": 0,
+      "ground_rank": 4,
+      "E0_eV": -2.1818965722925556,
+      "channels": [
+        {
+          "array_key": "case10_q0_plus",
+          "q_index": 0,
+          "operator": "plus",
+          "total_weight": 0.18749999999999997,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 1.074157207889724e-31,
+              "fraction": 5.728838442078529e-31,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 13
+        },
+        {
+          "array_key": "case10_q0_minus",
+          "q_index": 0,
+          "operator": "minus",
+          "total_weight": 0.6874999999999996,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 111
+        },
+        {
+          "array_key": "case10_q1_plus",
+          "q_index": 1,
+          "operator": "plus",
+          "total_weight": 0.12360693856009691,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 1.2128302809202538e-31,
+              "fraction": 9.81199190796707e-31,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 8
+        },
+        {
+          "array_key": "case10_q1_minus",
+          "q_index": 1,
+          "operator": "minus",
+          "total_weight": 0.6236069385600967,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 104
+        }
+      ],
+      "seconds": 1.1505005001090467
+    },
+    {
+      "shape": [
+        1,
+        2
+      ],
+      "arm": "matched",
+      "U_eV": 2.36119564,
+      "ground_rank": 1,
+      "E0_eV": 7.606269578623352,
+      "channels": [
+        {
+          "array_key": "case11_q0_plus",
+          "q_index": 0,
+          "operator": "plus",
+          "total_weight": 0.021259751313301725,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 28
+        },
+        {
+          "array_key": "case11_q0_minus",
+          "q_index": 0,
+          "operator": "minus",
+          "total_weight": 0.5212597513133019,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.015577142011641043,
+              "fraction": 0.029883646248141722,
+              "filtered_doublons": 3.0532972864389945
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.003169934091447092,
+              "fraction": 0.006081294562759769,
+              "filtered_doublons": 2.077171485443857
+            }
+          ],
+          "poles_including_dark": 1565
+        },
+        {
+          "array_key": "case11_q1_plus",
+          "q_index": 1,
+          "operator": "plus",
+          "total_weight": 0.013786509298490197,
+          "windows": [
+            {
+              "energy_range_eV": [
+                1.77089673,
+                2.95149455
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            },
+            {
+              "energy_range_eV": [
+                4.1320923700000005,
+                5.31269019
+              ],
+              "weight": 0.0,
+              "fraction": 0.0,
+              "filtered_doublons": null
+            }
+          ],
+          "poles_including_dark": 16
+        },
+        {
+          "array_key": "case11_q1_minus",
+          "q_index": 1,
+          "operator": "minus",
+          "total_weight": 0.5137865092984913,
+          "windows": [
+            {
+              "energy_range_eV": [
+                -2.95149455,
+                -1.77089673
+              ],
+              "weight": 0.10421011399915353,
+              "fraction": 0.20282765723342733,
+              "filtered_doublons": 3.001390915903009
+            },
+            {
+              "energy_range_eV": [
+                -5.31269019,
+                -4.1320923700000005
+              ],
+              "weight": 0.003450942926307551,
+              "fraction": 0.006716686530012951,
+              "filtered_doublons": 2.164375687653406
+            }
+          ],
+          "poles_including_dark": 784
+        }
+      ],
+      "seconds": 1.461560083553195
+    }
+  ],
+  "spectra_sha256": "c53a480808db1473fc963342e56d01b6b12dba9c7f4c0e6068b39bd53b8f147b"
+}

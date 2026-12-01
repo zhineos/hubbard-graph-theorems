@@ -1,0 +1,77 @@
+% The three closed three-hop routes on a triangle (Fig. 1a-c of Weighted Triangle Identities).
+% Same visual language as the concept figure of arXiv:2611.19929: connectivity in blue,
+% exchange in vermillion, virtual doublon in green; occupied sites dark with white spin
+% arrows, empty sites white. Needs tikz with arrows.meta and the three colors below.
+\providecolor{ConnBlue}{HTML}{0072B2}
+\providecolor{ExchVermillion}{HTML}{D55E00}
+\providecolor{DoublonGreen}{HTML}{009E73}
+\begin{tikzpicture}[
+  site/.style={circle, draw=black!80, line width=0.8pt, minimum size=6.4mm, inner sep=0},
+  occ/.style={site, fill=black!75, text=white},
+  emp/.style={site, fill=white},
+  bond/.style={black!22, line width=1.1pt, line cap=round},
+  hop/.style={-{Stealth[length=2.2mm,width=1.6mm]}, line width=0.95pt},
+  connhop/.style={hop, ConnBlue},
+  exchhop/.style={hop, ExchVermillion},
+  doubhop/.style={hop, DoublonGreen},
+  vdoubhop/.style={doubhop, dashed, DoublonGreen!60!white},
+  num/.style={font=\footnotesize, inner sep=1.5pt},
+  lbl/.style={font=\footnotesize},
+  sign/.style={font=\large},
+  ttl/.style={font=\small},
+  panelcap/.style={font=\footnotesize, align=center, text width=4.4cm},
+]
+\def\W{1.9}\def\H{1.6}
+% ---------------- (a) relay ----------------
+\begin{scope}[shift={(0,0)}]
+  \node[ttl, text=ConnBlue] at (0.5*\W,\H+0.75) {\textbf{\textcolor{black}{(a)}}\enspace\textit{relay}};
+  \coordinate (x) at (0,0); \coordinate (z) at (\W,0); \coordinate (y) at (0.5*\W,\H);
+  \draw[bond] (x)--(z)--(y)--cycle;
+  \node[occ] (X) at (x) {\scriptsize$\sigma$};
+  \node[emp] (Z) at (z) {};
+  \node[emp] (Y) at (y) {};
+  \draw[connhop] (X) to[bend right=18] node[num, below] {1} (Z);
+  \draw[connhop] (Z) to[bend right=18] node[num, right] {2} (Y);
+  \draw[connhop] (Y) to[bend right=18] node[num, left] {3} (X);
+  \node[sign, text=ConnBlue] at (0.5*\W,0.38*\H) {$+1$};
+  \node[panelcap] at (0.5*\W,-0.75) {one particle, two empty sites:\\it circulates; any spin};
+\end{scope}
+% ---------------- (b) exchange ----------------
+\begin{scope}[shift={(4.65,0)}]
+  \node[ttl, text=ExchVermillion] at (0.5*\W,\H+0.75) {\textbf{\textcolor{black}{(b)}}\enspace\textit{exchange}};
+  \coordinate (x) at (0,0); \coordinate (z) at (\W,0); \coordinate (y) at (0.5*\W,\H);
+  \draw[bond] (x)--(z)--(y)--cycle;
+  \node[occ] (X) at (x) {\scriptsize$\uparrow$};
+  \node[occ] (Z) at (z) {\scriptsize$\uparrow$};
+  \node[emp] (Y) at (y) {};
+  \draw[exchhop] (X) to[bend left=18] node[num, left] {1} (Y);
+  \draw[exchhop] (Z) to[bend left=18] node[num, below] {2} (X);
+  \draw[exchhop] (Y) to[bend left=18] node[num, right] {3} (Z);
+  \node[sign, text=ExchVermillion] at (0.5*\W,0.38*\H) {$-1$};
+  \node[panelcap] at (0.5*\W,-0.75) {two same-spin particles, one empty\\site: they are transposed};
+\end{scope}
+% ---------------- (c) virtual doublon ----------------
+\begin{scope}[shift={(9.3,0)}]
+  \node[ttl, text=DoublonGreen] at (0.5*\W,\H+0.75) {\textbf{\textcolor{black}{(c)}}\enspace\textit{virtual doublon}};
+  \coordinate (x) at (0,0); \coordinate (w) at (\W,0); \coordinate (y) at (0.5*\W,\H);
+  \draw[bond] (x)--(w)--(y)--cycle;
+  \node[occ] (X) at (x) {\scriptsize$\uparrow$};
+  \node[occ] (Wn) at (w) {\scriptsize$\downarrow$};
+  \node[emp] (Y) at (y) {};
+  \draw[connhop] (X) to[bend left=18] node[num, left] {1} (Y);
+  \draw[doubhop] (Y) to[bend left=18] node[num, right] {2} (Wn);
+  \draw[vdoubhop] (Wn) to[bend left=18] node[num, below] {3} (X);
+  \node[lbl, text=DoublonGreen, anchor=west] at (\W+0.3,0.05) {$\uparrow\!\downarrow$ after 2};
+  \node[sign, text=DoublonGreen] at (0.5*\W,0.38*\H) {$+1$};
+  \node[panelcap] at (0.5*\W,-0.75) {hop 2 enters the one-doublon\\sector (cost $U$); hop 3 returns};
+\end{scope}
+% ---------------- legend ----------------
+\begin{scope}[shift={(13.5,0.1)}]
+  \draw[black!30, line width=0.5pt, rounded corners=1.5pt] (-0.45,-1.25) rectangle (2.55,1.85);
+  \node[occ] at (0,1.45) {\scriptsize$\uparrow$}; \node[lbl, anchor=west] at (0.35,1.45) {occupied};
+  \node[emp] at (0,0.85) {}; \node[lbl, anchor=west] at (0.35,0.85) {empty};
+  \node[lbl, anchor=west] at (-0.3,0.25) {numbers: hop order};
+  \node[lbl, anchor=west] at (-0.3,-0.2) {center: fermionic sign};
+  \node[lbl, anchor=north west, align=left, inner sep=1pt] at (-0.3,-0.47) {dashed: return to\\the low block};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,58 @@
+% Fig. 1(a) of Excess-Doublon Spectral Selection: atomic grades of the source and final sectors, and the two
+% second-order routes into X_f = 1 whose weights cancel (Eq. 2). Needs tikz, arrows.meta.
+\providecolor{ConnBlue}{HTML}{0072B2}
+\providecolor{ExchVermillion}{HTML}{D55E00}
+\providecolor{DoublonGreen}{HTML}{009E73}
+\begin{tikzpicture}[
+  lev/.style={line width=1.15pt, black!78, line cap=round},
+  target/.style={line width=2.2pt, DoublonGreen, line cap=round},
+  lab/.style={font=\footnotesize},
+  hop/.style={-{Stealth[length=2.1mm,width=1.5mm]}, line width=0.95pt},
+  probe/.style={-{Stealth[length=2.2mm,width=1.6mm]}, line width=0.95pt, dash pattern=on 3pt off 1.6pt},
+  wt/.style={font=\small, inner sep=1.5pt},
+]
+\def\dy{1.18}
+\node[font=\small, anchor=west] at (-1.25,2*\dy+0.62) {\textbf{(a)}};
+% columns
+\node[lab, align=center] at (1.1,2*\dy+0.62) {source, $N=L$};
+\node[lab, align=center] at (5.3,2*\dy+0.62) {final, $N=L\pm2$};
+\foreach \k in {0,1,2} {
+  \draw[lev] (0,\k*\dy) -- (2.2,\k*\dy);
+  \node[lab, anchor=east] at (-0.08,\k*\dy) {$X_s=\k$};
+}
+\draw[lev] (4.2,0) -- (6.4,0);
+\draw[target] (4.2,\dy) -- (6.4,\dy);
+\node[lab, anchor=west] at (6.48,0) {$X_f=0$};
+\node[lab, anchor=west, text=DoublonGreen!80!black] at (6.48,\dy) {$X_f=1$};
+\node[lab, anchor=west, text=DoublonGreen!80!black] at (6.48,\dy-0.36) {$E_1^f$};
+\node[lab, text=black!60] at (1.1,-0.36) {$BP_0^s=0$};
+% route I: source 0 -> 1 -> 2, then the probe into X_f = 1 (weight 1/2)
+\draw[hop, ConnBlue] (0.42,0.06) -- (0.42,\dy-0.06);
+\draw[hop, ConnBlue] (0.78,\dy+0.06) -- (0.78,2*\dy-0.06);
+\draw[probe, ConnBlue] (1.02,2*\dy-0.02) .. controls (2.9,2*\dy) and (3.7,\dy+0.15) .. (4.42,\dy+0.05);
+\node[wt, text=ConnBlue] at (3.05,2*\dy-0.12) {$c=+\tfrac12$};
+% route II: source 0 -> 1, probe into X_f = 0, final 0 -> 1 (weight -1)
+\draw[hop, ExchVermillion] (1.55,0.06) -- (1.55,\dy-0.06);
+\draw[probe, ExchVermillion] (1.78,\dy-0.02) .. controls (3.0,\dy-0.05) and (3.7,0.12) .. (4.55,0.04);
+\draw[hop, ExchVermillion] (5.75,0.06) -- (5.75,\dy-0.06);
+\node[wt, text=ExchVermillion] at (2.62,0.36) {$c=-1$};
+% legend for arrow types
+\draw[hop, black!70] (0.0,-0.95) -- (0.55,-0.95); \node[lab, anchor=west] at (0.62,-0.95) {hop $T$: $\Delta X=\pm1$};
+\draw[probe, black!70] (3.15,-0.95) -- (3.7,-0.95); \node[lab, anchor=west] at (3.77,-0.95) {probe $B$: $\Delta X=-1$};
+% the bookkeeping
+\node[font=\small, align=center, text width=4.4cm] at (1.75,-1.95) {Riesz coefficients $c$; two orderings per route with $c=-1$:\\ $\tfrac12\times2-1=0$};
+% inset: the four-site witness graph (hopping in units t = 1)
+\begin{scope}[shift={(5.05,-2.55)}, x=0.95cm, y=0.95cm]
+  \coordinate (w0) at (0,0); \coordinate (w1) at (1,0); \coordinate (w2) at (1,1); \coordinate (w3) at (0,1);
+  \draw[black!55, line width=0.8pt] (w0)--(w1)--(w2)--(w3);
+  \draw[ExchVermillion, line width=0.9pt] (w3)--(w0);
+  \draw[black!40, line width=0.6pt, dash pattern=on 2pt off 1.2pt] (w0)--(w2);
+  \foreach \p/\n in {w0/0,w1/1,w2/2,w3/3} \fill[black!80] (\p) circle (1.6pt);
+  \node[font=\tiny, below] at (0.5,0) {2}; \node[font=\tiny, right] at (1,0.5) {2};
+  \node[font=\tiny, above] at (0.5,1) {2}; \node[font=\tiny, left, text=ExchVermillion] at (0,0.5) {$2i$};
+  \node[font=\tiny, fill=white, inner sep=0.6pt] at (0.62,0.42) {1};
+  \node[font=\tiny, anchor=north west] at (-0.05,-0.02) {0}; \node[font=\tiny, anchor=north east] at (1.05,-0.02) {1};
+  \node[font=\tiny, anchor=south east] at (1.05,1.02) {2}; \node[font=\tiny, anchor=south west] at (-0.05,1.02) {3};
+  \node[font=\scriptsize, align=center] at (0.5,-0.62) {witness, $t=1$};
+\end{scope}
+\end{tikzpicture}

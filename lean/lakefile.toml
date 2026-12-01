@@ -1,0 +1,37 @@
+# SPDX-License-Identifier: Apache-2.0
+# Verified finite-graph Hubbard results that build on the released
+# hubbard-spectral-moments library (Zenodo concept DOI 10.5281/zenodo.24244236).
+# The base library is consumed at the v1.1.0 release tag and is not copied here.
+name = "HubbardGraphTheorems"
+version = "0.1.0"
+defaultTargets = ["HubbardGraphTheorems"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "HubbardMoments"
+git = "https://github.com/zhineos/hubbard-spectral-moments"
+rev = "v1.1.0"
+subDir = "lean"
+
+# Module paths were renamed from HubbardMoments.* to HubbardGraphTheorems.* (import
+# lines only; namespaces and declaration names unchanged). See checks/verify_lean_migration.py.
+[[lean_lib]]
+name = "HubbardGraphTheorems"
+roots = [
+  # Weighted Triangle Identities: weighted triangle traces
+  "HubbardGraphTheorems.Triangles",
+  "HubbardGraphTheorems.TriangleTrace",
+  "HubbardGraphTheorems.TriangleBijection",
+  "HubbardGraphTheorems.TriangleCounts",
+  "HubbardGraphTheorems.TriangleSector",
+  # Excess-Doublon Spectral Selection: half-filled onsite pair selection
+  "HubbardGraphTheorems.ExcessDoublon",
+  "HubbardGraphTheorems.PairDisjointPaths",
+  "HubbardGraphTheorems.PairPhysicalBridge",
+  "HubbardGraphTheorems.PairProjectedIdentity",
+  "HubbardGraphTheorems.PairCubicRemainder",
+  "HubbardGraphTheorems.PairResidueVariational",
+]

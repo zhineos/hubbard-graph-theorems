@@ -1,0 +1,10 @@
+import HubbardGraphTheorems.PairPhysicalBridge
+
+#print axioms HubbardMoments.CanHop.doublon_raise_iff
+#print axioms HubbardMoments.raising_hop_block_column
+#print axioms HubbardMoments.RaisingHop.occupation_after_raising
+#print axioms HubbardMoments.RaisingHop.probeMonomial_occupation
+#print axioms HubbardMoments.RaisingHop.physical_ordered_support
+#print axioms HubbardMoments.RaisingHop.physical_distinguished_support
+#print axioms HubbardMoments.projected_probe_after_two_hops
+#print axioms HubbardMoments.projected_probe_between_hops

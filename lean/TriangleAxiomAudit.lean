@@ -1,0 +1,18 @@
+-- SPDX-License-Identifier: Apache-2.0
+import HubbardGraphTheorems.Triangles
+
+#print axioms HubbardMoments.triangleWeight_gauge
+#print axioms HubbardMoments.trace_cube_as_oriented_triangles
+#print axioms HubbardMoments.six_triangle_weights
+#print axioms HubbardMoments.orientationReal_eq
+#print axioms HubbardMoments.trace_cube_unordered_triangles
+#print axioms HubbardMoments.particleHole_odd_trace
+#print axioms HubbardMoments.particleHole_even_trace
+#print axioms HubbardMoments.fock_three_hop_triangle
+#print axioms HubbardMoments.fock_virtual_triangle_order
+#print axioms HubbardMoments.hopSign_triangle_circulation
+#print axioms HubbardMoments.hopSign_triangle_exchange
+#print axioms HubbardMoments.hopSign_triangle_virtual
+#print axioms HubbardMoments.weightedHop_apply_actual
+#print axioms HubbardMoments.centered_variance_sub_weighted
+#print axioms HubbardMoments.balanced_cubic_zero

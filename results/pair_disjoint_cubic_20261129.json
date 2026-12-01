@@ -1,0 +1,95 @@
+{
+  "quadratic_checks": {
+    "local_operator_checks": 240,
+    "nontrivial_cancellations": 76
+  },
+  "cubic_ground_witness": {
+    "hoppings_i_j_re_im": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        0
+      ],
+      [
+        2,
+        3,
+        2,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        0
+      ]
+    ],
+    "ground_effective_energy_coefficient": -48,
+    "ground_nonzero_components": [
+      [
+        195,
+        -1
+      ],
+      [
+        165,
+        -2
+      ],
+      [
+        105,
+        -1
+      ],
+      [
+        150,
+        -1
+      ],
+      [
+        90,
+        -2
+      ],
+      [
+        60,
+        -1
+      ]
+    ],
+    "channels": [
+      {
+        "channel": "addition",
+        "probe_site": 0,
+        "destination_bits": 119,
+        "spin_ground_norm_squared": 12,
+        "selected_M3_times_unnormalized_ground_re_im": [
+          "-12",
+          "-12"
+        ],
+        "limit_U6_R1": "48",
+        "limit_U2_Rtotal": "12",
+        "limit_U4_R1_over_Rtotal": "4"
+      },
+      {
+        "channel": "removal",
+        "probe_site": 0,
+        "destination_bits": 34,
+        "spin_ground_norm_squared": 12,
+        "selected_M3_times_unnormalized_ground_re_im": [
+          "12",
+          "12"
+        ],
+        "limit_U6_R1": "48",
+        "limit_U2_Rtotal": "12",
+        "limit_U4_R1_over_Rtotal": "4"
+      }
+    ]
+  }
+}

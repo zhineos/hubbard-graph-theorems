@@ -1,0 +1,84 @@
+# Track only sources, sealed records and their manifests. Anything private, generated or
+# machine-specific stays out. When in doubt, keep a file out.
+
+# OS, editors, assistants
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
+.claude/
+CLAUDE.md
+.cursor/
+.aider*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.ipynb
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+id_rsa*
+id_ed25519*
+*.local
+*.local.*
+.netrc
+credentials*
+secrets*
+
+# Private notes and scratch space
+notes/
+NOTES*
+*_NOTES.md
+*_notes.md
+private/
+scratch/
+tmp/
+drafts/
+TODO*
+
+# Lean build outputs and dependency checkouts
+lean/.lake/
+
+# LaTeX: nothing generated is tracked; build from source (see papers/*/README.md)
+.build/
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.stdout
+*Notes.bib
+*-zpctl.bib
+# Compiled manuscripts at the top of each paper directory. Figure PDFs under
+# papers/*/figures/ are LaTeX inputs and stay tracked.
+papers/*/*.pdf
+
+# Release packages and ad hoc archives (the frozen review archives in results/ stay tracked)
+dist/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+!results/*.tar.gz
